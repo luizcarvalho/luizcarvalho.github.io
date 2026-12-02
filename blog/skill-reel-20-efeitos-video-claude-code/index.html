@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Skill gratuita para Claude Code que transforma uma gravação de fala em um Reel com 20 efeitos, um em cada nome falado. Veja como funciona e como instalar.">
+    <meta name="keywords" content="skill para Claude Code, edição de vídeo com IA, efeitos de vídeo para Reels, editar Reels com IA, skills de vídeo, SKILL.md">
+    <meta name="author" content="Luiz Arão Araújo Carvalho">
+    <meta name="robots" content="index, follow">
+
+    <title>Skill Reel 20 efeitos: edite vídeos com o Claude Code (grátis)</title>
+
+    <link rel="canonical" href="https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/">
+
+    <!-- Freshness signals (GEO) -->
+    <meta name="date" content="2026-12-02">
+    <meta name="last-modified" content="2026-12-02">
+    <meta property="article:published_time" content="2026-12-02T09:00:00-03:00">
+    <meta property="article:modified_time" content="2026-12-02T09:00:00-03:00">
+    <meta property="article:author" content="Luiz Arão Araújo Carvalho">
+    <meta property="article:section" content="Ferramentas de IA">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro">
+    <meta property="og:description" content="Você grava 20 nomes olhando para a câmera, e o Claude Code corta as tomadas, recorta você quadro a quadro e dispara um efeito em cada nome. Grátis e de código aberto.">
+    <meta property="og:url" content="https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/">
+    <meta property="og:site_name" content="Luiz Carvalho">
+    <meta property="og:image" content="https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/img/capa.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro">
+    <meta name="twitter:description" content="Você grava 20 nomes olhando para a câmera, e o Claude Code corta as tomadas, recorta você quadro a quadro e dispara um efeito em cada nome. Grátis e de código aberto.">
+    <meta name="twitter:image" content="https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/img/capa.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../../assets/images/favicon.ico">
+    <link rel="icon" type="image/png" href="../../assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:ital,wght@0,400..800;1,400..600&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="../blog.css">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#post",
+      "headline": "20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro",
+      "description": "A skill reel-20-efeitos é gratuita e de código aberto. Ela transforma uma gravação de fala em um Reel com 20 efeitos, um em cada nome falado. O post explica o funcionamento e a instalação.",
+      "url": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/",
+      "inLanguage": "pt-BR",
+      "articleSection": "Ferramentas de IA",
+      "keywords": "skill Claude Code, edição de vídeo com IA, Reels, efeitos de vídeo, faster-whisper, MediaPipe",
+      "image": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/img/capa.jpg",
+      "datePublished": "2026-12-02T09:00:00-03:00",
+      "dateModified": "2026-12-02T09:00:00-03:00",
+      "author": {
+        "@id": "https://luizcarvalho.com/#person"
+      },
+      "publisher": {
+        "@id": "https://luizcarvalho.com/#person"
+      },
+      "isPartOf": {
+        "@id": "https://luizcarvalho.com/blog/#blog"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#webpage"
+      },
+      "isBasedOn": "https://github.com/luizcarvalho/skills/tree/main/edicao/reel-20-efeitos"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#webpage",
+      "url": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/",
+      "name": "Skill Reel 20 efeitos: edite vídeos com o Claude Code (grátis)",
+      "description": "Como funciona e como instalar a skill reel-20-efeitos, que edita um Reel com 20 efeitos de vídeo no Claude Code.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://luizcarvalho.com/#website"
+      },
+      "author": {
+        "@id": "https://luizcarvalho.com/#person"
+      },
+      "publisher": {
+        "@id": "https://luizcarvalho.com/#person"
+      },
+      "datePublished": "2026-12-02T09:00:00-03:00",
+      "dateModified": "2026-12-02T09:00:00-03:00",
+      "mainEntity": {
+        "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#post"
+      },
+      "breadcrumb": {
+        "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#breadcrumb"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".answer-block"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://luizcarvalho.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://luizcarvalho.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Skill Reel 20 efeitos",
+          "item": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#faq",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/#webpage"
+      },
+      "dateModified": "2026-12-02T09:00:00-03:00",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Preciso saber programar para usar a skill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Você pede em português e a IA roda os scripts. No entanto, ajuda saber abrir o terminal, porque a skill instala Python, ffmpeg e o Whisper na sua máquina."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso de placa de vídeo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não é obrigatório, mas ajuda muito. A transcrição usa o Whisper large-v3, que é rápido numa placa NVIDIA. Sem placa, defina WHISPER_DEVICE=cpu e WHISPER_TYPE=int8 e espere mais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para editar um Reel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No meu computador, a análise do vídeo leva uns 3 minutos e o render dos 20 efeitos leva uns 4 minutos. Além disso, conte o tempo de revisar os quadros de teste antes do render final."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usar as minhas cores e a minha logo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode. As cores ficam no topo do render.py, e a skill lê a sua logo em três arquivos PNG. Os textos da tela, como gancho, CTA, cédula e jornal, também ficam todos no mesmo arquivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A skill é gratuita?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. A skill é de código aberto, sob licença MIT, e está no repositório luizcarvalho/skills, no GitHub. Portanto, você pode usar, adaptar e compartilhar à vontade."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+
+<body class="subpage">
+    <header class="subpage-head article-head">
+        <div class="shell">
+            <nav class="breadcrumb" aria-label="Trilha de navegação">
+                <ol>
+                    <li><a href="/">Início</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li aria-current="page">Skill Reel 20 efeitos</li>
+                </ol>
+            </nav>
+            <span class="kicker">Ferramentas de IA</span>
+            <h1 class="title">20 efeitos de vídeo em 20 segundos: a skill do Claude Code que <span class="accent">edita o Reel inteiro</span></h1>
+            <p class="lead">Você grava 20 nomes de efeitos olhando para a câmera. Em seguida, o Claude Code escolhe as tomadas, recorta você e dispara um efeito em cada nome. É grátis e de código aberto.</p>
+            <p class="article-meta">
+                <span>Por <a href="/about.html">Luiz Carvalho</a></span>
+                <span class="sep">·</span>
+                <time datetime="2026-12-02">2 de dezembro de 2026</time>
+                <span class="sep">·</span>
+                <span>Leitura de 6 minutos</span>
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" aria-labelledby="artigo-title">
+            <div class="shell">
+                <h2 class="visually-hidden" id="artigo-title">Skill Reel 20 efeitos para Claude Code</h2>
+
+                <div class="article-body">
+                    <figure>
+                        <img src="img/capa.jpg" alt="Capa do post: o título 20 efeitos de vídeo em 20 segundos ao lado de três quadros do Reel, com o relógio, a cédula e o efeito Impact" width="1600" height="900">
+                    </figure>
+
+                    <div class="answer-block">
+                        <h3>O que é a skill Reel 20 efeitos?</h3>
+                        <p>A skill Reel 20 efeitos é um conjunto de instruções e scripts que edita um Reel inteiro pelo Claude Code. Você grava os nomes de 20 efeitos olhando para a câmera. Depois, a IA escolhe a melhor tomada de cada nome e corta o vídeo. Em seguida, ela recorta o seu corpo quadro a quadro e rastreia a sua cabeça. Assim, cada efeito acontece em volta de você, e não só por cima da imagem. Cada nome dispara o próprio efeito cerca de um quarto de segundo depois de ser falado. Além disso, uma lista lateral marca o efeito atual, e o vídeo traz um CTA de comentário. Os efeitos sonoros e a trilha também são gerados por código, sem banco de áudio. A skill é gratuita, de código aberto sob licença MIT, e está no GitHub.</p>
+                    </div>
+
+                    <p>Eu queria ver até onde o Claude Code vai numa edição de vídeo de verdade. Por isso, gravei a lista uma vez e pedi para a IA fazer o resto.</p>
+
+                    <p>O resultado é o Reel abaixo, com 24,8 segundos. Todos os efeitos, as cores e os textos saíram desta skill.</p>
+
+                    <figure>
+                        <video src="img/reel.mp4" poster="img/reel-poster.jpg" controls playsinline preload="none" width="540" height="960" style="max-width:360px;height:auto;display:block;margin:0 auto;border-radius:16px"></video>
+                    </figure>
+
+                    <div class="answer-block">
+                        <h3>Como a skill sabe quando disparar cada efeito?</h3>
+                        <p>A skill sabe quando disparar cada efeito porque transcreve a sua fala com o tempo de cada palavra. Primeiro, ela mede o volume do áudio e acha as ilhas de fala. Em seguida, ela olha o seu rosto em cada quadro com o MediaPipe. Ou seja, só entram as falas em que você está de frente para a câmera. Isso também separa a sua voz de um vídeo que esteja tocando ao fundo. Depois, o Whisper transcreve cada ilha, com os nomes dos efeitos como dica. Como o Whisper costuma adiantar o início das palavras, a skill ancora cada fala no começo real da voz. Por fim, o efeito entra cerca de 8 quadros depois da primeira palavra do nome. O "Paper tear" é a exceção: o rasgo acontece na palavra "tear". Assim, o corte acompanha a sua voz, e não um relógio fixo.</p>
+                    </div>
+
+                    <hr>
+
+                    <h2>Os 20 efeitos, na ordem do vídeo</h2>
+
+                    <p>Os nomes ficam em inglês, porque é assim que eles são falados no Reel. Além disso, a lista lateral do primeiro efeito, o "Running list", fica na tela o tempo todo.</p>
+
+                    <ol class="steps">
+                        <li><strong>Live cursor:</strong> um cursor chamado Claude seleciona você e te arrasta pela tela.</li>
+                        <li><strong>Clone row:</strong> a câmera abre e aparecem cópias suas dos dois lados.</li>
+                        <li><strong>Day dial:</strong> a sala vira um mostrador de relógio impresso, com a sua cabeça no centro.</li>
+                        <li><strong>Predict keys:</strong> um teclado digita o nome, com três sugestões de texto.</li>
+                        <li><strong>Orbit ring:</strong> o texto gira em volta da sua cabeça, por trás e pela frente.</li>
+                        <li><strong>Code body:</strong> o seu corpo é preenchido com o código que fez o vídeo.</li>
+                        <li><strong>Post wall:</strong> um mural com um quadrado por segundo gravado, em vermelho os usados.</li>
+                        <li><strong>Letter dive:</strong> a câmera mergulha na haste de uma letra e volta ao vivo.</li>
+                        <li><strong>Comment drop:</strong> as letras de EDIT caem numa caixa de comentário.</li>
+                        <li><strong>Layer explode:</strong> o quadro se separa nas camadas reais em 3D.</li>
+                        <li><strong>Sketch words:</strong> uma palavra é desenhada a lápis, atrás de você.</li>
+                        <li><strong>Blade slice:</strong> um fio branco corta a imagem em duas metades que deslizam.</li>
+                        <li><strong>Head stack:</strong> blocos com nomes de efeitos empilham na sua cabeça e desabam.</li>
+                        <li><strong>Rack focus:</strong> a sala desfoca e você continua nítido.</li>
+                        <li><strong>Banknote:</strong> você vira o retrato gravado de uma cédula, com um número real.</li>
+                        <li><strong>Impact frame:</strong> tinta pura em preto, branco e vermelho, com linhas de foco.</li>
+                        <li><strong>Dolly zoom:</strong> a parede avança e você mantém o tamanho.</li>
+                        <li><strong>Press front:</strong> você vira a foto da capa de um jornal impresso a cada quadro.</li>
+                        <li><strong>Paper tear:</strong> a página do jornal rasga em duas na palavra "tear".</li>
+                    </ol>
+
+                    <h2>Como instalar</h2>
+
+                    <p>O jeito mais fácil é pedir para a sua própria IA. Primeiro, abra o Claude Code. Depois, cole o pedido abaixo.</p>
+
+                    <div class="prompt-block">
+                        <div class="prompt-bar">
+                            <span class="prompt-label">Pedido para a sua IA</span>
+                            <button type="button" class="copy-btn" data-target="install-ai" data-label="Copiar pedido">Copiar pedido</button>
+                        </div>
+                        <pre><code id="install-ai">Instale a skill reel-20-efeitos para mim a partir de:
+https://github.com/luizcarvalho/skills/tree/main/edicao/reel-20-efeitos</code></pre>
+                    </div>
+
+                    <p>Se preferir o terminal, a instalação manual usa três comandos. Eles baixam o repositório e ligam a skill na pasta de skills do Claude Code.</p>
+
+                    <div class="prompt-block">
+                        <div class="prompt-bar">
+                            <span class="prompt-label">Instalação manual (Claude Code)</span>
+                            <button type="button" class="copy-btn" data-target="install-manual" data-label="Copiar comandos">Copiar comandos</button>
+                        </div>
+                        <pre><code id="install-manual">git clone https://github.com/luizcarvalho/skills.git ~/skills
+mkdir -p ~/.claude/skills
+ln -sfn ~/skills/edicao/reel-20-efeitos ~/.claude/skills/reel-20-efeitos</code></pre>
+                    </div>
+
+                    <p>A skill também precisa de Python, ffmpeg, MediaPipe e faster-whisper. No entanto, você não precisa instalar nada disso sozinho. Basta pedir para a IA preparar o ambiente seguindo o <a href="https://github.com/luizcarvalho/skills/tree/main/edicao/reel-20-efeitos" target="_blank" rel="noopener">SKILL.md da skill no GitHub</a>.</p>
+
+                    <h2>Como usar</h2>
+
+                    <ol class="steps">
+                        <li>Grave os 20 nomes olhando para a câmera, com o celular parado na vertical. Pode repetir cada nome várias vezes.</li>
+                        <li>Grave também o CTA, na sua língua. Por exemplo: "comente EDIT que eu te envio a skill".</li>
+                        <li>Peça para a IA: <code>edite meu vídeo no formato do reel de 20 efeitos, com as minhas cores</code>. Em seguida, mande a sua logo.</li>
+                        <li>Revise os quadros de teste que a IA mostra. Assim, você corrige textos e posições antes do render final.</li>
+                        <li>Por fim, ouça o vídeo pronto. A IA não ouve o áudio, então confira as emendas entre as tomadas.</li>
+                    </ol>
+
+                    <p>Uma dica que aprendi na prática: não deixe o vídeo de referência tocando alto enquanto grava. Na minha primeira edição, a IA usou a voz que tocava ao fundo. Por isso, a skill agora separa a sua voz pela posição do rosto.</p>
+
+                    <p>Para criar animações a partir de uma frase, sem gravar nada, veja também as <a href="/blog/skills-de-animacao-para-reels-com-ia/">skills de animação para Reels</a>.</p>
+
+                    <h2>Perguntas que sempre chegam</h2>
+
+                    <dl class="faq-list">
+                        <div class="faq-item">
+                            <dt>Preciso saber programar para usar a skill?</dt>
+                            <dd>Não. Você pede em português e a IA roda os scripts. No entanto, ajuda saber abrir o terminal, porque a skill instala Python, ffmpeg e o Whisper na sua máquina.</dd>
+                        </div>
+                        <div class="faq-item">
+                            <dt>Preciso de placa de vídeo?</dt>
+                            <dd>Não é obrigatório, mas ajuda muito. A transcrição usa o Whisper large-v3, que é rápido numa placa NVIDIA. Sem placa, defina WHISPER_DEVICE=cpu e WHISPER_TYPE=int8 e espere mais.</dd>
+                        </div>
+                        <div class="faq-item">
+                            <dt>Quanto tempo leva para editar um Reel?</dt>
+                            <dd>No meu computador, a análise do vídeo leva uns 3 minutos e o render dos 20 efeitos leva uns 4 minutos. Além disso, conte o tempo de revisar os quadros de teste antes do render final.</dd>
+                        </div>
+                        <div class="faq-item">
+                            <dt>Posso usar as minhas cores e a minha logo?</dt>
+                            <dd>Pode. As cores ficam no topo do render.py, e a skill lê a sua logo em três arquivos PNG. Os textos da tela, como gancho, CTA, cédula e jornal, também ficam todos no mesmo arquivo.</dd>
+                        </div>
+                        <div class="faq-item">
+                            <dt>A skill é gratuita?</dt>
+                            <dd>Sim. A skill é de código aberto, sob licença MIT, e está no repositório luizcarvalho/skills, no GitHub. Portanto, você pode usar, adaptar e compartilhar à vontade.</dd>
+                        </div>
+                    </dl>
+
+                    <nav class="further-reading" aria-labelledby="further-reading-title">
+                        <h3 id="further-reading-title">Leitura complementar</h3>
+                        <p>Para seguir no mesmo tema, veja estes conteúdos relacionados.</p>
+                        <ul>
+                            <li><a href="/blog/">Todos os posts do blog</a> — prompts prontos e guias práticos de
+                                Inteligência Artificial aplicada.</li>
+                            <li><a href="/blog/skills-de-animacao-para-reels-com-ia/">6 skills de animação para Reels com
+                                    IA</a> — vídeos verticais gerados a partir de uma frase.</li>
+                            <li><a href="/blog/prompt-editar-videos-com-ia/">Prompt para editar vídeos com IA</a> — outro
+                                caminho para cortar e legendar os seus vídeos.</li>
+                            <li><a href="/blog/skill-sabatina-ia-pergunta-antes-de-executar/">Skill Sabatina</a> — a skill
+                                que faz a IA perguntar antes de executar.</li>
+                            <li><a href="/about.html">Sobre Luiz Carvalho</a> — formação, cargos e prêmios verificáveis
+                                do autor deste post.</li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="author-box">
+                    <img src="https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png"
+                        alt="Luiz Carvalho, autor do post" width="76" height="76" loading="lazy">
+                    <div class="author-text">
+                        <h3>Escrito por Luiz Carvalho</h3>
+                        <p>Cientista da Computação com mais de 21 anos de experiência e palestrante TEDx. Coordena o
+                            DefGPT, plataforma de IA da Defensoria Pública do Tocantins. Conheça a <a
+                                href="/about.html">trajetória completa</a> ou acompanhe no <a
+                                href="https://instagram.com/luizcarvalhocom" target="_blank"
+                                rel="noopener">Instagram</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cta-section" id="contato">
+            <div class="shell">
+                <div class="cta-inner">
+                    <h2>Quer levar IA aplicada para a sua equipe?</h2>
+                    <p>Envie a data, a cidade, o formato desejado e o perfil do público. Em seguida, você recebe uma
+                        proposta adaptada ao seu setor.</p>
+                    <div class="cta-buttons">
+                        <a href="https://wa.me/5563981329588?text=Ol%C3%A1%20Luiz%2C%20gostaria%20de%20saber%20mais%20sobre%20suas%20palestras%20e%20treinamentos%20em%20IA."
+                            class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+                            <span>Falar no WhatsApp</span>
+                        </a>
+                        <a href="mailto:contato@luizcarvalho.com" class="btn btn-secondary btn-lg">
+                            <span>Enviar e-mail</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="shell">
+            <div class="footer-bottom">
+                <p>&copy; <span id="footer-year">2026</span> Luiz Carvalho. Todos os direitos reservados.</p>
+                <p class="footer-updated">Conteúdo revisado e atualizado em <time datetime="2026-12-02">2 de dezembro de 2026</time>.</p>
+                <p class="footer-tagline"><a href="/blog/">Voltar ao blog</a> · <a href="/">Página inicial</a> · <a
+                        href="/privacidade.html">Política de privacidade</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+        (function () {
+            var buttons = document.querySelectorAll('.copy-btn[data-target]');
+            buttons.forEach(function (btn) {
+                var code = document.getElementById(btn.dataset.target);
+                if (!code) return;
+                if (!navigator.clipboard) { btn.hidden = true; return; }
+                btn.addEventListener('click', function () {
+                    navigator.clipboard.writeText(code.textContent).then(function () {
+                        btn.textContent = 'Copiado';
+                        btn.dataset.copied = 'true';
+                        setTimeout(function () {
+                            btn.textContent = btn.dataset.label;
+                            btn.dataset.copied = 'false';
+                        }, 2200);
+                    });
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
