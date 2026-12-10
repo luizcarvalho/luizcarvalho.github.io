@@ -81,7 +81,7 @@
 /* ---------- Article shell ---------- */
 
 .article-head .lead {
-    max-width: 64ch;
+    max-width: none;
 }
 
 .article-meta {
@@ -115,9 +115,9 @@
     margin-top: 0.5rem;
 }
 
-/* Left-aligned, like every other subpage text column (see styles.css) */
+/* Mesma largura útil do título (.shell) */
 .article-body {
-    max-width: 68ch;
+    max-width: none;
 }
 
 .article-body h2 {
@@ -353,7 +353,7 @@
 /* ---------- Author box ---------- */
 
 .author-box {
-    max-width: 68ch;
+    max-width: none;
     margin-top: clamp(2.25rem, 5vw, 3rem);
     padding: clamp(1.25rem, 3vw, 1.75rem);
     background: var(--paper-2);
