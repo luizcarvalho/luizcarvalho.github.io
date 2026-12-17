@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfólio de palestras de Luiz Carvalho para impressão: TEDx, Campus Party Brasil, palestras de IA mais pedidas, datas e links das gravações.">
+    <meta name="author" content="Luiz Arão Araújo Carvalho">
+    <!-- Versão para impressão: o conteúdo canônico está em /palestras/ -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="https://luizcarvalho.com/palestras/">
+    <meta name="date" content="2026-12-17">
+    <meta name="last-modified" content="2026-12-17">
+
+    <title>Portfólio de palestras — Luiz Carvalho</title>
+
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:ital,wght@0,400..800;1,400..600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* Mesmos tokens de /styles.css (:root), copiados para a folha de impressão ficar autônoma. */
+        :root {
+            --paper: oklch(0.973 0.008 75);
+            --paper-2: oklch(0.948 0.011 73);
+            --ink: oklch(0.245 0.018 55);
+            --ink-2: oklch(0.445 0.016 55);
+            --ink-3: oklch(0.575 0.014 55);
+            --line: oklch(0.872 0.012 68);
+            --clay: oklch(0.585 0.185 33);
+            --clay-deep: oklch(0.505 0.162 33);
+            --clay-tint: oklch(0.928 0.034 42);
+            --clay-line: oklch(0.80 0.085 38);
+            --display: "Bricolage Grotesque", "Hanken Grotesk", system-ui, sans-serif;
+            --body: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
+            --r-sm: 8px;
+        }
+
+        @page {
+            size: A4;
+            margin: 14mm 14mm 16mm;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        body {
+            font-family: var(--body);
+            font-size: 10.5pt;
+            line-height: 1.45;
+            color: var(--ink);
+            background: var(--paper-2);
+        }
+
+        .sheet {
+            max-width: 210mm;
+            margin: 1.5rem auto;
+            padding: 14mm;
+            background: #fff;
+            box-shadow: 0 2px 14px oklch(0.245 0.018 55 / 0.08);
+        }
+
+        a {
+            color: var(--clay-deep);
+            text-decoration: none;
+            border-bottom: 1px solid var(--clay-line);
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: var(--display);
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+        }
+
+        /* Barra de ação (só na tela) */
+        .toolbar {
+            max-width: 210mm;
+            margin: 1.5rem auto 0;
+            display: flex;
+            gap: 0.75rem;
+            justify-content: flex-end;
+            align-items: center;
+            font-size: 0.95rem;
+        }
+
+        .toolbar button {
+            font: 600 1rem var(--body);
+            padding: 0.7em 1.3em;
+            border-radius: 999px;
+            border: 0;
+            background: var(--clay);
+            color: var(--paper);
+            cursor: pointer;
+        }
+
+        .toolbar button:hover {
+            background: var(--clay-deep);
+        }
+
+        /* Cabeçalho */
+        .doc-head {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 1.5rem;
+            align-items: end;
+            padding-bottom: 5mm;
+            border-bottom: 2px solid var(--clay);
+        }
+
+        .doc-kicker {
+            font-weight: 700;
+            font-size: 8.5pt;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--clay-deep);
+        }
+
+        .doc-head h1 {
+            font-size: 26pt;
+            margin-top: 1mm;
+        }
+
+        .doc-head .role {
+            color: var(--ink-2);
+            font-size: 11pt;
+            margin-top: 1mm;
+        }
+
+        .contact {
+            list-style: none;
+            text-align: right;
+            font-size: 9.5pt;
+            line-height: 1.6;
+        }
+
+        .proof {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 3mm;
+            margin-top: 5mm;
+        }
+
+        .proof li {
+            background: var(--clay-tint);
+            border-radius: var(--r-sm);
+            padding: 2.5mm 3mm;
+            font-size: 8.5pt;
+            color: var(--ink-2);
+        }
+
+        .proof strong {
+            display: block;
+            font-family: var(--display);
+            font-size: 12pt;
+            color: var(--clay-deep);
+        }
+
+        .intro {
+            margin-top: 5mm;
+            color: var(--ink-2);
+        }
+
+        section {
+            margin-top: 7mm;
+        }
+
+        h2 {
+            font-size: 14pt;
+            padding-bottom: 1.5mm;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 3mm;
+        }
+
+        h2 span {
+            color: var(--clay-deep);
+        }
+
+        /* Palcos principais */
+        .flagships {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5mm;
+        }
+
+        .flagship {
+            border: 1px solid var(--clay-line);
+            border-radius: var(--r-sm);
+            padding: 4mm;
+            break-inside: avoid;
+        }
+
+        .flagship .when {
+            font-size: 8.5pt;
+            font-weight: 700;
+            color: var(--ink-3);
+            letter-spacing: 0.03em;
+        }
+
+        .flagship h3 {
+            font-size: 14pt;
+            margin-top: 1mm;
+        }
+
+        .flagship .talk-title {
+            font-weight: 700;
+            color: var(--clay-deep);
+            margin-top: 0.5mm;
+        }
+
+        .flagship p {
+            margin-top: 1.5mm;
+            color: var(--ink-2);
+            font-size: 9.5pt;
+        }
+
+        .links {
+            font-size: 9pt;
+        }
+
+        /* Palestras */
+        .talks {
+            list-style: none;
+            counter-reset: talk;
+        }
+
+        .talks li {
+            counter-increment: talk;
+            display: grid;
+            grid-template-columns: 9mm 1fr;
+            gap: 2mm;
+            padding-block: 2.2mm;
+            border-bottom: 1px solid var(--line);
+            break-inside: avoid;
+        }
+
+        .talks li::before {
+            content: counter(talk, decimal-leading-zero);
+            font-family: var(--display);
+            font-weight: 700;
+            color: var(--clay);
+            font-size: 11pt;
+        }
+
+        .talks h3 {
+            font-size: 11pt;
+        }
+
+        .talks p {
+            font-size: 9.3pt;
+            color: var(--ink-2);
+            margin-top: 0.5mm;
+        }
+
+        .talks .meta {
+            color: var(--ink-3);
+        }
+
+        /* Agenda */
+        .agenda {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9.3pt;
+        }
+
+        .agenda th,
+        .agenda td {
+            text-align: left;
+            padding: 1.6mm 2mm;
+            border-bottom: 1px solid var(--line);
+            vertical-align: top;
+        }
+
+        .agenda th {
+            font-size: 8pt;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--ink-3);
+        }
+
+        .agenda td:first-child {
+            white-space: nowrap;
+            font-weight: 700;
+            color: var(--clay-deep);
+        }
+
+        .agenda tr {
+            break-inside: avoid;
+        }
+
+        .agenda .flag td {
+            background: var(--clay-tint);
+        }
+
+        /* Vídeos e formato */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 6mm;
+        }
+
+        .videos {
+            list-style: none;
+            font-size: 9.2pt;
+        }
+
+        .videos li {
+            padding-block: 1.1mm;
+            border-bottom: 1px dotted var(--line);
+            break-inside: avoid;
+        }
+
+        .videos .url {
+            display: block;
+            color: var(--ink-3);
+            font-size: 8pt;
+            border: 0;
+        }
+
+        .format p,
+        .format li {
+            font-size: 9.3pt;
+            color: var(--ink-2);
+        }
+
+        .format ol {
+            padding-left: 4.5mm;
+            margin-top: 1.5mm;
+        }
+
+        .format li {
+            margin-top: 1mm;
+        }
+
+        .cta {
+            margin-top: 7mm;
+            padding: 4mm 5mm;
+            border-radius: var(--r-sm);
+            background: var(--ink);
+            color: var(--paper);
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 4mm;
+            align-items: center;
+            break-inside: avoid;
+        }
+
+        .cta h2 {
+            border: 0;
+            padding: 0;
+            margin: 0;
+            font-size: 13pt;
+            color: var(--paper);
+        }
+
+        .cta p {
+            font-size: 9.3pt;
+            color: oklch(0.82 0.012 70);
+            margin-top: 1mm;
+        }
+
+        .cta a {
+            color: var(--paper);
+            border-color: var(--clay);
+            font-weight: 700;
+        }
+
+        .cta ul {
+            list-style: none;
+            text-align: right;
+            font-size: 9.5pt;
+            line-height: 1.7;
+        }
+
+        .doc-foot {
+            margin-top: 5mm;
+            font-size: 8pt;
+            color: var(--ink-3);
+            text-align: center;
+        }
+
+        .doc-foot a {
+            color: var(--ink-3);
+        }
+
+        .page-break {
+            break-before: page;
+        }
+
+        @media print {
+            body {
+                background: #fff;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .sheet {
+                margin: 0;
+                padding: 0;
+                max-width: none;
+                box-shadow: none;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .sheet {
+                padding: 1.25rem;
+                margin: 0;
+            }
+
+            .toolbar {
+                padding: 0 1rem;
+            }
+
+            .doc-head,
+            .flagships,
+            .two-col,
+            .cta {
+                grid-template-columns: 1fr;
+            }
+
+            .contact,
+            .cta ul {
+                text-align: left;
+            }
+
+            .proof {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="toolbar">
+        <a href="/palestras/">Voltar para a página de palestras</a>
+        <button type="button" id="print-btn">Imprimir ou salvar em PDF</button>
+    </div>
+
+    <main class="sheet">
+        <header class="doc-head">
+            <div>
+                <p class="doc-kicker">Portfólio de palestras · dezembro de 2026</p>
+                <h1>Luiz Carvalho</h1>
+                <p class="role">Palestrante TEDx e Campus Party · Cientista da Computação · Inteligência Artificial</p>
+            </div>
+            <ul class="contact">
+                <li><a href="https://wa.me/5563981329588">WhatsApp (63) 98132-9588</a></li>
+                <li><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+                <li><a href="https://luizcarvalho.com/palestras/">luizcarvalho.com/palestras</a></li>
+            </ul>
+        </header>
+
+        <ul class="proof">
+            <li><strong>TEDx</strong>Praia da Graciosa, 2023</li>
+            <li><strong>Campus Party</strong>Brasil 14, São Paulo, 2022</li>
+            <li><strong>50+</strong>palestras no Brasil</li>
+            <li><strong>1º lugar</strong>CNTI-Def 2025 com o DefGPT</li>
+            <li><strong>Capa</strong>da CNN Brasil, fevereiro de 2025</li>
+        </ul>
+
+        <p class="intro">Luiz Carvalho é Cientista da Computação, com mais de 21 anos em tecnologia. Além disso, coordena o
+            DefGPT, a plataforma de IA da Defensoria Pública do Tocantins. As palestras duram de 45 a 60 minutos.
+            Por isso, cada uma é adaptada ao setor e ao nível técnico do público.</p>
+
+        <section>
+            <h2>Palcos <span>principais</span></h2>
+            <div class="flagships">
+                <article class="flagship">
+                    <p class="when">5 de maio de 2023 · Palmas (TO)</p>
+                    <h3>TEDx Praia da Graciosa</h3>
+                    <p class="talk-title">Você não precisa ter medo da Inteligência Artificial</p>
+                    <p>Tema do evento: Palmas às Ideias. A mensagem central: a IA é ferramenta, não ameaça.</p>
+                    <p class="links"><a href="https://www.youtube.com/watch?v=qywxm_hpcAc">Vídeo da participação</a> ·
+                        <a href="https://www.ted.com/tedx/events/51219">Evento no site do TED</a></p>
+                </article>
+                <article class="flagship">
+                    <p class="when">Novembro de 2022 · São Paulo (SP)</p>
+                    <h3>Campus Party Brasil 14</h3>
+                    <p class="talk-title">Como o Metaverso pode destruir o mundo</p>
+                    <p>Um dos maiores eventos de tecnologia do país. A palestra separou promessa e realidade nas
+                        tecnologias emergentes.</p>
+                    <p class="links"><a href="https://www.youtube.com/watch?v=ZCZVaDy7uXM">Vídeo da palestra</a> · <a
+                            href="https://www.instagram.com/p/Ck7ChqpO-UW/">Registro no Instagram</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Palestras <span>disponíveis</span>, em ordem de procura</h2>
+            <ol class="talks">
+                <li>
+                    <div>
+                        <h3>Você não precisa ter medo da IA</h3>
+                        <p>Troca o medo da tecnologia pela curiosidade de usá-la. Público geral e aberturas.</p>
+                        <p class="meta">TEDx Praia da Graciosa (2023) · <a
+                                href="https://www.youtube.com/watch?v=qywxm_hpcAc">vídeo</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Como o Metaverso pode destruir o mundo</h3>
+                        <p>Promessa e realidade nas tecnologias emergentes. Eventos de tecnologia e inovação.</p>
+                        <p class="meta">Campus Party Brasil 14 (2022), Pedro Afonso, Guaraí e Colinas · <a
+                                href="https://www.youtube.com/watch?v=ZCZVaDy7uXM">vídeo</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Seu próximo cliente pode ser uma IA</h3>
+                        <p>Cinco frentes de IA no varejo e a regra do 1%, sem programar. Varejo e empresários.</p>
+                        <p class="meta">SuperAtos 26, Palmas (11/11/2026) · <a
+                                href="https://www.youtube.com/watch?v=0yJQWTnHxMY">vídeo</a> · <a
+                                href="https://luizcarvalho.com/blog/palestra-ia-varejo-superatos-2026-palmas/">relato</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Como a IA está reinventando os negócios</h3>
+                        <p>Cinco frentes em que a IA muda as empresas e por que poucas colhem resultado.</p>
+                        <p class="meta">UniSaberes 2026, Gurupi (21/10/2026) · <a
+                                href="https://luizcarvalho.com/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/">relato</a>
+                            · <a href="https://www.youtube.com/watch?v=zJz9vzG8K8s">vídeo relacionado</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>IA no setor público sem custo e sem vazar dados</h3>
+                        <p>O caso DefGPT, em produção num servidor comum, sem GPU. Órgãos públicos e justiça.</p>
+                        <p class="meta">Seminário DPE-TO e PGE-TO (26/11/2026), ENASTIC + CNTI 2025 · <a
+                                href="https://www.youtube.com/watch?v=qM1UcNig3Ss">vídeo</a> · <a
+                                href="https://www.youtube.com/watch?v=_XiJXZFB8O4">ENASTIC</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Agentes de IA: seus novos funcionários inteligentes</h3>
+                        <p>O que são agentes e como usá-los no dia a dia sem instalar nada. Gestores e público geral.</p>
+                        <p class="meta">Palmas Summit 2024 e Araguaína · <a
+                                href="https://www.youtube.com/watch?v=9Yj4mqsBt6E">vídeo</a> · <a
+                                href="https://www.youtube.com/watch?v=R3FPEUGfrUA">Araguaína</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>ChatGPT na prática: prompt e o seu próprio ChatGPT</h3>
+                        <p>Como pedir à IA o que você precisa e montar um assistente próprio. Equipes e startups.</p>
+                        <p class="meta">Palmas Summit 2024 · <a
+                                href="https://www.youtube.com/watch?v=4bgoxDx0VbI">vídeo</a> · <a
+                                href="https://www.youtube.com/watch?v=Cqivy1GoQW8">engenharia de prompt</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>IA na educação: aprender sem terceirizar o pensamento</h3>
+                        <p>Como usar a IA para aprender, e não como atalho. Escolas, professores e famílias.</p>
+                        <p class="meta">TV Anhanguera (27/11/2026) e Escola Estadual Vale do Sol (1/12/2026) · <a
+                                href="https://luizcarvalho.com/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/">relato</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Como fazer um pitch matador</h3>
+                        <p>Como apresentar um projeto de forma clara e convincente. Startups e hackathons.</p>
+                        <p class="meta">Ideathon Goiás, Feira Época, Sebrae e IFSP Campos do Jordão · <a
+                                href="https://www.youtube.com/watch?v=PJo_j0x9HsY">vídeo</a></p>
+                    </div>
+                </li>
+                <li>
+                    <div>
+                        <h3>Chatbots e a nova era das aplicações</h3>
+                        <p>Como os chatbots mudaram a criação de aplicativos e o atendimento.</p>
+                        <p class="meta">Congresso CIT e Católica-TO · <a
+                                href="https://www.youtube.com/watch?v=4l68HiMFFCk">vídeo</a></p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Agenda <span>recente</span></h2>
+            <table class="agenda">
+                <thead>
+                    <tr>
+                        <th scope="col">Data</th>
+                        <th scope="col">Evento</th>
+                        <th scope="col">Cidade</th>
+                        <th scope="col">Tema</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01/12/2026</td><td>Roda de conversa do IFA, Escola Estadual Vale do Sol</td><td>Palmas (TO)</td><td>IA em todas as profissões</td></tr>
+                    <tr><td>27/11/2026</td><td>JA 1ª Edição, TV Anhanguera (entrevista)</td><td>Tocantins</td><td>Terceirizar o pensamento para a IA</td></tr>
+                    <tr><td>26/11/2026</td><td>Seminário de IA da DPE-TO e PGE-TO</td><td>Palmas (TO)</td><td>DefGPT: IA real no setor público</td></tr>
+                    <tr><td>11/11/2026</td><td>SuperAtos 26</td><td>Palmas (TO)</td><td>Seu próximo cliente pode ser uma IA</td></tr>
+                    <tr><td>21/10/2026</td><td>UniSaberes 2026, UnirG</td><td>Gurupi (TO)</td><td>Como a IA está reinventando os negócios</td></tr>
+                    <tr><td>2026</td><td>Tropical on Rails 2026</td><td>São Paulo (SP)</td><td>Conferência Ruby on Rails</td></tr>
+                    <tr><td>2025</td><td>ENASTIC + CNTI-Def 2025</td><td>—</td><td>DefGPT, 1º lugar no CNTI-Def</td></tr>
+                    <tr><td>2024</td><td>Palmas Summit 2024</td><td>Palmas (TO)</td><td>Agentes de IA e o seu próprio ChatGPT</td></tr>
+                    <tr class="flag"><td>05/05/2023</td><td>TEDx Praia da Graciosa</td><td>Palmas (TO)</td><td>Você não precisa ter medo da IA</td></tr>
+                    <tr class="flag"><td>11/2022</td><td>Campus Party Brasil 14</td><td>São Paulo (SP)</td><td>Como o Metaverso pode destruir o mundo</td></tr>
+                </tbody>
+            </table>
+            <p class="intro">Outros palcos: Startup Weekend Campo Grande, Ideathon Goiás, NEoN, CASE, Congresso CIT, IV
+                Workshop DevColab, IFSP Campos do Jordão e Feira Época. Além disso, foi mentor e jurado em mais de 20
+                eventos de inovação.</p>
+        </section>
+
+        <section class="two-col">
+            <div>
+                <h2>Palestras <span>gravadas</span></h2>
+                <ul class="videos">
+                    <li><a href="https://www.youtube.com/watch?v=qywxm_hpcAc">TEDx Praia da Graciosa — Você não precisa ter medo da IA</a><a class="url" href="https://www.youtube.com/watch?v=qywxm_hpcAc">youtu.be/qywxm_hpcAc</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=ZCZVaDy7uXM">Campus Party Brasil 14 — Como o Metaverso pode destruir o mundo</a><a class="url" href="https://www.youtube.com/watch?v=ZCZVaDy7uXM">youtu.be/ZCZVaDy7uXM</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=0yJQWTnHxMY">SuperAtos 26 — Seu próximo cliente pode ser uma IA</a><a class="url" href="https://www.youtube.com/watch?v=0yJQWTnHxMY">youtu.be/0yJQWTnHxMY</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=qM1UcNig3Ss">IA no governo sem custo e sem vazar dados — Case DPE-TO</a><a class="url" href="https://www.youtube.com/watch?v=qM1UcNig3Ss">youtu.be/qM1UcNig3Ss</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=_XiJXZFB8O4">DefGPT — ENASTIC + CNTI 2025</a><a class="url" href="https://www.youtube.com/watch?v=_XiJXZFB8O4">youtu.be/_XiJXZFB8O4</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=9Yj4mqsBt6E">Agentes IA — Palmas Summit</a><a class="url" href="https://www.youtube.com/watch?v=9Yj4mqsBt6E">youtu.be/9Yj4mqsBt6E</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=4bgoxDx0VbI">Como criar seu próprio ChatGPT — Palmas Summit</a><a class="url" href="https://www.youtube.com/watch?v=4bgoxDx0VbI">youtu.be/4bgoxDx0VbI</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=R3FPEUGfrUA">Agentes Inteligentes — Araguaína</a><a class="url" href="https://www.youtube.com/watch?v=R3FPEUGfrUA">youtu.be/R3FPEUGfrUA</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=zJz9vzG8K8s">Sua empresa não precisa de IA</a><a class="url" href="https://www.youtube.com/watch?v=zJz9vzG8K8s">youtu.be/zJz9vzG8K8s</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=PJo_j0x9HsY">Pitch matador — Ideathon Cidade Empreendedora Goiás</a><a class="url" href="https://www.youtube.com/watch?v=PJo_j0x9HsY">youtu.be/PJo_j0x9HsY</a></li>
+                </ul>
+                <p class="links" style="margin-top:2mm">Lista completa: <a
+                        href="https://luizcarvalho.com/palestras/#videos">luizcarvalho.com/palestras/#videos</a></p>
+            </div>
+            <div class="format">
+                <h2>Como <span>funciona</span></h2>
+                <p>A palestra inspiracional dura de 45 a 60 minutos. Primeiro, porém, vem o diagnóstico do público.</p>
+                <ol>
+                    <li><strong>Diagnóstico:</strong> setor, nível técnico e rotina da plateia.</li>
+                    <li><strong>Conteúdo sob medida:</strong> exemplos do universo daquele público.</li>
+                    <li><strong>Palestra:</strong> visão macro sobre IA, cases reais e linguagem acessível.</li>
+                    <li><strong>Perguntas:</strong> por fim, uma rodada aberta com os participantes.</li>
+                </ol>
+                <p style="margin-top:3mm">Quando o evento pede prática, há também <a
+                        href="https://luizcarvalho.com/treinamentos/">workshop de 2 a 4 horas</a>.</p>
+                <p style="margin-top:3mm">Base em Palmas (TO). Atende todo o Brasil, com deslocamento combinado na
+                    proposta.</p>
+            </div>
+        </section>
+
+        <aside class="cta">
+            <div>
+                <h2>Leve o palestrante do TEDx ao seu evento</h2>
+                <p>Envie a data, a cidade e o perfil do público. Em seguida, você recebe uma proposta com o tema
+                    adaptado.</p>
+            </div>
+            <ul>
+                <li><a href="https://wa.me/5563981329588">WhatsApp (63) 98132-9588</a></li>
+                <li><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+            </ul>
+        </aside>
+
+        <p class="doc-foot">Atualizado em <time datetime="2026-12-17">17 de dezembro de 2026</time> · Versão online
+            sempre atualizada em <a href="https://luizcarvalho.com/palestras/">luizcarvalho.com/palestras</a> · <a
+                href="https://luizcarvalho.com/about.html">Biografia completa</a></p>
+    </main>
+
+    <script>
+        document.getElementById('print-btn').addEventListener('click', function () { window.print(); });
+    </script>
+</body>
+
+</html>
