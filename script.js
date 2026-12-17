@@ -261,18 +261,22 @@ function createArticleCard(article) {
 // YOUTUBE VIDEOS
 // ==========================================
 const YOUTUBE_VIDEOS = [
-  { id: 'VLVoUs1F5yg', title: 'Case: DefGPT – Plataforma Inteligente para Eficiência na Defensoria' },
+  { id: 'qywxm_hpcAc', title: 'Minha participação no TEDx Praia da Graciosa – Você não precisa ter medo da IA' },
+  { id: 'ZCZVaDy7uXM', title: 'Como o Metaverso Pode Destruir o Mundo | Campus Party Brasil 14' },
+  { id: '0yJQWTnHxMY', title: 'Seu próximo cliente pode ser uma IA – SuperAtos 26, Palmas' },
+  { id: 'qM1UcNig3Ss', title: 'Como implementar IA no governo sem custo e sem vazar dados – Case DPE-TO' },
   { id: '9Yj4mqsBt6E', title: 'Agentes IA: A Nova Revolução da Inteligência Artificial - Palmas Summit' },
   { id: '4bgoxDx0VbI', title: 'Como criar seu próprio ChatGPT - Palmas Summit' },
-  { id: 'Cqivy1GoQW8', title: 'INTELIGÊNCIA ARTIFICIAL: Como usar ChatGPT e Engenharia de Prompt' },
-  { id: 'ZCZVaDy7uXM', title: 'Como o Metaverso Pode Destruir o Mundo | Campus Party 14' },
+  { id: '_XiJXZFB8O4', title: 'DefGPT - Plataforma de IA da Defensoria Pública - ENASTIC + CNTI 2025' },
   { id: 'R3FPEUGfrUA', title: 'Palestra: Agentes Inteligentes a atual era da I.A. - Araguaína' },
+  { id: 'zJz9vzG8K8s', title: 'Sua empresa Não precisa de IA - Especialista em Inteligência Artificial' },
+  { id: 'Cqivy1GoQW8', title: 'INTELIGÊNCIA ARTIFICIAL: Como usar ChatGPT e Engenharia de Prompt' },
+  { id: 'VLVoUs1F5yg', title: 'Case: DefGPT – Plataforma Inteligente para Eficiência na Defensoria' },
+  { id: 'OcDpKtsHpAY', title: 'DefGPT - A Inteligência Artificial da Defensoria Pública - IV Workshop DevColab' },
+  { id: 'PJo_j0x9HsY', title: 'Como fazer um Pitch Matador - Ideathon Cidade Empreendedora Goiás' },
   { id: '5k-hyrpsZ84', title: 'Como Criar um Pitch Matador para Seus Projetos | Oficina Completa (Sebrae)' },
   { id: 'NJUqWZhTtUM', title: 'Como Fazer um Pitch Matador | Feira Época - Araguaína' },
-  { id: '4l68HiMFFCk', title: 'Palestra: Chatbots e a nova era das aplicações móveis - Congresso CIT' },
-  { id: 'OcDpKtsHpAY', title: 'DefGPT - A Inteligência Artificial da Defensoria Pública - IV Workshop DevColab' },
-  { id: '_XiJXZFB8O4', title: 'DefGPT - Plataforma de IA da Defensoria Pública - ENASTIC + CNTI 2025' },
-  { id: 'zJz9vzG8K8s', title: 'Sua empresa Não precisa de IA - Especialista em Inteligência Artificial' }
+  { id: '4l68HiMFFCk', title: 'Palestra: Chatbots e a nova era das aplicações móveis - Congresso CIT' }
 ];
 
 // A home mostra só os vídeos em destaque. A lista completa fica em

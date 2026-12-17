@@ -2141,3 +2141,243 @@ a.video-card:hover .video-title {
 .section-head .lead a:hover {
     color: var(--clay);
 }
+
+/* ==========================================================================
+   PALESTRAS — portfolio: proof strip, flagship stages, talk list, agenda
+   ========================================================================== */
+.proof-strip {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.75rem;
+    margin-top: 1.6rem;
+    padding: 0;
+    color: var(--ink-2);
+    font-size: 0.98rem;
+}
+
+.proof-strip strong {
+    font-family: var(--display);
+    font-weight: 700;
+    color: var(--clay-deep);
+    margin-right: 0.3em;
+}
+
+.head-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.spotlight {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(1.75rem, 4vw, 3rem);
+}
+
+.spotlight-item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.spotlight-media {
+    position: relative;
+    display: block;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--r);
+    overflow: hidden;
+    background: var(--stage-2);
+}
+
+.spotlight-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--t), opacity var(--t);
+}
+
+.spotlight-media:hover img {
+    transform: scale(1.04);
+    opacity: 0.88;
+}
+
+.spotlight-media:hover .play-button {
+    transform: scale(1.08);
+    background: var(--clay-deep);
+}
+
+.spotlight-meta {
+    font-size: 0.92rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--ink-3);
+}
+
+.spotlight-body h3 {
+    font-size: clamp(1.6rem, 2.8vw, 2.1rem);
+    margin-top: 0.35rem;
+}
+
+.spotlight-talk {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.15rem;
+    color: var(--clay-deep);
+    margin-top: 0.3rem;
+}
+
+.spotlight-body p:not(.spotlight-meta):not(.spotlight-talk) {
+    color: var(--ink-2);
+    margin-top: 0.75rem;
+    max-width: 52ch;
+}
+
+.spotlight-links a,
+.talk-meta a {
+    color: var(--clay-deep);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid var(--clay-line);
+}
+
+.spotlight-links a:hover,
+.talk-meta a:hover {
+    color: var(--clay);
+}
+
+.talk-list {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid var(--line);
+}
+
+.talk {
+    display: grid;
+    grid-template-columns: 3.5rem 1fr;
+    gap: clamp(1rem, 3vw, 2rem);
+    padding-block: clamp(1.4rem, 3vw, 2rem);
+    border-bottom: 1px solid var(--line);
+}
+
+.talk-num {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    line-height: 1;
+    color: var(--clay);
+}
+
+.talk-body h3 {
+    font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+}
+
+.talk-body > p {
+    color: var(--ink-2);
+    margin-top: 0.4rem;
+    max-width: 64ch;
+}
+
+.talk-meta {
+    display: grid;
+    gap: 0.35rem;
+    margin-top: 0.9rem;
+    font-size: 0.96rem;
+}
+
+.talk-meta > div {
+    display: grid;
+    grid-template-columns: 10.5rem 1fr;
+    gap: 0.75rem;
+}
+
+.talk-meta dt {
+    color: var(--ink-3);
+    font-weight: 600;
+}
+
+.talk-meta dd {
+    color: var(--ink-2);
+    margin: 0;
+}
+
+.talk:nth-child(-n+2) .talk-body h3::after {
+    content: "Palco principal";
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 0.75rem;
+    padding: 0.25em 0.7em;
+    border-radius: 999px;
+    background: var(--clay-tint);
+    color: var(--clay-deep);
+    font-family: var(--body);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.agenda {
+    list-style: none;
+    padding: 0;
+    border-top: 1px solid var(--line);
+}
+
+.agenda li {
+    display: grid;
+    grid-template-columns: 8rem 1fr;
+    gap: 1.25rem;
+    align-items: baseline;
+    padding-block: 0.95rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.agenda time {
+    font-family: var(--display);
+    font-weight: 700;
+    color: var(--clay-deep);
+    white-space: nowrap;
+}
+
+.agenda strong {
+    font-weight: 700;
+}
+
+.agenda li > div {
+    color: var(--ink-2);
+}
+
+.agenda li > div > span {
+    display: block;
+    color: var(--ink-3);
+    font-size: 0.95rem;
+    margin-top: 0.15rem;
+}
+
+.agenda .is-flagship {
+    background: var(--clay-tint);
+    padding-inline: 0.9rem;
+    border-radius: var(--r-sm);
+}
+
+@media (max-width: 720px) {
+    .spotlight {
+        grid-template-columns: 1fr;
+    }
+
+    .talk {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    .talk-meta > div {
+        grid-template-columns: 1fr;
+        gap: 0.05rem;
+    }
+
+    .agenda li {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+    }
+}
