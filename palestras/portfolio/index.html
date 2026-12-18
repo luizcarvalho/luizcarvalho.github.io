@@ -272,6 +272,15 @@
             color: var(--ink-3);
         }
 
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+            clip: rect(0 0 0 0);
+            white-space: nowrap;
+        }
+
         /* Agenda */
         .agenda {
             width: 100%;
@@ -284,7 +293,7 @@
             text-align: left;
             padding: 2.2mm 3.2mm;
             border-bottom: 1px solid var(--line);
-            vertical-align: top;
+            vertical-align: middle;
         }
 
         .agenda th {
@@ -294,7 +303,27 @@
             color: var(--ink-3);
         }
 
-        .agenda td:first-child {
+        .agenda td.thumb {
+            width: 24mm;
+            padding-right: 0;
+            vertical-align: middle;
+        }
+
+        .agenda td.thumb img {
+            display: block;
+            width: 24mm;
+            height: auto;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            border-radius: 1.2mm;
+        }
+
+        .agenda td a {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .agenda td.date {
             white-space: nowrap;
             font-weight: 700;
             color: var(--clay-deep);
@@ -610,6 +639,7 @@
             <table class="agenda">
                 <thead>
                     <tr>
+                        <th scope="col"><span class="visually-hidden">Imagem</span></th>
                         <th scope="col">Data</th>
                         <th scope="col">Evento</th>
                         <th scope="col">Cidade</th>
@@ -617,23 +647,28 @@
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td>26/11/2026</td><td>Seminário de IA da DPE-TO e PGE-TO</td><td>Palmas (TO)</td><td>DefGPT: IA real no setor público</td></tr>
-                    <tr><td>11/11/2026</td><td>SuperAtos 26</td><td>Palmas (TO)</td><td>Seu próximo cliente pode ser uma IA</td></tr>
-                    <tr><td>29/10/2026</td><td>Fapto Inova+, InovaFapto</td><td>Palmas (TO)</td><td>Como identificar oportunidades com IA</td></tr>
-                    <tr><td>21/10/2026</td><td>UniSaberes 2026, UnirG</td><td>Gurupi (TO)</td><td>Como a IA está reinventando os negócios</td></tr>
-                    <tr><td>06/10/2026</td><td>Meetup Startups UFT, Inovato</td><td>Palmas (TO)</td><td>Desenvolvimento de MVP sem código</td></tr>
-                    <tr><td>21/08/2026</td><td>Unitins, Câmpus Graciosa</td><td>Palmas (TO)</td><td>IA, carreira e oportunidades</td></tr>
-                    <tr><td>14/05/2026</td><td>AI Festival Palmas, UniCatólica</td><td>Palmas (TO)</td><td>Sua empresa não precisa de IA</td></tr>
-                    <tr><td>09/04/2026</td><td>Tropical on Rails 2026</td><td>São Paulo (SP)</td><td>DefGPT: agentes de IA com Ruby on Rails</td></tr>
-                    <tr><td>21/03/2026</td><td>Startup Day 2026, Unibalsas</td><td>Balsas (MA)</td><td>Prompts, Agentes &amp; Código</td></tr>
-                    <tr><td>26/06/2025</td><td>ENASTIC + CNTI-Def 2025</td><td>Foz do Iguaçu (PR)</td><td>DefGPT, 1º lugar no CNTI-Def</td></tr>
-                    <tr><td>22–24/08/2024</td><td>Palmas Summit 2024</td><td>Palmas (TO)</td><td>Agentes de IA e o seu próprio ChatGPT</td></tr>
-                    <tr class="flag"><td>05/05/2023</td><td>TEDx Praia da Graciosa</td><td>Palmas (TO)</td><td>Você não precisa ter medo da IA</td></tr>
-                    <tr class="flag"><td>11/2022</td><td>Campus Party Brasil 14</td><td>São Paulo (SP)</td><td>Como o Metaverso pode destruir o mundo</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-11-26-seminario-dpe-pge.jpg" alt="" width="640" height="360"></td><td class="date">26/11/2026</td><td><a href="https://luizcarvalho.com/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/">Seminário de IA da DPE-TO e PGE-TO</a></td><td>Palmas (TO)</td><td>DefGPT: IA real no setor público</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-11-11-superatos-26.jpg" alt="" width="640" height="360"></td><td class="date">11/11/2026</td><td><a href="https://www.youtube.com/watch?v=0yJQWTnHxMY">SuperAtos 26</a></td><td>Palmas (TO)</td><td>Seu próximo cliente pode ser uma IA</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-10-29-fapto-inova.jpg" alt="" width="640" height="360"></td><td class="date">29/10/2026</td><td><a href="https://www.instagram.com/p/DfDQf4Qt-qD/">Fapto Inova+, InovaFapto</a></td><td>Palmas (TO)</td><td>Como identificar oportunidades com IA</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-10-21-unisaberes-gurupi.jpg" alt="" width="640" height="360"></td><td class="date">21/10/2026</td><td><a href="https://luizcarvalho.com/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/">UniSaberes 2026, UnirG</a></td><td>Gurupi (TO)</td><td>Como a IA está reinventando os negócios</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-10-06-inovato-mvp.jpg" alt="" width="640" height="360"></td><td class="date">06/10/2026</td><td><a href="https://www.instagram.com/p/DeJ4lHOxMsW/">Meetup Startups UFT, Inovato</a></td><td>Palmas (TO)</td><td>Desenvolvimento de MVP sem código</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-08-21-unitins-ia-carreira.jpg" alt="" width="640" height="360"></td><td class="date">21/08/2026</td><td><a href="https://www.instagram.com/p/DcRD3QuxSTc/">Unitins, Câmpus Graciosa</a></td><td>Palmas (TO)</td><td>IA, carreira e oportunidades</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-05-14-ai-festival-palmas.jpg" alt="" width="640" height="360"></td><td class="date">14/05/2026</td><td><a href="https://www.instagram.com/p/DYDQC42Dk0z/">AI Festival Palmas, UniCatólica</a></td><td>Palmas (TO)</td><td>Sua empresa não precisa de IA</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-04-09-tropical-on-rails.jpg" alt="" width="640" height="360"></td><td class="date">09/04/2026</td><td><a href="https://www.youtube.com/watch?v=i8DoeYp2Ko4">Tropical on Rails 2026</a></td><td>São Paulo (SP)</td><td>DefGPT: agentes de IA com Ruby on Rails</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2026-03-21-startup-day-balsas.jpg" alt="" width="640" height="360"></td><td class="date">21/03/2026</td><td><a href="https://www.instagram.com/p/DWCOEQwEbTH/">Startup Day 2026, Unibalsas</a></td><td>Balsas (MA)</td><td>Prompts, Agentes &amp; Código</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2025-06-26-enastic-cnti.jpg" alt="" width="640" height="360"></td><td class="date">26/06/2025</td><td><a href="https://www.youtube.com/watch?v=_XiJXZFB8O4">ENASTIC + CNTI-Def 2025</a></td><td>Foz do Iguaçu (PR)</td><td>DefGPT, 1º lugar no CNTI-Def</td></tr>
+                    <trNone><td class="thumb"><img src="/palestras/img/2024-08-22-palmas-summit.jpg" alt="" width="640" height="360"></td><td class="date">22–24/08/2024</td><td><a href="https://www.youtube.com/watch?v=9Yj4mqsBt6E">Palmas Summit 2024</a></td><td>Palmas (TO)</td><td>Agentes de IA e o seu próprio ChatGPT</td></tr>
+                    <tr class="flag"><td class="thumb"><img src="/palestras/img/2023-05-05-tedx-praia-da-graciosa.jpg" alt="" width="640" height="360"></td><td class="date">05/05/2023</td><td><a href="https://www.youtube.com/watch?v=qywxm_hpcAc">TEDx Praia da Graciosa</a></td><td>Palmas (TO)</td><td>Você não precisa ter medo da IA</td></tr>
+                    <tr class="flag"><td class="thumb"><img src="/palestras/img/2022-11-campus-party-brasil-14.jpg" alt="" width="640" height="360"></td><td class="date">11/2022</td><td><a href="https://www.youtube.com/watch?v=ZCZVaDy7uXM">Campus Party Brasil 14</a></td><td>São Paulo (SP)</td><td>Como o Metaverso pode destruir o mundo</td></tr>
                 </tbody>
             </table>
-            <p class="intro">Outros palcos: Startup Weekend Campo Grande, Ideathon Goiás, NEoN, CASE, Congresso CIT, IV
-                Workshop DevColab, IFSP Campos do Jordão e Feira Época.</p>
+            <p class="intro">Outros palcos: <a href="https://www.instagram.com/p/ClyY5EeuUGm/">Startup Weekend Campo
+                    Grande</a>, <a href="https://www.youtube.com/watch?v=PJo_j0x9HsY">Ideathon Goiás</a>, <a
+                    href="https://www.instagram.com/p/Cs9XlF7OSd-/">NEoN</a>, <a
+                    href="https://www.instagram.com/p/ClJ9DJbOVdd/">CASE</a>, <a
+                    href="https://www.youtube.com/watch?v=4l68HiMFFCk">Congresso CIT</a>, <a
+                    href="https://www.youtube.com/watch?v=OcDpKtsHpAY">IV Workshop DevColab</a>, IFSP Campos do Jordão e
+                <a href="https://www.youtube.com/watch?v=NJUqWZhTtUM">Feira Época</a>.</p>
         </section>
 
         <section class="two-col">
