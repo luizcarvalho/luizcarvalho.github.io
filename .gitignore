@@ -43,3 +43,6 @@ Icon
 *:com.dropbox.attrs
 .dropbox
 .dropbox.attr
+
+# Impeccable design-audit reports (local)
+.impeccable/

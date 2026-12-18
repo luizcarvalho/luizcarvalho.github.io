@@ -264,6 +264,7 @@ const YOUTUBE_VIDEOS = [
   { id: 'qywxm_hpcAc', title: 'Minha participação no TEDx Praia da Graciosa – Você não precisa ter medo da IA' },
   { id: 'ZCZVaDy7uXM', title: 'Como o Metaverso Pode Destruir o Mundo | Campus Party Brasil 14' },
   { id: '0yJQWTnHxMY', title: 'Seu próximo cliente pode ser uma IA – SuperAtos 26, Palmas' },
+  { id: 'i8DoeYp2Ko4', title: 'DefGPT – Agentes de IA com Ruby on Rails na Defensoria – Tropical on Rails 2026' },
   { id: 'qM1UcNig3Ss', title: 'Como implementar IA no governo sem custo e sem vazar dados – Case DPE-TO' },
   { id: '9Yj4mqsBt6E', title: 'Agentes IA: A Nova Revolução da Inteligência Artificial - Palmas Summit' },
   { id: '4bgoxDx0VbI', title: 'Como criar seu próprio ChatGPT - Palmas Summit' },

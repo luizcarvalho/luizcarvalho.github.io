@@ -12,7 +12,7 @@
     --paper-3: oklch(0.918 0.014 70);
     --ink: oklch(0.245 0.018 55);
     --ink-2: oklch(0.445 0.016 55);
-    --ink-3: oklch(0.575 0.014 55);
+    --ink-3: oklch(0.50 0.014 55);
     --line: oklch(0.872 0.012 68);
     --line-soft: oklch(0.912 0.010 68);
 
@@ -107,7 +107,7 @@ svg {
 }
 
 ::selection {
-    background: var(--clay);
+    background: var(--clay-deep);
     color: var(--paper);
 }
 
@@ -120,6 +120,13 @@ h4 {
     line-height: 1.04;
     letter-spacing: -0.02em;
     color: var(--ink);
+    text-wrap: balance;
+}
+
+p,
+li,
+dd {
+    text-wrap: pretty;
 }
 
 strong {
@@ -157,24 +164,7 @@ strong {
     padding-block: var(--section-y);
 }
 
-.kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6em;
-    font-family: var(--body);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--clay);
-}
 
-.kicker::before {
-    content: "";
-    width: 1.75rem;
-    height: 1px;
-    background: var(--clay-line);
-}
 
 .section-head {
     max-width: 40ch;
@@ -186,6 +176,10 @@ strong {
     margin-top: 1rem;
 }
 
+.section-head .title:first-child {
+    margin-top: 0;
+}
+
 .section-head .lead {
     margin-top: 1.1rem;
     color: var(--ink-2);
@@ -195,7 +189,7 @@ strong {
 
 /* ---------- Buttons ---------- */
 .btn {
-    --btn-bg: var(--clay);
+    --btn-bg: var(--clay-deep);
     --btn-fg: var(--paper);
     display: inline-flex;
     align-items: center;
@@ -221,7 +215,7 @@ strong {
 }
 
 .btn-primary:hover {
-    background: var(--clay-deep);
+    background: var(--ink);
     transform: translateY(-2px);
     box-shadow: var(--shadow);
 }
@@ -325,7 +319,7 @@ strong {
 }
 
 .nav-link.cta-btn:hover {
-    background: var(--clay);
+    background: var(--clay-deep);
     color: var(--paper);
 }
 
@@ -440,7 +434,7 @@ strong {
     font-family: var(--display);
     font-weight: 600;
     font-size: clamp(1.05rem, 2vw, 1.35rem);
-    color: var(--clay);
+    color: var(--clay-deep);
     letter-spacing: -0.01em;
 }
 
@@ -481,7 +475,7 @@ strong {
 .hero-proof b {
     font-family: var(--display);
     font-weight: 700;
-    color: var(--clay);
+    color: var(--clay-deep);
     font-size: 1.15rem;
 }
 
@@ -635,7 +629,7 @@ strong {
     font-family: var(--display);
     font-weight: 700;
     font-size: 1rem;
-    color: var(--clay);
+    color: var(--clay-deep);
     letter-spacing: 0.02em;
 }
 
@@ -747,7 +741,7 @@ strong {
 .syllabus-num {
     font-family: var(--display);
     font-weight: 700;
-    color: var(--clay);
+    color: var(--clay-deep);
     font-size: 1.05rem;
 }
 
@@ -809,7 +803,7 @@ strong {
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: var(--clay);
+    color: var(--clay-deep);
 }
 
 .caso-title {
@@ -840,7 +834,7 @@ strong {
 }
 
 .caso-link:hover {
-    color: var(--clay);
+    color: var(--clay-deep);
 }
 
 .caso-link:hover svg {
@@ -891,13 +885,7 @@ strong {
     color: var(--on-stage);
 }
 
-.stage-band .kicker {
-    color: oklch(0.72 0.13 38);
-}
 
-.stage-band .kicker::before {
-    background: var(--stage-line);
-}
 
 .stage-band .section-head .lead {
     color: var(--on-stage-2);
@@ -978,6 +966,26 @@ strong {
     height: 1.5rem;
     fill: var(--paper);
     margin-left: 3px;
+}
+
+/* Talks without a recording: card links to the Instagram post */
+.video-subhead {
+    margin: clamp(2.5rem, 5vw, 3.5rem) 0 clamp(1rem, 2vw, 1.5rem);
+    font-family: var(--display);
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+}
+
+.ig-badge {
+    position: absolute;
+    left: 0.75rem;
+    bottom: 0.75rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    background: var(--stage);
+    color: var(--on-stage);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
 }
 
 .video-title {
@@ -1105,6 +1113,10 @@ strong {
 }
 
 .audience-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 0.7rem;
     padding: 1.5rem;
     border: 1px solid var(--line);
     border-radius: var(--r);
@@ -1118,15 +1130,11 @@ strong {
     transform: translateY(-3px);
 }
 
+/* Leading icon beside the heading, not a tile stacked above it */
 .audience-emoji {
     display: grid;
     place-items: center;
-    width: 2.6rem;
-    height: 2.6rem;
-    border-radius: 10px;
-    background: var(--clay-tint);
     color: var(--clay-deep);
-    margin-bottom: 0.9rem;
 }
 
 .audience-emoji svg {
@@ -1136,10 +1144,11 @@ strong {
 
 .audience-item h3 {
     font-size: 1.12rem;
-    margin-bottom: 0.35rem;
 }
 
 .audience-item p {
+    grid-column: 1 / -1;
+    margin-top: 0.5rem;
     color: var(--ink-2);
     font-size: 0.95rem;
     line-height: 1.5;
@@ -1172,9 +1181,9 @@ strong {
 }
 
 .format-card.featured {
-    background: var(--clay);
+    background: var(--clay-deep);
     color: var(--paper);
-    border-color: var(--clay);
+    border-color: var(--clay-deep);
     box-shadow: var(--shadow-lg);
 }
 
@@ -1231,7 +1240,7 @@ strong {
 .format-duration {
     font-family: var(--display);
     font-weight: 600;
-    color: var(--clay);
+    color: var(--clay-deep);
     margin: 0.4rem 0 0.9rem;
     font-size: 0.98rem;
 }
@@ -1265,7 +1274,7 @@ strong {
    CTA — committed clay drench
    ========================================================================== */
 .cta-section {
-    background: var(--clay);
+    background: var(--clay-deep);
     color: var(--paper);
 }
 
@@ -1420,7 +1429,7 @@ strong {
 .social-links a:hover {
     color: var(--paper);
     border-color: var(--clay);
-    background: var(--clay);
+    background: var(--clay-deep);
     transform: translateY(-2px);
 }
 
@@ -1610,11 +1619,20 @@ strong {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    * {
+    /* Keep color, border, shadow and opacity feedback; drop movement. */
+    *,
+    *::before,
+    *::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
+        transition-property: color, background-color, border-color, opacity, box-shadow, fill !important;
         scroll-behavior: auto !important;
+    }
+
+    /* A loading spinner is state, not decoration: keep it turning, slower. */
+    .spinner {
+        animation-duration: 1.6s !important;
+        animation-iteration-count: infinite !important;
     }
 
     .reveal {
@@ -1629,13 +1647,16 @@ strong {
 
 /* Self-contained answer block (citability) */
 .answer-block {
+    max-width: calc(var(--measure) + 5rem);
     margin-top: clamp(3rem, 6vw, 5rem);
     padding: clamp(1.5rem, 4vw, 2.25rem);
     background: var(--paper-2);
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--clay);
+    border: 1px solid var(--clay-line);
     border-radius: var(--r);
-    box-shadow: var(--shadow-sm);
+}
+
+.answer-block p {
+    max-width: var(--measure);
 }
 
 .answer-block h3 {
@@ -1665,7 +1686,7 @@ strong {
 }
 
 .answer-block a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 /* Author box (E-E-A-T) */
@@ -1677,10 +1698,8 @@ strong {
     align-items: start;
     padding: clamp(1.5rem, 4vw, 2.25rem);
     background: var(--paper-2);
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--clay);
+    border: 1px solid var(--clay-line);
     border-radius: var(--r);
-    box-shadow: var(--shadow-sm);
 }
 
 .author-bio-photo {
@@ -1757,7 +1776,7 @@ strong {
 }
 
 .author-bio-links a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 .author-bio-links .sep {
@@ -1827,7 +1846,7 @@ strong {
 }
 
 .further-reading a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 /* ==========================================
@@ -1853,9 +1872,6 @@ strong {
     background: var(--paper-2);
 }
 
-.subpage-head .kicker {
-    margin-top: 1.5rem;
-}
 
 .subpage-head .title {
     font-size: clamp(2rem, 4.6vw, 3.4rem);
@@ -1893,7 +1909,7 @@ strong {
 }
 
 .breadcrumb a:hover {
-    color: var(--clay);
+    color: var(--clay-deep);
 }
 
 .prose {
@@ -1927,7 +1943,7 @@ strong {
 .prose a:hover,
 .bio-text a:hover,
 .service-body p a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 .cred-grid {
@@ -2036,7 +2052,7 @@ strong {
 
 .video-fallback a:hover,
 .feed-fallback a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 .video-fallback li {
@@ -2070,8 +2086,10 @@ strong {
     margin-bottom: 0.55rem;
 }
 
-.faq-item dd {
+.faq-item dd,
+.faq-list dd {
     margin: 0;
+    max-width: var(--measure);
     color: var(--ink-2);
     line-height: 1.65;
 }
@@ -2111,7 +2129,7 @@ strong {
 }
 
 .service-more:hover {
-    color: var(--clay);
+    color: var(--ink);
     gap: 0.6em;
 }
 
@@ -2139,7 +2157,7 @@ a.video-card:hover .video-title {
 }
 
 .section-head .lead a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 /* ==========================================================================
@@ -2244,7 +2262,7 @@ a.video-card:hover .video-title {
 
 .spotlight-links a:hover,
 .talk-meta a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 .talk-list {
@@ -2300,6 +2318,7 @@ a.video-card:hover .video-title {
 .talk-meta dd {
     color: var(--ink-2);
     margin: 0;
+    max-width: var(--measure);
 }
 
 .talk:nth-child(-n+2) .talk-body h3::after {

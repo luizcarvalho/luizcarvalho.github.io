@@ -51,7 +51,7 @@
 }
 
 .post-row h2 a:hover {
-    color: var(--clay);
+    color: var(--clay-deep);
 }
 
 .post-row p {
@@ -75,13 +75,13 @@
 }
 
 .post-row-link:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 /* ---------- Article shell ---------- */
 
 .article-head .lead {
-    max-width: none;
+    max-width: 72ch;
 }
 
 .article-meta {
@@ -103,7 +103,12 @@
 }
 
 .article-meta a:hover {
-    color: var(--clay);
+    color: var(--clay-deep);
+}
+
+.article-meta .tag {
+    color: var(--clay-deep);
+    font-weight: 700;
 }
 
 .article-meta .sep {
@@ -118,6 +123,18 @@
 /* Mesma largura útil do título (.shell) */
 .article-body {
     max-width: none;
+}
+
+/* Text keeps a readable measure; figures, galleries and blocks keep the full column */
+.article-body > p,
+.article-body > ul,
+.article-body > ol,
+.article-body > h2,
+.article-body > h3,
+.article-body .callout,
+.article-body .steps,
+.article-body .prompt-note {
+    max-width: var(--measure);
 }
 
 .article-body h2 {
@@ -159,7 +176,7 @@
 }
 
 .article-body a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 .article-body ul,
@@ -246,8 +263,7 @@
     margin-top: clamp(1.25rem, 3vw, 1.75rem);
     padding: clamp(1.1rem, 3vw, 1.5rem);
     background: var(--paper-2);
-    border: 1px solid var(--line);
-    border-left: 3px solid var(--clay);
+    border: 1px solid var(--clay-line);
     border-radius: var(--r);
 }
 
@@ -265,7 +281,7 @@
 }
 
 .callout.callout-soft {
-    border-left-color: var(--line);
+    border-color: var(--line);
 }
 
 /* ---------- Prompt block (dark stage surface) ---------- */
@@ -313,8 +329,8 @@
 }
 
 .copy-btn:hover {
-    background: var(--clay);
-    border-color: var(--clay);
+    background: var(--clay-deep);
+    border-color: var(--clay-deep);
     color: var(--on-stage);
 }
 
@@ -385,6 +401,7 @@
 }
 
 .author-box p {
+    max-width: var(--measure);
     color: var(--ink-2);
     font-size: 0.97rem;
     line-height: 1.65;
@@ -399,16 +416,25 @@
 }
 
 .author-box a:hover {
-    color: var(--clay);
+    color: var(--ink);
 }
 
 /* ---------- Shared blocks re-centered inside the article column ---------- */
 
-.article-body .answer-block,
 .article-body .faq-list,
 .article-body .further-reading {
     max-width: none;
     margin-inline: 0;
+}
+
+/* The answer block keeps its own measure-based width from styles.css */
+.article-body .answer-block {
+    margin-inline: 0;
+    margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.article-body .answer-block h3 {
+    margin-top: 0;
 }
 
 @media (max-width: 720px) {
