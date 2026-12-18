@@ -149,5 +149,5 @@ evidência obrigatória (arquivo e linha) e proibição de alterar arquivos.
 - Como contratar: envie a data, a cidade, o formato desejado e o perfil do público; a proposta retorna com o conteúdo já adaptado ao setor
 
 ## Atualização
-- Última revisão deste arquivo e do conteúdo do site: 2026-12-17
+- Última revisão deste arquivo e do conteúdo do site: 2026-12-18
 - Publicação da versão atual do site: 2026-06-30
