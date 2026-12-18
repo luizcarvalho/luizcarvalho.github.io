@@ -2326,7 +2326,7 @@ a.video-card:hover .video-title {
 
 .agenda li {
     display: grid;
-    grid-template-columns: 8rem 1fr;
+    grid-template-columns: 9rem 1fr;
     gap: 1.25rem;
     align-items: baseline;
     padding-block: 0.95rem;
