@@ -27,6 +27,7 @@ Any static file server works — there's nothing to compile or install.
   - FAQs are split, not duplicated: the home keeps the general ones (what a training is, formats, cities, how to hire, cost); topic-specific questions go on the matching service page. Move both the `<dt>/<dd>` and the JSON-LD entry together.
 - `about.html` — author/bio page ("Sobre Luiz Carvalho"): the E-E-A-T verification target that `index.html` links to. Uses the shared `styles.css` with `<body class="subpage">`. (`about.md` is a leftover one-line stub, not published.)
 - `privacidade.html` — standalone privacy policy page (LGPD), also a `subpage`.
+- `teladividida/privacidade/` — privacy policy (PT and EN) of the Android app Tela Dividida, whose Google Play listing links to this URL: never move or remove it. Standalone page in the app's own brand, so it does not follow the `subpage` convention.
 - `blog/` — the blog area: besides the service pages, the place where *new pages* (rather than new `index.html` sections) are the right answer.
   - `blog/index.html` is the hub: two `.answer-block`s explaining the blog, then a `.post-list` of `<article class="post-row">` rows, newest first. It is hand-maintained — there is no generator.
   - Each post is its own folder with an `index.html`: `blog/<slug>/index.html`, so the URL is `/blog/<slug>/`. Slugs are keyword-shaped and hyphenated (`prompt-auditoria-seguranca-app-ia`).
