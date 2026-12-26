@@ -94,7 +94,10 @@ Every page except the home follows one convention: `<body class="subpage">`, a `
 - `script.js` — home only. Reads the Medium RSS feed (`medium.com/feed/luizcarvalho-com/tagged/Palestra`) live from `https://luizcarvalho.com/api/medium-feed` and renders it with pagination. If the Worker fails, it falls back to `assets/data/articles.json`, a cleaned copy produced by `scripts/update_articles.py` and refreshed daily by `.github/workflows/update-articles.yml`. The HTML also carries **static links** to the latest articles, for crawlers and visitors without JavaScript.
 - **Videos** are static `<a class="video-card" data-video="ID">` links; clicking one swaps in the YouTube player. All of them are in `palestras/index.html`; the home repeats the first six in the same order (`check_site.py` compares them). To add or remove a video, edit both pages and the print portfolio.
 
-### Cloudflare Workers
+### Cloudflare
+
+Cloudflare replaces every e-mail address in the HTML with "[email protected]" for visitors without JavaScript, which includes most AI crawlers. Wrap each visible address in `<!--email_off-->…<!--/email_off-->`; `check_site.py` fails when one is missing. JSON-LD is not affected.
+
 
 The domain's DNS is on Cloudflare, so the Workers run on same-origin routes. Deploy each with `npx wrangler@4 deploy` from its own folder.
 
