@@ -1,0 +1,34 @@
+name = "contato"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Roda na mesma origem do site (zona luizcarvalho.com, já no Cloudflare).
+# O asterisco é necessário: sem ele a rota ignora endereços com "?", como
+# /api/contato?enviado=1, a confirmação de quem envia sem JavaScript.
+routes = [
+  { pattern = "luizcarvalho.com/api/contato*", zone_name = "luizcarvalho.com" }
+]
+
+# A cada hora: reenvia avisos que falharam e apaga mensagens com mais de 12 meses
+[triggers]
+crons = ["17 * * * *"]
+
+# Banco criado no primeiro deploy, em 26/12/2026
+[[d1_databases]]
+binding = "DB"
+database_name = "contato-db"
+database_id = "07dfb59a-fe40-4733-995e-c8e627425a56"
+
+# O destino precisa estar verificado no painel da Cloudflare (veja o README)
+[[send_email]]
+name = "EMAIL"
+destination_address = "contato@luizcarvalho.com"
+
+# Até 5 envios por minuto para cada IP
+[[ratelimits]]
+name = "LIMITE"
+namespace_id = "2001"
+
+[ratelimits.simple]
+limit = 5
+period = 60
