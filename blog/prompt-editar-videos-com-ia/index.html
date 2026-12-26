@@ -522,7 +522,7 @@ Before rendering everything, check the caption look on a single frame, and compa
 ## Render
 
 - **One encode from the original file:** trim and concat, scaling if needed, overlays, caption burn-in and audio processing all in a single filtergraph. No re-encoded intermediates.
-- **Video:** 1080x1920, 30 fps (or the source rate if it's 25/24), H.264 High@4.2, preset slow, CRF 17, yuv420p, 2 s GOP, `+faststart`.
+- **Video:** 1080x1920, 30 fps (or the source rate if it's 25/24), H.264 <!--email_off-->High@4.2<!--/email_off-->, preset slow, CRF 17, yuv420p, 2 s GOP, `+faststart`.
 - **Audio:** an 80 Hz high-pass, then a two-pass `loudnorm` to −14 LUFS integrated, −1.5 dBTP peak, LRA 11 (measure first, then apply linear). Output AAC 256k, 48 kHz, stereo.
 - **Preview:** the same graph with preset veryfast, CRF 23, to check cuts and captions first.
 - A final render takes roughly 1 s per second of video. Run it in the background.
@@ -753,7 +753,7 @@ Check what's available before the first edit and say what's missing:
                     <ul>
                         <li><a href="https://wa.me/5563981329588" target="_blank" rel="noopener">WhatsApp: <span
                                     class="nowrap">+55 63 98132-9588</span></a></li>
-                        <li><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+                        <li><!--email_off--><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a><!--/email_off--></li>
                     </ul>
                     <p class="footer-title">Redes</p>
                     <ul class="footer-social">

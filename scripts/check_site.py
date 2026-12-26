@@ -139,6 +139,11 @@ def check_structure(page, pages, error):
             error(f"imagem sem alt: {image.get('src')}")
     if sum(name == "h1" for name, _ in page.headings) != 1 and "refresh" not in page.source[:2000]:
         error("a página precisa de exatamente um <h1>")
+    # O Cloudflare troca e-mails por "[email protected]" para quem não executa JavaScript
+    shown = re.sub(r"<!--email_off-->.*?<!--/email_off-->|<(script|style)\b.*?</\1>", "", page.source, flags=re.S)
+    shown = re.sub(r"<(?!a\b)[^>]*>", " ", shown)
+    for address in sorted(set(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", shown))):
+        error(f"e-mail fora de <!--email_off-->: {address}")
 
 
 def check_json_ld(page, error):
