@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gerado por scripts/sync_layout.py a partir de blog/index.html -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog de Luiz Carvalho</title>
+    <link>https://luizcarvalho.com/blog/</link>
+    <description>Blog de Luiz Carvalho: Inteligência Artificial na prática, prompts prontos para copiar, segurança de apps feitos com IA e casos reais de adoção.</description>
+    <language>pt-BR</language>
+    <atom:link href="https://luizcarvalho.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>IA no seu negócio sem cara de IA: o que levei ao Balanço Geral, da TV Record</title>
+      <link>https://luizcarvalho.com/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Na mídia</category>
+      <description>No Fica a Dica do Balanço Geral Manhã, da TV Jovem Record, Luiz Carvalho mostrou como pequenos negócios podem usar IA sem imagens genéricas.</description>
+    </item>
+    <item>
+      <title>Seu próximo cliente pode ser uma IA: o que levei ao SuperAtos 26</title>
+      <link>https://luizcarvalho.com/blog/palestra-ia-varejo-superatos-2026-palmas/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/palestra-ia-varejo-superatos-2026-palmas/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Palestras</category>
+      <description>Relato da palestra no SuperAtos 26, em Palmas: a regra do 1%, cinco oportunidades de IA no varejo, o caso DefGPT e ferramentas sem código.</description>
+    </item>
+    <item>
+      <title>Criei um app Windows do zero com IA usando a skill Sabatina</title>
+      <link>https://luizcarvalho.com/blog/app-windows-com-ia-skill-sabatina/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/app-windows-com-ia-skill-sabatina/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 -0300</pubDate>
+      <category>IA na Prática</category>
+      <description>Como criei um aplicativo Windows do zero com IA e a skill Sabatina, para enquadrar vídeos em tela dividida no OBS. Copie o prompt e instale grátis.</description>
+    </item>
+    <item>
+      <title>Terceirizar o pensamento para a IA: o alerta que levei ao JA 1ª Edição da TV Anhanguera</title>
+      <link>https://luizcarvalho.com/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Na mídia</category>
+      <description>No JA 1ª Edição, da TV Anhanguera, Luiz Carvalho explicou por que terceirizar o pensamento para a IA cria dependência e como usá-la para aprender.</description>
+    </item>
+    <item>
+      <title>IA em todas as profissões: o que levei à roda de conversa na Escola Estadual Vale do Sol</title>
+      <link>https://luizcarvalho.com/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Eventos</category>
+      <description>Luiz Carvalho participou como Especialista em Inteligência Artificial da roda de conversa sobre profissões do IFA na Escola Estadual Vale do Sol, em Palmas.</description>
+    </item>
+    <item>
+      <title>Startups no Ensino Médio: o que vi na banca do Start-Up Marista Palmas 2026</title>
+      <link>https://luizcarvalho.com/blog/startups-ensino-medio-marista-palmas-2026/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/startups-ensino-medio-marista-palmas-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Eventos</category>
+      <description>Luiz Carvalho foi avaliador do Start-Up Marista Palmas 2026. Alunos de 15 anos criaram startups, e quatro projetos disputam a incubadora da UFT.</description>
+    </item>
+    <item>
+      <title>20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro</title>
+      <link>https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Skill gratuita para Claude Code que transforma uma gravação de fala em um Reel com 20 efeitos, um em cada nome falado. Veja como funciona e como instalar.</description>
+    </item>
+    <item>
+      <title>Prompt de Cartão-Postal Digital: transforme qualquer foto em pôster geométrico com IA</title>
+      <link>https://luizcarvalho.com/blog/prompt-cartao-postal-digital-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/prompt-cartao-postal-digital-ia/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Prompts e IA</category>
+      <description>Copie o prompt em português que transforma qualquer foto do celular em um cartão-postal digital no estilo suíço modernista usando Gemini ou ChatGPT.</description>
+    </item>
+    <item>
+      <title>DefGPT no seminário da DPE-TO e PGE-TO: IA real no setor público</title>
+      <link>https://luizcarvalho.com/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/</guid>
+      <pubDate>Thu, 26 Nov 2026 12:00:00 -0300</pubDate>
+      <category>Eventos</category>
+      <description>DefGPT no Seminário de IA da DPE-TO e PGE-TO, em Palmas: servidor sem GPU, custo zero, ChatSummarizator (5x) e Clef-Flash (89% para 97%).</description>
+    </item>
+    <item>
+      <title>Eu levava quase uma hora para editar um vídeo. Hoje a IA edita tudo com este prompt</title>
+      <link>https://luizcarvalho.com/blog/prompt-editar-videos-com-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/prompt-editar-videos-com-ia/</guid>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0300</pubDate>
+      <category>IA na Prática</category>
+      <description>Prompt grátis para editar vídeos falados com IA no Claude Code, no Codex ou no Antigravity: corta silêncios e erros e põe legendas na cor da sua marca.</description>
+    </item>
+    <item>
+      <title>Como usei IA para transformar anúncios da OLX e do Facebook em um painel de oportunidades</title>
+      <link>https://luizcarvalho.com/blog/prompt-relatorio-oportunidades-compra-carro-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/prompt-relatorio-oportunidades-compra-carro-ia/</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0300</pubDate>
+      <category>IA na Prática</category>
+      <description>Passo a passo prático e prompt único para copiar o HTML da OLX e do Facebook Marketplace, comparar cada carro com a Tabela FIPE e gerar um painel interativo.</description>
+    </item>
+    <item>
+      <title>A skill que eu mais uso: a Sabatina faz a IA perguntar até não sobrar dúvida</title>
+      <link>https://luizcarvalho.com/blog/skill-sabatina-ia-pergunta-antes-de-executar/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/skill-sabatina-ia-pergunta-antes-de-executar/</guid>
+      <pubDate>Tue, 17 Nov 2026 12:00:00 -0300</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Skill grátis para Claude Code, Codex e outras IAs que faz perguntas em rodadas até não sobrar dúvida sobre o projeto. Veja como funciona e instale.</description>
+    </item>
+    <item>
+      <title>HackaRun 2026: o que eu avalio em um projeto de hackathon</title>
+      <link>https://luizcarvalho.com/blog/avaliador-hackarun-2026-unicatolica-palmas/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/avaliador-hackarun-2026-unicatolica-palmas/</guid>
+      <pubDate>Sat, 14 Nov 2026 12:00:00 -0300</pubDate>
+      <category>Eventos</category>
+      <description>Luiz Carvalho é avaliador do HackaRun 2026, hackathon da UniCatólica em Palmas (TO). Veja as missões, os cinco critérios da banca e quando é a final.</description>
+    </item>
+    <item>
+      <title>6 skills de animação para Reels: uma frase vira vídeo pronto</title>
+      <link>https://luizcarvalho.com/blog/skills-de-animacao-para-reels-com-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/skills-de-animacao-para-reels-com-ia/</guid>
+      <pubDate>Thu, 12 Nov 2026 12:00:00 -0300</pubDate>
+      <category>Ferramentas de IA</category>
+      <description>Instale 6 skills de animação para Claude Code, Codex e outras IAs. Uma frase vira um vídeo vertical pronto para Reels, sem After Effects e sem chave de API.</description>
+    </item>
+    <item>
+      <title>Como a IA está reinventando os negócios: o que mostrei no UniSaberes, em Gurupi</title>
+      <link>https://luizcarvalho.com/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/</guid>
+      <pubDate>Mon, 26 Oct 2026 12:00:00 -0300</pubDate>
+      <category>Palestras</category>
+      <description>Como foi a palestra sobre IA nos negócios no UniSaberes 2026, na UnirG, em Gurupi (TO): cinco formas, o caso DefGPT e o fit com IA.</description>
+    </item>
+    <item>
+      <title>Turma 1: como foi a noite em que gente que não programa colocou um CRM no ar</title>
+      <link>https://luizcarvalho.com/blog/turma-1-da-ideia-para-o-produto-com-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/turma-1-da-ideia-para-o-produto-com-ia/</guid>
+      <pubDate>Tue, 20 Oct 2026 12:00:00 -0300</pubDate>
+      <category>Treinamentos</category>
+      <description>Como foi a primeira turma do curso Da ideia para o produto com IA, em Palmas: 4 horas, 7 módulos e um CRM publicado na Base44 por quem não programa.</description>
+    </item>
+    <item>
+      <title>Você fez um app com IA? Então ele provavelmente tem furo de segurança, e este prompt encontra</title>
+      <link>https://luizcarvalho.com/blog/prompt-auditoria-seguranca-app-ia/</link>
+      <guid isPermaLink="true">https://luizcarvalho.com/blog/prompt-auditoria-seguranca-app-ia/</guid>
+      <pubDate>Fri, 07 Aug 2026 12:00:00 -0300</pubDate>
+      <category>Segurança e IA</category>
+      <description>App feito com IA funciona, mas quase nunca está seguro. Copie o prompt que verifica os 10 furos mais comuns e entrega o conserto de cada falha.</description>
+    </item>
+  </channel>
+</rss>
