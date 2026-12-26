@@ -42,10 +42,11 @@ corporativo ocupa de 8 a 16 horas e é totalmente customizado. A mentoria especi
 equipes de inovação sob demanda.
 
 Pergunta: Quanto custa uma palestra ou treinamento sobre Inteligência Artificial com Luiz Carvalho?
-Resposta: O investimento depende de quatro fatores: o formato escolhido, a duração, o tamanho do público e
-a necessidade de deslocamento. O valor é definido caso a caso. Para receber um orçamento, envie a data, a
-cidade, o formato e o número de participantes pelo formulário (https://luizcarvalho.com/#contato), pelo
-WhatsApp (+55 63 98132-9588) ou pelo e-mail contato@luizcarvalho.com.
+Resposta: Palestras e treinamentos custam a partir de R$ 500. O valor final depende de quatro fatores: o
+formato escolhido, a duração, o tamanho do público e a necessidade de deslocamento. Para receber um
+orçamento, envie a data, a cidade, o formato e o número de participantes pelo formulário
+(https://luizcarvalho.com/#contato), pelo WhatsApp (+55 63 98132-9588) ou pelo e-mail
+contato@luizcarvalho.com.
 
 Pergunta: O que é o DefGPT?
 Resposta: O DefGPT é a plataforma de Inteligência Artificial da Defensoria Pública do Estado do Tocantins,
@@ -158,5 +159,5 @@ evidência obrigatória (arquivo e linha) e proibição de alterar arquivos.
 - Como contratar: envie a data, a cidade, o formato desejado e o perfil do público; a proposta retorna com o conteúdo já adaptado ao setor
 
 ## Atualização
-- Última revisão deste arquivo e do conteúdo do site: 2026-12-25
+- Última revisão deste arquivo e do conteúdo do site: 2026-12-26
 - Publicação da versão atual do site: 2026-06-30
