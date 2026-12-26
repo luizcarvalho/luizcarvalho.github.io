@@ -1683,7 +1683,7 @@ a.video-card:hover .video-title {
 
 .awards-grid li {
     display: grid;
-    grid-template-columns: 4.25rem minmax(0, 1fr);
+    grid-template-columns: 5.5rem minmax(0, 1fr);
     gap: 1rem;
     align-items: center;
     line-height: 1.35;
@@ -1691,7 +1691,7 @@ a.video-card:hover .video-title {
 
 .awards-grid img {
     width: 100%;
-    height: 5rem;
+    height: 6.75rem;
     object-fit: contain;
 }
 
@@ -1708,6 +1708,21 @@ a.video-card:hover .video-title {
 @media (max-width: 1160px) {
     .awards-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .awards-grid li {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 760px) {
+    .awards-grid li {
+        grid-template-columns: 4.25rem minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .awards-grid img {
+        height: 5rem;
     }
 }
 
@@ -3320,6 +3335,22 @@ a.video-card:hover .video-title {
         .video-card:hover .play-button,
         .spotlight-media:hover .play-button {
             transform: scale(1.08);
+        }
+
+        /* Medals come forward to be read. They grow more to the left, away from the caption */
+        .awards-grid img {
+            transform-origin: 68% 50%;
+            transition: transform 0.2s var(--ease);
+        }
+
+        .awards-grid li:hover img {
+            transform: scale(1.5);
+        }
+    }
+
+    @media (hover: hover) and (max-width: 1160px) {
+        .awards-grid img {
+            transform-origin: 56% 50%;
         }
     }
 
