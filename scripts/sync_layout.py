@@ -5,6 +5,7 @@ index.html é a fonte do topo e do rodapé. blog/index.html é a fonte da ordem 
 posts. A partir das duas, este script atualiza:
 
   - o topo e o rodapé de todas as páginas;
+  - o código do Google Analytics das páginas indexáveis, inclusive as novas;
   - a versão (?v=AAAAMMDD) dos arquivos CSS e JS, lida do link de styles.css
     em index.html;
   - os três posts mais recentes na home;
@@ -12,8 +13,8 @@ posts. A partir das duas, este script atualiza:
   - o feed RSS do blog (blog/feed.xml) e o link para ele nas páginas do blog;
   - o <lastmod> de cada página em sitemap.xml, lido da <meta name="last-modified">.
 
-No HTML, só mexe entre os comentários <!-- topo -->, <!-- rodape -->, <!-- indice -->,
-<!-- vizinhos --> e <!-- ultimos-posts -->. Páginas sem esses comentários (por
+No HTML, só mexe entre os comentários <!-- topo -->, <!-- rodape -->, <!-- analytics -->,
+<!-- indice -->, <!-- vizinhos --> e <!-- ultimos-posts -->. Páginas sem esses comentários (por
 exemplo, a versão para impressão do portfólio) ficam como estão. A data
 "Conteúdo revisado e atualizado em" do rodapé é de cada página e é preservada.
 
@@ -233,6 +234,7 @@ def main():
     hub = (ROOT / "blog" / "index.html").read_text(encoding="utf-8")
     header = find(marked("topo"), home, "index.html").group(0)
     footer = find(marked("rodape"), home, "index.html").group(0)
+    analytics = find(marked("analytics"), home, "index.html").group(0)
     version = find(re.compile(r"/styles\.css\?v=([\w.-]+)"), home, "index.html").group(1)
     posts = posts_in_order(hub)
     order = {post["url"]: index for index, post in enumerate(posts)}
@@ -263,6 +265,10 @@ def main():
             text = re.sub(r'([ \t]*)(<link rel="canonical"[^>]*>)', rf"\1\2\n\1{FEED_LINK}", text, count=1)
         if meta(text, "robots").startswith("index"):
             indexable[url] = meta(text, "last-modified")
+            if marked("analytics").search(text):
+                text = marked("analytics").sub(lambda _: analytics, text)
+            else:
+                text = text.replace("</head>", f"{analytics}\n</head>", 1)
 
         if url in order:
             text = add_toc(text)

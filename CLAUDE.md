@@ -29,6 +29,7 @@ Run both, in this order, after any content change.
 There is no templating, so the repeated parts live in one place and `scripts/sync_layout.py` copies them:
 
 - **Header and footer**: edit them in `index.html`, between `<!-- topo -->` and `<!-- rodape -->` comments, then run the script. It also sets `aria-current` and turns `#contato` into `/#contato` on pages without the form. Never edit the header or footer of another page by hand.
+- **Google Analytics**: the GA4 tag (`<!-- analytics -->` in the `<head>` of `index.html`, `G-R1CR4R1F75`) is copied to every indexable page, new ones included. `noindex` pages and the Tela Dividida policy don't load it. `privacidade.html` describes this, so change both together.
 - **CSS/JS version**: change `?v=YYYYMMDD` on the `styles.css` link of `index.html` and run the script. Do this on every CSS or JS change, or returning visitors keep the old file.
 - **Blog lists**: `blog/index.html` is the source of the post order. From it, the script writes the three latest posts on the home (`<!-- ultimos-posts -->`), the previous/next links of each post (`<!-- vizinhos -->`) and `blog/feed.xml`.
 - **Post index**: the "Neste post" list (`<!-- indice -->`) comes from the `<h2>`s of the post.
@@ -153,5 +154,4 @@ What the script can't see:
 
 ## Notes
 - `_arts/` holds source design assets (logos, fonts) that are not directly published/referenced by the site — don't assume files here are live.
-- Google Analytics (`gtag.js`) is loaded directly in the `<head>` of the home, the service pages and `calculadora/`. The blog, `about.html`, `privacidade.html` and `mediakit/` don't load it.
 
