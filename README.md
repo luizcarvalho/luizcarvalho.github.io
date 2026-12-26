@@ -1,52 +1,57 @@
 # luizcarvalho.com
 
-https://darryllstinson.com/
+Site pessoal de **Luiz Carvalho**: palestras, treinamentos e desenvolvimento de software com Inteligência Artificial.
 
-Site pessoal de **Luiz Carvalho** — Palestras e Treinamentos em Inteligência Artificial.
+É um site estático (HTML, CSS e JavaScript puro, sem etapa de build), hospedado no GitHub Pages em [luizcarvalho.com](https://luizcarvalho.com). O formulário de contato e o feed do Medium usam Cloudflare Workers.
 
-Site estático (HTML + CSS + JavaScript puro, **sem Jekyll**), hospedado no GitHub Pages
-no domínio [luizcarvalho.com](https://luizcarvalho.com).
-
-## Estrutura
-
-```
-.
-├── index.html        # Página única (landing page) com todas as seções
-├── styles.css        # Estilos (dark mode, glassmorphism)
-├── script.js         # Navegação, animações e conteúdo dinâmico
-├── privacidade.html  # Política de privacidade
-├── assets/images/    # Favicon
-├── _arts/            # Fontes de arte/logos (design source, não publicado)
-├── CNAME             # Domínio customizado (luizcarvalho.com)
-└── .nojekyll         # Desativa o processamento Jekyll no GitHub Pages
-```
-
-## Conteúdo dinâmico
-
-O `script.js` carrega informações em tempo real, sem necessidade de build:
-
-- **Artigos (Cases de Sucesso):** consumidos do feed RSS do Medium
-  (`medium.com/feed/luizcarvalho-com/tagged/Palestra`) via API `rss2json`.
-- **Vídeos:** lista de palestras gravadas no YouTube, com thumbnails e player embutido.
-- **Ano do rodapé:** atualizado automaticamente.
-
-## Seções da página
-
-Hero (com foto de capa), Sobre o Programa, Serviços, Conteúdo Programático,
-Cases de Sucesso (RSS), Vídeos (YouTube), Sobre o Palestrante, Público-Alvo,
-Formatos, CTA de contato e rodapé.
-
-## Desenvolvimento
-
-Por ser um site estático, basta abrir o `index.html` no navegador ou servir a pasta:
+## Rodar no computador
 
 ```bash
 python3 -m http.server 8000
 # acesse http://localhost:8000
 ```
 
-## Deploy
+## Antes de publicar
 
-GitHub Pages publica diretamente a partir da raiz do repositório (branch configurada
-nas opções do repositório). O arquivo `.nojekyll` garante que os arquivos sejam
-servidos como estáticos, sem a etapa de build do Jekyll.
+```bash
+python3 scripts/sync_layout.py   # copia topo, rodapé e listas do blog para todas as páginas
+python3 scripts/check_site.py    # confere links, dados estruturados, FAQ, datas e textos
+```
+
+O topo e o rodapé são editados só em `index.html`. O primeiro script leva a mudança para as outras páginas.
+
+## Estrutura
+
+```
+.
+├── index.html            # Página inicial: resumo de tudo
+├── palestras/            # Portfólio de palestras (portfolio/ é a versão para impressão)
+├── treinamentos/         # Formatos, conteúdo e turmas
+├── desenvolvimento/      # Projetos entregues e frentes de trabalho
+├── blog/                 # Um post por pasta; feed.xml é gerado por script
+├── calculadora/          # Quanto custa criar um aplicativo?
+├── mediakit/             # Bio, fotos, logos e cores
+├── about.html            # Biografia e credenciais
+├── privacidade.html      # Política de privacidade (LGPD)
+├── 404.html              # Página não encontrada
+├── styles.css            # Estilos do site inteiro
+├── script.js             # Página inicial: artigos do Medium
+├── assets/               # Imagens, fontes e scripts comuns
+├── scripts/              # Sincronização, conferência e geração de arquivos
+├── workers/              # Cloudflare Workers: contato e feed do Medium
+├── llms.txt              # Resumo do site para IAs
+├── sitemap.xml           # Páginas para os buscadores
+└── _arts/                # Arquivos-fonte de arte e logos
+```
+
+## Formulário de contato
+
+O envio vai para o Worker em `workers/contato/`, que grava a mensagem em um banco D1 e avisa por e-mail. O passo a passo para publicar está em [`workers/contato/README.md`](workers/contato/README.md).
+
+## Publicação
+
+O GitHub Pages publica a partir da raiz do repositório. O arquivo `.nojekyll` desativa o Jekyll. Os Workers são publicados à parte, com `npx wrangler@4 deploy` dentro da pasta de cada um.
+
+## Referências
+
+- https://darryllstinson.com/

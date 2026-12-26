@@ -46,3 +46,6 @@ Icon
 
 # Impeccable design-audit reports (local)
 .impeccable/
+
+# Python (cache dos scripts)
+__pycache__/
