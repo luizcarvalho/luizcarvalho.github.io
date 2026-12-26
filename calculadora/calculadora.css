@@ -1,69 +1,51 @@
 /* ==========================================================================
    CALCULADORA — "Quanto custa criar um aplicativo?"
    Complementa styles.css. Todos os valores vêm dos tokens em :root.
+
+   A pergunta ocupa o lado claro e o preço, o lado escuro. O preço muda a cada
+   resposta, então a pessoa vê o peso de cada escolha.
    ========================================================================== */
 
-.calc-page {
-    /* A navbar é fixa: abre espaço abaixo dela. */
-    padding-top: clamp(6rem, 12vw, 8.5rem);
-    padding-bottom: clamp(3rem, 8vw, 6rem);
-}
-
-/* Impede que o scrollIntoView jogue o topo das seções sob a navbar fixa. */
-.calc-intro,
-.calc-quiz,
-.calc-result {
-    scroll-margin-top: clamp(5.5rem, 11vw, 7.5rem);
-}
-
-/* ---------- Intro ---------- */
-.calc-intro {
-    max-width: 46ch;
-    padding-block: clamp(1rem, 4vw, 3rem);
-}
-
-.calc-intro .breadcrumb {
-    margin-bottom: 1.5rem;
-}
-
-.calc-title {
-    font-size: clamp(2.1rem, 5.4vw, 3.6rem);
-    letter-spacing: -0.02em;
-}
-
-.calc-lead {
-    margin-top: 1.2rem;
-    margin-bottom: 2rem;
-    color: var(--ink-2);
-    font-size: 1.125rem;
-    max-width: 52ch;
-}
-
-.calc-disclaimer {
-    margin-top: 1.1rem;
-    font-size: 0.9375rem;
-    color: var(--ink-3);
-    max-width: 48ch;
-}
-
-/* ---------- Quiz ---------- */
-.calc-quiz {
-    max-width: 780px;
-    padding: clamp(1.5rem, 4vw, 2.5rem);
-    background: var(--paper-2);
-    border: 1px solid var(--line);
+.calc-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 20rem);
+    border: 1px solid var(--line-strong);
     border-radius: var(--r-lg);
-    box-shadow: var(--shadow);
+    overflow: hidden;
+    background: var(--paper);
+    scroll-margin-top: 5.5rem;
+}
+
+.calc-panel[hidden] {
+    display: none;
+}
+
+.calc-main {
+    padding: clamp(1.4rem, 3.5vw, 2.5rem);
+}
+
+/* Mesma altura em todas as perguntas: o painel não pula entre os passos */
+@media (min-width: 861px) {
+    #calc-quiz .calc-main {
+        min-height: 33.75rem;
+    }
+}
+
+/* ---------- Pergunta ---------- */
+.calc-step {
+    color: var(--ink-2);
+    font-weight: 500;
 }
 
 .calc-progress {
     height: 4px;
+    margin-top: 0.7rem;
     border-radius: 999px;
     background: var(--paper-3);
     overflow: hidden;
 }
 
-.calc-progress-bar {
+.calc-progress > div {
     height: 100%;
     width: 0;
     border-radius: inherit;
@@ -71,100 +53,60 @@
     transition: width var(--t);
 }
 
-.calc-quiz-head {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1.5rem;
-    justify-content: space-between;
-    align-items: baseline;
-    margin-top: 1.4rem;
-    font-size: 0.85rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--ink-3);
+.calc-main h2 {
+    margin-top: clamp(1.25rem, 3vw, 1.9rem);
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+    line-height: 1.12;
 }
 
-.calc-running strong {
-    color: var(--clay);
-    font-variant-numeric: tabular-nums;
-}
-
-.calc-question {
-    margin-top: 0.9rem;
-    font-size: clamp(1.5rem, 3.4vw, 2.1rem);
-    letter-spacing: -0.015em;
-}
-
-.calc-question:focus {
+/* O foco vai ao título só para o leitor de tela anunciar a pergunta */
+.calc-main h2:focus,
+.calc-price-block h2:focus {
     outline: none;
 }
 
 .calc-hint {
-    margin-top: 0.7rem;
-    color: var(--ink-3);
-    font-size: 0.9375rem;
+    margin-top: 0.6rem;
+    color: var(--ink-2);
 }
 
-/* ---------- Opções ---------- */
 .calc-options {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
-    margin-top: 1.75rem;
+    align-content: start;
+    margin-top: 1.5rem;
 }
 
 .calc-option {
     display: grid;
-    grid-template-columns: auto 1fr;
-    align-items: center;
-    gap: 0.25rem 0.85rem;
-    padding: 1.05rem 1.15rem;
+    align-content: center;
+    gap: 0.15rem;
+    min-height: 4.5rem;
+    padding: 0.9rem 1.15rem;
     text-align: left;
-    font-family: inherit;
-    font-size: 1rem;
+    font: inherit;
     color: var(--ink);
     background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: var(--r);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--r-sm);
     cursor: pointer;
-    transition: border-color var(--t-fast), background var(--t-fast),
-        transform var(--t-fast), box-shadow var(--t-fast);
+    transition: border-color var(--t-fast), background var(--t-fast);
 }
 
 .calc-option:hover {
-    border-color: var(--clay-line);
-    background: var(--clay-tint);
-    transform: translateY(-1px);
-    box-shadow: var(--shadow-sm);
-}
-
-.calc-option:active {
-    transform: translateY(0);
-}
-
-.calc-option.is-selected {
     border-color: var(--clay);
     background: var(--clay-tint);
 }
 
-.calc-option-key {
-    display: grid;
-    place-items: center;
-    width: 1.6rem;
-    height: 1.6rem;
-    border-radius: 50%;
+.calc-option:active {
     background: var(--paper-3);
-    color: var(--ink-2);
-    font-size: 0.78rem;
-    font-weight: 700;
-    font-variant-numeric: tabular-nums;
-    transition: background var(--t-fast), color var(--t-fast);
 }
 
-.calc-option:hover .calc-option-key,
-.calc-option.is-selected .calc-option-key {
-    background: var(--clay);
-    color: var(--paper);
+.calc-option[aria-pressed="true"] {
+    border-color: var(--clay);
+    background: var(--clay-tint);
+    box-shadow: inset 0 0 0 1px var(--clay);
 }
 
 .calc-option-label {
@@ -173,192 +115,432 @@
 }
 
 .calc-option-note {
-    grid-column: 2;
-    color: var(--ink-3);
-    font-size: 0.875rem;
+    color: var(--ink-2);
+    font-size: 0.95rem;
     line-height: 1.4;
 }
 
-/* ---------- Voltar / refazer ---------- */
-.calc-back {
-    margin-top: 1.75rem;
-    padding: 0.4em 0;
-    font-family: inherit;
-    font-size: 0.9375rem;
-    color: var(--ink-3);
-    background: none;
-    border: none;
-    cursor: pointer;
-    transition: color var(--t-fast);
+#calc-quiz .calc-main {
+    display: flex;
+    flex-direction: column;
 }
 
-.calc-back:hover {
-    color: var(--clay);
+.calc-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 1.5rem;
+    min-height: 2.75rem;
+    margin-top: auto;
+    padding-top: 1.25rem;
+}
+
+.calc-keys {
+    color: var(--ink-2);
+    font-size: 0.95rem;
+}
+
+@media (hover: none) {
+    .calc-keys {
+        display: none;
+    }
+}
+
+.calc-back,
+.calc-edit {
+    padding: 0.6rem 0;
+    font: inherit;
+    font-weight: 600;
+    color: var(--clay-deep);
+    background: none;
+    border: 0;
+    text-decoration: underline;
+    text-decoration-color: var(--clay-line);
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+}
+
+.calc-back:hover,
+.calc-edit:hover {
+    color: var(--ink);
+    text-decoration-color: currentColor;
+}
+
+/* ---------- Preço ---------- */
+.calc-side {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.4rem, 3vw, 2.25rem);
+    background: var(--stage);
+    color: var(--on-stage);
+}
+
+.calc-side-label {
+    color: var(--on-stage-2);
+}
+
+.calc-side-price {
+    margin-top: 0.35rem;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(2.1rem, 4vw, 2.75rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.calc-side dl {
+    margin-top: 1.5rem;
+    border-top: 1px solid var(--stage-line);
+}
+
+.calc-side dl > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.7rem;
+    border-bottom: 1px solid var(--stage-line);
+}
+
+.calc-side dt {
+    color: var(--on-stage-2);
+}
+
+.calc-side dd {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.calc-side-note {
+    margin-top: auto;
+    padding-top: 1.5rem;
+    color: var(--on-stage-2);
+    font-size: 0.95rem;
+    line-height: 1.5;
 }
 
 /* ---------- Resultado ---------- */
 .calc-result {
-    max-width: 780px;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
 }
 
-.calc-price-card {
-    padding: clamp(1.75rem, 5vw, 3rem);
-    text-align: center;
-    color: var(--on-stage);
+.calc-price-block {
+    padding: clamp(1.5rem, 4vw, 2.75rem);
     background: var(--stage);
-    border-radius: var(--r-lg);
-    box-shadow: var(--shadow-lg);
+    color: var(--on-stage);
 }
 
-.calc-price-label {
-    font-size: 0.82rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+.calc-price-block h2 {
+    font-family: var(--body);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0;
     color: var(--on-stage-2);
 }
 
 .calc-price {
-    margin-top: 0.5rem;
+    margin-top: 0.4rem;
     font-family: var(--display);
     font-weight: 700;
-    font-size: clamp(2.6rem, 8vw, 4.4rem);
-    line-height: 1.04;
+    font-size: clamp(2.75rem, 6.5vw, 4.25rem);
+    line-height: 1.02;
     letter-spacing: -0.03em;
     font-variant-numeric: tabular-nums;
 }
 
-.calc-price-meta {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.5rem 2rem;
-    margin-top: 1.4rem;
-    padding-top: 1.4rem;
-    border-top: 1px solid var(--stage-line);
+.calc-formula {
+    margin-top: 0.75rem;
     color: var(--on-stage-2);
-    font-size: 0.9375rem;
 }
 
-.calc-price-meta strong {
-    color: var(--on-stage);
+.calc-compare-title {
+    margin-top: 2rem;
+    font-weight: 600;
+}
+
+.calc-compare {
+    margin-top: 0.6rem;
+    border-top: 1px solid var(--stage-line);
+}
+
+.calc-compare > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-block: 0.7rem;
+    border-bottom: 1px solid var(--stage-line);
+    color: var(--on-stage-2);
+}
+
+.calc-compare dd {
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.calc-compare > div[data-atual] {
+    color: var(--on-stage);
+    font-weight: 600;
 }
 
 .calc-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.85rem;
-    margin-top: 1.75rem;
+    gap: 0.75rem;
+    margin-top: 2rem;
 }
 
-.calc-subtitle {
-    margin-top: 3rem;
-    margin-bottom: 1.1rem;
-    font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+.calc-actions .btn-secondary {
+    --btn-fg: var(--on-stage);
+    border-color: var(--on-stage-2);
 }
 
-/* ---------- Resumo das respostas ---------- */
-.calc-summary {
-    border: 1px solid var(--line);
-    border-radius: var(--r);
-    overflow: hidden;
+.calc-actions .btn-secondary:hover {
+    background: var(--on-stage);
+    border-color: var(--on-stage);
+    color: var(--stage);
 }
 
-.calc-summary-row {
+.calc-actions-note {
+    margin-top: 1rem;
+    color: var(--on-stage-2);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.calc-answers-block h3 {
+    font-size: 1.3rem;
+}
+
+#calc-answers {
+    list-style: none;
+    margin-top: 0.75rem;
+    padding: 0;
+}
+
+#calc-answers li {
     display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 0.15rem 1rem;
-    padding: 0.9rem 1.15rem;
-    background: var(--paper-2);
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 0.25rem 1.1rem;
+    align-items: center;
+    padding-block: 0.4rem;
+    border-top: 1px solid var(--line);
 }
 
-.calc-summary-row + .calc-summary-row {
-    border-top: 1px solid var(--line-soft);
-}
-
-.calc-summary-q {
-    grid-column: 1;
-    color: var(--ink-3);
-    font-size: 0.85rem;
+.calc-answer-text {
+    display: grid;
     line-height: 1.4;
 }
 
-.calc-summary-a {
-    grid-column: 1;
-    font-weight: 600;
+.calc-answer-text > span {
+    color: var(--ink-2);
+    font-size: 0.95rem;
 }
 
-.calc-summary-w {
-    grid-column: 2;
-    grid-row: 1 / span 2;
-    align-self: center;
-    color: var(--clay);
-    font-size: 0.9375rem;
-    font-weight: 600;
+.calc-answer-weight {
+    color: var(--ink-2);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
 }
 
-/* ---------- Metodologia + FAQ ---------- */
-.calc-method p,
-.calc-faq p {
-    max-width: var(--measure);
-    color: var(--ink-2);
+/* ---------- Tabelas ---------- */
+.calc-table-wrap {
+    overflow-x: auto;
+    border-block: 1px solid var(--line);
 }
 
-.calc-method p + p,
-.calc-faq p {
-    margin-top: 0.9rem;
+.calc-table-wrap + .answer-block {
+    margin-top: clamp(2.75rem, 5vw, 4rem);
 }
 
-.calc-method a,
-.calc-faq a {
-    color: var(--clay);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+.calc-table {
+    width: 100%;
+    border-collapse: collapse;
+    line-height: 1.45;
 }
 
-.calc-faq {
-    max-width: 780px;
-    margin-top: clamp(3rem, 8vw, 5rem);
-    padding-top: clamp(2rem, 5vw, 3rem);
+.calc-table th,
+.calc-table td {
+    padding: 0.95rem 1.25rem 0.95rem 0;
+    text-align: left;
+    vertical-align: top;
     border-top: 1px solid var(--line);
 }
 
-.calc-faq h3 {
-    margin-top: 2rem;
-    font-size: 1.0625rem;
+.calc-table thead th {
+    border-top: 0;
+    border-bottom: 1px solid var(--ink);
+    font-weight: 600;
+    vertical-align: bottom;
 }
 
-.calc-faq-list {
-    margin-top: 0.9rem;
+.calc-table th small {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 400;
     color: var(--ink-2);
 }
 
-.calc-faq-list li {
-    padding-left: 1.1rem;
-    position: relative;
+.calc-table td {
+    color: var(--ink-2);
 }
 
-.calc-faq-list li::before {
-    content: "";
-    position: absolute;
-    left: 0;
-    top: 0.72em;
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: var(--clay-line);
+.calc-table .num {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.calc-table .num:last-child {
+    padding-right: 0;
+}
+
+.calc-examples th[scope="row"] {
+    max-width: 30rem;
+}
+
+.calc-table-note {
+    margin-top: 1rem;
+    color: var(--ink-2);
+}
+
+@media (max-width: 860px) {
+
+    .calc-panel,
+    .calc-result {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    /* No celular o preço vira uma faixa curta, logo abaixo das opções */
+    .calc-side {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+        gap: 0.25rem 1.5rem;
+        padding-block: 1.1rem;
+    }
+
+    .calc-side-price {
+        grid-column: 1;
+        margin-top: 0;
+        font-size: 1.9rem;
+    }
+
+    .calc-side dl {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        margin-top: 0;
+        border: 0;
+    }
+
+    .calc-side dl > div {
+        padding-block: 0.1rem;
+        border: 0;
+    }
+
+    .calc-side-note {
+        display: none;
+    }
+}
+
+/* Exemplos no celular: projeto na primeira linha, os quatro números na segunda */
+@media (max-width: 680px) {
+
+    .calc-examples,
+    .calc-examples thead,
+    .calc-examples tbody {
+        display: block;
+    }
+
+    .calc-examples tr {
+        display: grid;
+        grid-template-columns: 0.75fr repeat(3, 1fr);
+        column-gap: 0.5rem;
+        padding-block: 0.9rem;
+        border-top: 1px solid var(--line);
+    }
+
+    .calc-examples thead tr {
+        border-top: 0;
+        border-bottom: 1px solid var(--ink);
+    }
+
+    .calc-examples tbody tr:first-child {
+        border-top: 0;
+    }
+
+    .calc-examples tr > th,
+    .calc-examples tr > td {
+        min-width: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .calc-examples th[scope="row"] {
+        grid-column: 1 / -1;
+        margin-bottom: 0.55rem;
+    }
+
+    .calc-examples thead th:first-child {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+    }
+
+    .calc-examples .num:nth-child(2) {
+        text-align: left;
+    }
+}
+
+@media (max-width: 560px) {
+    .calc-options {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0.6rem;
+    }
+
+    .calc-option {
+        min-height: 3.75rem;
+        padding-block: 0.75rem;
+    }
+
+    #calc-answers li {
+        grid-template-columns: minmax(0, 1fr) auto;
+        column-gap: 1rem;
+    }
+
+    .calc-answer-text {
+        grid-row: 1 / span 2;
+    }
+
+    .calc-answer-weight {
+        align-self: end;
+        text-align: right;
+    }
+
+    .calc-edit {
+        padding-block: 0.35rem;
+        text-align: right;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
     .calc-option,
-    .calc-progress-bar {
+    .calc-progress > div {
         transition: none;
     }
+}
 
-    .calc-option:hover {
-        transform: none;
+/* ---------- Movimento (regras na seção MOTION de styles.css) ----------
+   As perguntas e a contagem do preço são animadas em calculadora.js. */
+@media screen and (prefers-reduced-motion: no-preference) {
+    .calc-result:not([hidden]) {
+        animation: rise-in 0.45s var(--ease);
+    }
+
+    .calc-progress > div {
+        transition: width 0.5s var(--ease);
     }
 }

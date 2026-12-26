@@ -1,165 +1,289 @@
 /* ==========================================================================
    BLOG — extends styles.css ("Keynote")
-   Editorial post list + long-form article typography. Tokens come from :root
+   Post index with a theme filter + long-form article. Tokens come from :root
    in styles.css; nothing new is hardcoded here.
    ========================================================================== */
 
-/* ---------- Post list (blog index) ---------- */
+/* ---------- Post index ---------- */
 
-.post-list {
-    max-width: 74ch;
-    margin-top: clamp(1.5rem, 4vw, 2.5rem);
-    border-top: 1px solid var(--line);
-}
-
-.post-row {
-    display: block;
-    padding: clamp(1.5rem, 3.5vw, 2.25rem) 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.post-row-meta {
+.post-filter {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.6rem;
-    font-size: 0.82rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    font-weight: 700;
-    color: var(--ink-3);
+    gap: 0.5rem;
+    margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
 }
 
-.post-row-meta .tag {
-    color: var(--clay-deep);
+.post-filter[hidden] {
+    display: none;
 }
 
-.post-row-meta .sep {
-    color: var(--line);
-}
-
-.post-row h2 {
-    font-size: clamp(1.35rem, 3vw, 1.9rem);
+.post-filter button {
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 500;
     line-height: 1.2;
-    margin-top: 0.7rem;
-}
-
-.post-row h2 a {
+    padding: 0.65em 1.1em;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: transparent;
     color: var(--ink);
-    text-decoration: none;
-    transition: color var(--t-fast);
+    cursor: pointer;
+    transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
 }
 
-.post-row h2 a:hover {
-    color: var(--clay-deep);
+.post-filter button:hover {
+    border-color: var(--ink);
 }
 
-.post-row p {
-    margin-top: 0.75rem;
-    color: var(--ink-2);
-    line-height: 1.65;
-    max-width: 62ch;
+.post-filter button[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--paper);
 }
 
-.post-row-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    margin-top: 1rem;
-    font-weight: 700;
-    font-size: 0.95rem;
-    color: var(--clay-deep);
-    text-decoration: none;
-    border-bottom: 1px solid var(--clay-line);
-    transition: color var(--t-fast);
+.post-filter [role="status"] {
+    margin-left: auto;
+    color: var(--ink-3);
+    font-size: 0.98rem;
 }
 
-.post-row-link:hover {
-    color: var(--ink);
+/* The newest post opens the page; it goes back to the grid when filtering */
+@media (min-width: 961px) {
+    .post-cards:not([data-filtrado]) .post-card-lead {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        column-gap: clamp(1.75rem, 4vw, 3.25rem);
+        align-items: center;
+        padding-bottom: 0.75rem;
+    }
+
+    .post-cards:not([data-filtrado]) .post-card-lead h2 {
+        font-size: clamp(1.8rem, 3vw, 2.4rem);
+        line-height: 1.08;
+    }
+
+    .post-cards:not([data-filtrado]) .post-card-lead .post-card-desc {
+        font-size: 1.0625rem;
+    }
 }
 
-/* ---------- Article shell ---------- */
+/* ---------- Article shell: index beside the text ---------- */
+
+.article-head .title {
+    font-size: clamp(1.95rem, 4.2vw, 3.1rem);
+    line-height: 1.06;
+    max-width: 24ch;
+}
 
 .article-head .lead {
-    max-width: 72ch;
+    max-width: 64ch;
 }
 
+/* The dot sits in the space before each item. The clip hides the one that
+   starts a line, so no line begins or ends with a loose dot. */
 .article-meta {
+    --dot: 1.35rem;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.6rem;
-    margin-top: 1.35rem;
-    font-size: 0.9rem;
+    row-gap: 0.25rem;
+    margin: 1.35rem 0 0 calc(-1 * var(--dot));
+    clip-path: inset(-0.5rem -0.5rem -0.5rem var(--dot));
+    font-size: 0.98rem;
     color: var(--ink-3);
+}
+
+.article-meta > .sep {
+    display: none;
+}
+
+.article-meta > * {
+    position: relative;
+    padding-left: var(--dot);
+}
+
+.article-meta > *::before {
+    content: "·";
+    position: absolute;
+    left: 0;
+    width: var(--dot);
+    text-align: center;
+    color: var(--ink-3);
+    font-weight: 400;
 }
 
 .article-meta a {
     color: var(--ink-2);
     font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px solid var(--line);
-    transition: color var(--t-fast);
+    border-bottom: 1px solid var(--line-strong);
 }
 
 .article-meta a:hover {
     color: var(--clay-deep);
+    border-bottom-color: currentColor;
 }
 
 .article-meta .tag {
     color: var(--clay-deep);
-    font-weight: 700;
+    font-weight: 600;
 }
 
-.article-meta .sep {
-    color: var(--line);
-}
-
-/* Segunda linha de metadados: local e data de um evento */
 .article-meta.event-meta {
-    margin-top: 0.5rem;
+    margin-top: 0.35rem;
 }
 
-/* Mesma largura útil do título (.shell) */
+.article-layout {
+    display: grid;
+    /* Text, figures and blocks share one column that ends at the right edge */
+    grid-template-columns: minmax(15rem, 1fr) minmax(0, 43rem);
+    column-gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+}
+
+.toc {
+    position: sticky;
+    top: calc(var(--nav-h) + 1.5rem);
+    max-height: calc(100vh - var(--nav-h) - 3rem);
+    overflow-y: auto;
+    font-size: 0.98rem;
+    line-height: 1.4;
+}
+
+.toc summary {
+    list-style: none;
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.12rem;
+    letter-spacing: -0.01em;
+}
+
+.toc summary::-webkit-details-marker {
+    display: none;
+}
+
+.toc ol {
+    list-style: none;
+    margin-top: 0.75rem;
+}
+
+.toc a {
+    display: block;
+    padding-block: 0.42rem;
+    color: var(--ink-2);
+}
+
+.toc a:hover {
+    color: var(--ink);
+}
+
+.toc a[aria-current="true"] {
+    color: var(--clay-deep);
+    font-weight: 600;
+}
+
+@media (min-width: 861px) {
+    /* Always open here: the heading is a title, not a switch */
+    .toc summary {
+        pointer-events: none;
+    }
+}
+
+@media (max-width: 860px) {
+    .article-layout {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 1.75rem;
+    }
+
+    .toc {
+        position: static;
+        max-height: none;
+        border-block: 1px solid var(--line);
+    }
+
+    .toc summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-block: 0.9rem;
+        cursor: pointer;
+    }
+
+    .toc summary::after {
+        content: "";
+        width: 1.2rem;
+        height: 1.2rem;
+        background: currentColor;
+        -webkit-mask: var(--i-arrow) center / contain no-repeat;
+        mask: var(--i-arrow) center / contain no-repeat;
+        transform: rotate(90deg);
+        transition: transform var(--t-fast);
+    }
+
+    .toc details[open] summary::after {
+        transform: rotate(-90deg);
+    }
+
+    .toc ol {
+        margin-top: 0;
+        padding-bottom: 0.9rem;
+    }
+
+    .toc a {
+        padding-block: 0.55rem;
+    }
+}
+
+/* ---------- Article text ---------- */
+
+/* On a tablet the column is the page: the text grows with it, so a line keeps
+   about 80 characters */
 .article-body {
-    max-width: none;
+    font-size: clamp(1.125rem, 2.55vw, 1.35rem);
 }
 
-/* Text keeps a readable measure; figures, galleries and blocks keep the full column */
-.article-body > p,
-.article-body > ul,
-.article-body > ol,
-.article-body > h2,
-.article-body > h3,
-.article-body .callout,
-.article-body .steps,
-.article-body .prompt-note {
-    max-width: var(--measure);
+@media (min-width: 861px) {
+    .article-body {
+        font-size: 1.2rem;
+    }
+}
+
+.article-body > :first-child {
+    margin-top: 0;
 }
 
 .article-body h2 {
-    font-size: clamp(1.35rem, 2.8vw, 1.85rem);
-    line-height: 1.2;
-    margin-top: clamp(2.25rem, 5vw, 3.25rem);
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    line-height: 1.12;
+    margin-top: clamp(2.5rem, 5vw, 3.5rem);
     margin-bottom: 0.85rem;
 }
 
 .article-body h3 {
-    font-family: var(--display);
-    font-size: clamp(1.08rem, 2.1vw, 1.25rem);
-    font-weight: 700;
-    line-height: 1.3;
+    font-size: clamp(1.2rem, 2.1vw, 1.4rem);
+    line-height: 1.2;
     margin-top: clamp(1.75rem, 3.5vw, 2.25rem);
     margin-bottom: 0.6rem;
 }
 
-.article-body p {
+.article-body p,
+.article-body li {
     color: var(--ink-2);
-    line-height: 1.72;
+    line-height: 1.7;
 }
 
-.article-body p + p {
+/* One rhythm for every pair of blocks in the text */
+.article-body > * + p,
+.article-body > * + ul,
+.article-body > * + ol,
+.article-body > * + .steps {
     margin-top: 1.1rem;
+}
+
+.article-body > h2 + *,
+.article-body > h3 + * {
+    margin-top: 0;
 }
 
 .article-body strong {
@@ -167,34 +291,29 @@
     font-weight: 700;
 }
 
-.article-body a {
+.article-body a:not(.btn),
+.author-box a {
     color: var(--clay-deep);
     font-weight: 600;
-    text-decoration: none;
     border-bottom: 1px solid var(--clay-line);
-    transition: color var(--t-fast);
+    transition: color var(--t-fast), border-color var(--t-fast);
 }
 
-.article-body a:hover {
+.article-body a:not(.btn):hover,
+.author-box a:hover {
     color: var(--ink);
+    border-bottom-color: currentColor;
 }
 
 .article-body ul,
 .article-body ol {
-    margin-top: 1.1rem;
-    padding-left: 1.35rem;
     display: grid;
     gap: 0.5rem;
+    padding-left: 1.35rem;
 }
 
-.article-body ul + p,
-.article-body ol + p {
-    margin-top: 1.1rem;
-}
-
-.article-body li {
-    color: var(--ink-2);
-    line-height: 1.65;
+.article-body ul {
+    list-style: disc;
 }
 
 .article-body li::marker {
@@ -208,23 +327,50 @@
     margin-block: clamp(2.25rem, 5vw, 3rem);
 }
 
-/* Inline code */
+.article-body hr + h2 {
+    margin-top: 0;
+}
+
 .article-body code {
     font-family: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
     font-size: 0.88em;
     background: var(--paper-3);
-    border: 1px solid var(--line);
-    border-radius: var(--r-sm);
-    padding: 0.1em 0.38em;
+    border-radius: 5px;
+    padding: 0.12em 0.38em;
     color: var(--ink);
-    word-break: break-word;
+    overflow-wrap: anywhere;
 }
 
-/* ---------- Steps (numbered editorial list) ---------- */
+/* ---------- Answer block: the quotable summary, on its own ground ---------- */
 
-.steps {
+.article-body > .answer-block:first-child {
+    margin-top: 0;
+}
+
+.article-body .answer-block {
+    display: block;
+    margin-block: clamp(1.5rem, 3.5vw, 2.25rem);
+    padding: clamp(1.25rem, 3vw, 1.9rem);
+    background: var(--paper-2);
+    border: 0;
+    border-radius: var(--r);
+}
+
+.article-body .answer-block h2,
+.article-body .answer-block h3 {
+    font-size: clamp(1.25rem, 2.2vw, 1.5rem);
+    line-height: 1.18;
+    margin-block: 0 0.7rem;
+}
+
+.article-body .answer-block p {
+    columns: 1;
+}
+
+/* ---------- Steps ---------- */
+
+.article-body .steps {
     counter-reset: step;
-    margin-top: clamp(1.25rem, 3vw, 1.75rem);
     display: grid;
     gap: 1.1rem;
     padding-left: 0;
@@ -234,65 +380,59 @@
 .steps li {
     counter-increment: step;
     position: relative;
-    padding-left: 2.6rem;
-    color: var(--ink-2);
-    line-height: 1.68;
+    padding-left: 2.75rem;
 }
 
 .steps li::before {
     content: counter(step);
     position: absolute;
     left: 0;
-    top: 0.05em;
-    width: 1.85rem;
-    height: 1.85rem;
+    top: 0.02em;
+    width: 1.95rem;
+    height: 1.95rem;
     display: grid;
     place-items: center;
     border-radius: 999px;
     background: var(--clay-tint);
-    border: 1px solid var(--clay-line);
     color: var(--clay-deep);
     font-family: var(--display);
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 1rem;
+    line-height: 1;
 }
 
 /* ---------- Callout ---------- */
 
-.callout {
-    margin-top: clamp(1.25rem, 3vw, 1.75rem);
+.article-body .callout {
+    margin-block: clamp(1.5rem, 3vw, 2rem);
     padding: clamp(1.1rem, 3vw, 1.5rem);
-    background: var(--paper-2);
-    border: 1px solid var(--clay-line);
+    background: var(--clay-tint);
     border-radius: var(--r);
 }
 
-.callout h3 {
+.callout.callout-soft {
+    background: var(--paper-2);
+}
+
+.article-body .callout h3 {
     margin-top: 0;
 }
 
-.callout p {
-    color: var(--ink-2);
-    line-height: 1.68;
+.article-body .callout p {
+    color: var(--ink);
 }
 
 .callout p + p {
     margin-top: 0.85rem;
 }
 
-.callout.callout-soft {
-    border-color: var(--line);
-}
-
 /* ---------- Prompt block (dark stage surface) ---------- */
 
 .prompt-block {
-    margin-top: clamp(1.5rem, 3.5vw, 2rem);
+    margin-block: clamp(1.5rem, 3.5vw, 2rem);
     background: var(--stage);
-    border: 1px solid var(--stage-line);
-    border-radius: var(--r-lg);
+    border-radius: var(--r);
     overflow: hidden;
-    box-shadow: var(--shadow);
 }
 
 .prompt-bar {
@@ -300,215 +440,266 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem;
-    padding: 0.85rem clamp(1rem, 3vw, 1.4rem);
-    border-bottom: 1px solid var(--stage-line);
+    gap: 0.5rem 0.75rem;
+    padding: 0.7rem clamp(1rem, 3vw, 1.4rem);
     background: var(--stage-2);
 }
 
-.prompt-bar .prompt-label {
-    font-family: var(--display);
-    font-weight: 700;
-    font-size: 0.82rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--on-stage-2);
+.prompt-label {
+    font-weight: 600;
+    font-size: 0.98rem;
+    color: var(--on-stage);
 }
 
 .copy-btn {
     font-family: var(--body);
-    font-weight: 700;
-    font-size: 0.85rem;
+    font-weight: 600;
+    font-size: 0.98rem;
+    line-height: 1.2;
     color: var(--on-stage);
     background: transparent;
-    border: 1px solid var(--stage-line);
+    border: 1px solid var(--on-stage-2);
     border-radius: 999px;
-    padding: 0.4rem 0.95rem;
+    padding: 0.6em 1.1em;
     cursor: pointer;
     transition: background var(--t-fast), border-color var(--t-fast), color var(--t-fast);
 }
 
 .copy-btn:hover {
-    background: var(--clay-deep);
-    border-color: var(--clay-deep);
-    color: var(--on-stage);
+    background: var(--on-stage);
+    border-color: var(--on-stage);
+    color: var(--stage);
 }
 
 .copy-btn[data-copied="true"] {
     background: var(--clay-deep);
     border-color: var(--clay-deep);
+    color: var(--on-stage);
+}
+
+.prompt-block :focus-visible {
+    outline-color: var(--on-stage);
 }
 
 .prompt-block pre {
     margin: 0;
-    padding: clamp(1rem, 3vw, 1.5rem);
-    overflow-x: auto;
-    max-height: 30rem;
-    overflow-y: auto;
+    padding: clamp(1rem, 3vw, 1.4rem);
+    overflow: auto;
+    max-height: 32rem;
 }
 
-.prompt-block code {
-    font-family: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
-    font-size: 0.82rem;
-    line-height: 1.62;
-    color: var(--on-stage-2);
-    background: none;
-    border: 0;
-    padding: 0;
-    white-space: pre;
+.prompt-block pre code {
     display: block;
-    word-break: normal;
+    padding: 0;
+    background: none;
+    font-size: 0.875rem;
+    line-height: 1.62;
+    color: var(--on-stage);
+    white-space: pre;
+    overflow-wrap: normal;
 }
 
-.prompt-note {
-    font-size: 0.92rem;
+.article-body .prompt-note {
+    font-size: 1rem;
     color: var(--ink-3);
-    margin-top: 0.85rem;
 }
 
-/* ---------- Author box ---------- */
+/* ---------- Figures ---------- */
+
+.article-body figure {
+    margin-block: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.article-body figure img,
+.article-body figure video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--r);
+}
+
+.article-body figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.98rem;
+    line-height: 1.45;
+    color: var(--ink-3);
+}
+
+.article-body .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 1.25rem 1rem;
+    align-items: start;
+    margin-block: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.article-body .proof-grid figure,
+.article-body .reel-grid figure {
+    margin: 0;
+}
+
+/* Vertical videos (Reels) */
+.article-body .reel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-block: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.article-body .reel-grid video {
+    aspect-ratio: 9 / 16;
+    background: var(--stage);
+}
+
+.article-body .reel-grid figcaption {
+    font-weight: 600;
+    text-align: center;
+    color: var(--ink-2);
+}
+
+@media (max-width: 720px) {
+    .article-body .reel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------- End of the post: related links, author, neighbours ---------- */
+
+.article-body .further-reading {
+    display: block;
+    padding-top: 0;
+    border-top: 0;
+    font-size: 1.0625rem;
+}
+
+.article-body .further-reading h2 {
+    margin-block: 0 0.6rem;
+}
+
+.article-body .further-reading ul {
+    display: block;
+    columns: 1;
+    list-style: none;
+    margin-top: 1.1rem;
+    padding-left: 0;
+}
+
+.article-body .further-reading li {
+    line-height: 1.5;
+}
 
 .author-box {
-    max-width: none;
-    margin-top: clamp(2.25rem, 5vw, 3rem);
-    padding: clamp(1.25rem, 3vw, 1.75rem);
-    background: var(--paper-2);
-    border: 1px solid var(--line);
-    border-radius: var(--r-lg);
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
     gap: 1.25rem;
+    align-items: start;
+    margin-top: clamp(1.75rem, 4vw, 2.5rem);
+    padding-top: clamp(1.75rem, 4vw, 2.5rem);
+    border-top: 1px solid var(--line);
 }
 
 .author-box img {
-    width: 76px;
-    height: 76px;
+    width: 5rem;
+    height: 5rem;
     border-radius: 999px;
     object-fit: cover;
-    border: 1px solid var(--line);
 }
 
-.author-box .author-text {
-    flex: 1 1 18rem;
-}
-
-.author-box h3 {
-    font-family: var(--display);
-    font-size: 1.1rem;
-    font-weight: 700;
+.author-box h2 {
+    font-size: 1.3rem;
+    line-height: 1.2;
     margin-bottom: 0.4rem;
 }
 
 .author-box p {
-    max-width: var(--measure);
     color: var(--ink-2);
-    font-size: 0.97rem;
-    line-height: 1.65;
 }
 
-.author-box a {
+.post-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem var(--gap);
+    margin-top: clamp(1.75rem, 4vw, 2.5rem);
+    padding-top: clamp(1.5rem, 3vw, 2rem);
+    border-top: 1px solid var(--line);
+}
+
+.post-nav a {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.12rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+}
+
+.post-nav a:hover {
     color: var(--clay-deep);
-    font-weight: 600;
-    text-decoration: none;
-    border-bottom: 1px solid var(--clay-line);
-    transition: color var(--t-fast);
 }
 
-.author-box a:hover {
-    color: var(--ink);
+.post-nav span {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-family: var(--body);
+    font-weight: 500;
+    font-size: 0.98rem;
+    letter-spacing: 0;
+    color: var(--ink-3);
 }
 
-/* ---------- Shared blocks re-centered inside the article column ---------- */
-
-.article-body .faq-list,
-.article-body .further-reading {
-    max-width: none;
-    margin-inline: 0;
+.post-nav-next {
+    grid-column: 2;
+    text-align: right;
 }
 
-/* The answer block keeps its own measure-based width from styles.css */
-.article-body .answer-block {
-    margin-inline: 0;
-    margin-bottom: clamp(1.75rem, 4vw, 2.5rem);
-}
-
-.article-body .answer-block h3 {
-    margin-top: 0;
-}
-
-@media (max-width: 720px) {
-    .prompt-block code {
-        font-size: 0.76rem;
-    }
-
+@media (max-width: 620px) {
     .author-box {
+        grid-template-columns: 3.75rem minmax(0, 1fr);
         gap: 1rem;
     }
+
+    .author-box img {
+        width: 3.75rem;
+        height: 3.75rem;
+    }
+
+    .post-nav {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .post-nav-next {
+        grid-column: auto;
+        text-align: left;
+    }
 }
 
-/* Figuras e galeria de depoimentos nos posts */
-.article-body figure {
-  margin: var(--space-6, 2rem) 0;
-}
+/* ---------- Motion (rules in the MOTION section of styles.css) ---------- */
+@media screen and (prefers-reduced-motion: no-preference) {
 
-.article-body figure img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: var(--radius-md, 12px);
-}
+    /* Filter: cards slide to their new place, the others leave quickly */
+    ::view-transition-group(*) {
+        animation-duration: 0.38s;
+        animation-timing-function: var(--ease);
+    }
 
-.article-body figcaption {
-  margin-top: 0.5rem;
-  font-size: 0.875rem;
-  opacity: 0.75;
-}
+    /* Reading bar: how much of the article is left, on the edge of the navbar */
+    @supports (animation-timeline: view()) {
+        body:has(.article-body) {
+            timeline-scope: --article;
+        }
 
-.article-body .proof-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1rem;
-  align-items: start;
-  margin: var(--space-6, 2rem) 0;
-}
+        .article-body {
+            view-timeline: --article block;
+        }
 
-.article-body .proof-grid figure {
-  margin: 0;
-}
-
-/* Galeria de vídeos verticais (Reels) nos posts */
-.article-body .reel-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-  margin: var(--space-6, 2rem) 0;
-}
-
-.article-body .reel-grid figure {
-  margin: 0;
-}
-
-.article-body .reel-grid video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 9 / 16;
-  border-radius: var(--r);
-  background: var(--stage);
-  box-shadow: var(--shadow);
-}
-
-.article-body .reel-grid figcaption {
-  font-family: var(--display);
-  font-weight: 600;
-  text-align: center;
-  opacity: 1;
-  color: var(--ink-2);
-}
-
-@media (max-width: 720px) {
-  .article-body .reel-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+        body:has(.article-body) .navbar::after {
+            content: "";
+            position: absolute;
+            inset: auto 0 -1px;
+            border-bottom: 3px solid var(--clay);
+            transform-origin: 0 50%;
+            animation: rule 1ms linear both;
+            animation-timeline: --article;
+            animation-range: contain 0% contain 100%;
+        }
+    }
 }

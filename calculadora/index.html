@@ -3,24 +3,22 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Calcule quanto custa criar um aplicativo de forma simples e rápida. Responda 10 perguntas e receba uma estimativa do custo do seu app para celular, em reais.">
+    <meta name="description" content="Quanto custa criar um aplicativo? Responda a 10 perguntas e receba na hora uma estimativa gratuita, em reais, com as horas de cada função.">
     <meta name="keywords"
         content="quanto custa um aplicativo, calculadora de preço de aplicativo, custo de desenvolvimento de app, orçamento aplicativo, preço app Android iPhone">
     <meta name="author" content="Luiz Arão Araújo Carvalho">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
 
     <title>Quanto custa criar um aplicativo? | Calculadora de preços</title>
 
     <link rel="canonical" href="https://luizcarvalho.com/calculadora/">
 
     <!-- Freshness signals (GEO) -->
-    <meta name="date" content="2026-12-18">
-    <meta name="last-modified" content="2026-12-18">
+    <meta name="date" content="2026-12-25">
+    <meta name="last-modified" content="2026-12-25">
     <meta property="article:published_time" content="2026-07-24T09:00:00-03:00">
-    <meta property="article:modified_time" content="2026-12-18T12:00:00-03:00">
+    <meta property="article:modified_time" content="2026-12-25T12:00:00-03:00">
     <meta property="article:author" content="Luiz Arão Araújo Carvalho">
 
     <!-- Open Graph / Facebook -->
@@ -31,34 +29,30 @@
         content="Responda 10 perguntas e receba uma estimativa do custo do seu aplicativo para celular, em reais.">
     <meta property="og:url" content="https://luizcarvalho.com/calculadora/">
     <meta property="og:site_name" content="Luiz Carvalho">
-    <meta property="og:image"
-        content="https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png">
+    <meta property="og:image" content="https://luizcarvalho.com/assets/images/og/calculadora.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Calculadora: quanto custa criar um aplicativo?">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Quanto custa criar um aplicativo? | Calculadora de preços">
     <meta name="twitter:description"
         content="Responda 10 perguntas e receba uma estimativa do custo do seu aplicativo para celular, em reais.">
-    <meta name="twitter:image"
-        content="https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png">
+    <meta name="twitter:image" content="https://luizcarvalho.com/assets/images/og/calculadora.jpg">
     <meta name="twitter:site" content="@luizcarvalho">
     <meta name="twitter:creator" content="@luizcarvalho">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
-    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:ital,wght@0,400..800;1,400..600&display=swap"
-        rel="stylesheet">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="calculadora.css">
+    <!-- Fonts + styles -->
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261225">
+    <link rel="stylesheet" href="/calculadora/calculadora.css?v=20261225">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -73,17 +67,16 @@
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Web",
           "inLanguage": "pt-BR",
-          "description": "Calculadora que estima o custo de desenvolvimento de um aplicativo móvel em reais, a partir de 10 perguntas sobre plataforma, design, login, integrações e idiomas.",
+          "description": "Calculadora gratuita que estima, em reais, o custo de desenvolvimento de um aplicativo a partir de 10 perguntas sobre qualidade, plataforma, design, login, integrações e idiomas.",
           "offers": {
             "@type": "Offer",
             "price": "0",
             "priceCurrency": "BRL"
           },
           "author": {
-            "@type": "Person",
-            "@id": "https://luizcarvalho.com/#person",
-            "name": "Luiz Arão Araújo Carvalho"
-          }
+            "@id": "https://luizcarvalho.com/#person"
+          },
+          "isAccessibleForFree": true
         },
         {
           "@type": "WebPage",
@@ -92,27 +85,46 @@
           "name": "Quanto custa criar um aplicativo? | Calculadora de preços",
           "description": "Calculadora gratuita que estima, em reais, o custo de desenvolvimento de um aplicativo a partir de 10 perguntas.",
           "inLanguage": "pt-BR",
-          "isPartOf": { "@id": "https://luizcarvalho.com/#website" },
-          "author": { "@id": "https://luizcarvalho.com/#person" },
-          "publisher": { "@id": "https://luizcarvalho.com/#person" },
+          "isPartOf": {
+            "@id": "https://luizcarvalho.com/#website"
+          },
+          "author": {
+            "@id": "https://luizcarvalho.com/#person"
+          },
+          "publisher": {
+            "@id": "https://luizcarvalho.com/#person"
+          },
           "datePublished": "2026-07-24T09:00:00-03:00",
-          "dateModified": "2026-12-18T12:00:00-03:00",
-          "mainEntity": { "@id": "https://luizcarvalho.com/calculadora/#app" },
-          "breadcrumb": { "@id": "https://luizcarvalho.com/calculadora/#breadcrumb" }
+          "dateModified": "2026-12-25T12:00:00-03:00",
+          "mainEntity": {
+            "@id": "https://luizcarvalho.com/calculadora/#app"
+          },
+          "breadcrumb": {
+            "@id": "https://luizcarvalho.com/calculadora/#breadcrumb"
+          },
+          "speakable": {
+            "@type": "SpeakableSpecification",
+            "cssSelector": [
+              ".answer-block",
+              ".faq-list"
+            ]
+          }
         },
         {
           "@type": "FAQPage",
           "@id": "https://luizcarvalho.com/calculadora/#faq",
           "inLanguage": "pt-BR",
-          "isPartOf": { "@id": "https://luizcarvalho.com/calculadora/#webpage" },
-          "dateModified": "2026-12-18T12:00:00-03:00",
+          "isPartOf": {
+            "@id": "https://luizcarvalho.com/calculadora/#webpage"
+          },
+          "dateModified": "2026-12-25T12:00:00-03:00",
           "mainEntity": [
             {
               "@type": "Question",
               "name": "Quanto custa criar um aplicativo?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "O custo de um aplicativo depende de quantas horas de desenvolvimento ele exige e do valor/hora da equipe. Um app simples, de uma única plataforma e com interface padrão, costuma partir de cerca de 100 horas. Um aplicativo com design próprio, login, painel administrativo e integração com site pode passar de 400 horas. Multiplicando as horas pelo valor/hora (de R$ 68 a R$ 204 nesta calculadora), a faixa típica vai de poucos milhares até dezenas de milhares de reais."
+                "text": "O custo de um aplicativo depende de duas coisas: as horas de desenvolvimento e o valor/hora da equipe. Um app simples, de uma única plataforma e com interface padrão, costuma partir de cerca de 100 horas. Por outro lado, um app com design próprio, login, painel administrativo e integração com site pode passar de 400 horas. Nesta calculadora, o valor/hora vai de R$ 68 a R$ 204. Assim, a faixa típica vai de poucos milhares a dezenas de milhares de reais."
               }
             },
             {
@@ -120,7 +132,7 @@
               "name": "Como esta calculadora estima o preço do aplicativo?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A primeira pergunta define o valor/hora conforme o nível de qualidade desejado. As demais somam horas de desenvolvimento de acordo com plataforma, design, monetização, login, integração com website, perfis de usuário, painel administrativo e número de idiomas. A estimativa final é o total de horas multiplicado pelo valor/hora."
+                "text": "Primeiro, a pergunta sobre qualidade define o valor/hora. Em seguida, as demais respostas somam horas de desenvolvimento. Elas cobrem plataforma, design, receita, login, integração com site, perfis de usuário, painel administrativo e número de idiomas. Por fim, a estimativa é o total de horas multiplicado pelo valor/hora."
               }
             },
             {
@@ -128,7 +140,7 @@
               "name": "O valor calculado é um orçamento oficial?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Não. O resultado é uma estimativa aproximada, útil para ter uma ordem de grandeza antes de conversar com um desenvolvedor. Um orçamento real depende do escopo detalhado, das regras de negócio, das integrações necessárias e do prazo."
+                "text": "Não. O resultado é uma estimativa aproximada. Ele serve para ter uma ordem de grandeza antes de conversar com um desenvolvedor. Já um orçamento real depende do escopo detalhado, das regras de negócio, das integrações necessárias e do prazo."
               }
             },
             {
@@ -136,7 +148,7 @@
               "name": "Fazer um app para Android e iPhone custa o dobro?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Não. Nesta calculadora, uma única plataforma soma 60 horas e as duas juntas somam 100 horas, porque boa parte do trabalho (design, regras de negócio e backend) é compartilhada entre elas."
+                "text": "Não. Nesta calculadora, uma única plataforma soma 60 horas, enquanto as duas juntas somam 100 horas. Isso acontece porque boa parte do trabalho é compartilhada entre elas. Por exemplo, o design, as regras de negócio e a parte do servidor são os mesmos."
               }
             }
           ]
@@ -158,6 +170,33 @@
               "item": "https://luizcarvalho.com/calculadora/"
             }
           ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://luizcarvalho.com/#person",
+          "name": "Luiz Arão Araújo Carvalho",
+          "alternateName": "Luiz Carvalho",
+          "url": "https://luizcarvalho.com/about.html",
+          "image": "https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png",
+          "jobTitle": "Cientista da Computação, palestrante e instrutor em Inteligência Artificial",
+          "sameAs": [
+            "https://www.linkedin.com/in/luizcarvalhodev",
+            "https://www.youtube.com/@luizcarvalhobr",
+            "https://luizcarvalho.medium.com/",
+            "https://instagram.com/luizcarvalhobr",
+            "https://instagram.com/luizcarvalhocom",
+            "https://github.com/luizcarvalho"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://luizcarvalho.com/#website",
+          "url": "https://luizcarvalho.com/",
+          "name": "Luiz Carvalho",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://luizcarvalho.com/#person"
+          }
         }
       ]
     }
@@ -173,15 +212,17 @@
     </script>
 </head>
 
-<body>
-    <!-- Navbar -->
-    <nav class="navbar" id="navbar">
+<body class="subpage">
+    <!-- topo: igual em todas as páginas; edite na home e rode scripts/sync_layout.py -->
+    <a class="skip-link" href="#principal">Pular para o conteúdo</a>
+    <nav class="navbar" id="navbar" aria-label="Principal">
         <div class="nav-container">
-            <a href="/" class="nav-logo" aria-label="Luiz Carvalho — início">
-                <img src="/assets/images/logo-navbar.png" srcset="/assets/images/logo-navbar@2x.png 2x"
-                    width="103" height="40" alt="Luiz Carvalho" class="nav-logo-img" decoding="async">
+            <a href="/" class="nav-logo">
+                <img src="/assets/images/logo-navbar.png" srcset="/assets/images/logo-navbar@2x.png 2x" width="103"
+                    height="40" alt="Luiz Carvalho, página inicial" class="nav-logo-img" decoding="async">
             </a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav-menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -190,233 +231,416 @@
                 <li><a href="/palestras/" class="nav-link">Palestras</a></li>
                 <li><a href="/treinamentos/" class="nav-link">Treinamentos</a></li>
                 <li><a href="/desenvolvimento/" class="nav-link">Desenvolvimento</a></li>
-                <li><a href="/#casos" class="nav-link">Artigos</a></li>
-                <li><a href="/#videos" class="nav-link">Vídeos</a></li>
-                <li><a href="/#palestrante" class="nav-link">Sobre mim</a></li>
-                <li><a href="/#contato" class="nav-link cta-btn">Contratar</a></li>
+                <li><a href="/blog/" class="nav-link">Blog</a></li>
+                <li><a href="/palestras/#videos" class="nav-link">Vídeos</a></li>
+                <li><a href="/about.html" class="nav-link">Sobre mim</a></li>
+                <li><a href="#contato" class="nav-link cta-btn">Contratar</a></li>
             </ul>
         </div>
     </nav>
+    <!-- /topo -->
 
-    <main class="calc-page">
-        <div class="shell">
-
-            <!-- Intro -->
-            <section class="calc-intro" id="calc-intro" aria-labelledby="calc-title">
+    <main id="principal" tabindex="-1">
+        <header class="subpage-head">
+            <div class="shell">
                 <nav class="breadcrumb" aria-label="Trilha de navegação">
                     <ol>
                         <li><a href="/">Início</a></li>
                         <li aria-current="page">Calculadora de preço de aplicativo</li>
                     </ol>
                 </nav>
-                <h1 class="calc-title" id="calc-title">Quanto custa criar um aplicativo?</h1>
-                <p class="calc-lead">
-                    A calculadora é gratuita. São 10 perguntas rápidas sobre plataforma, design e funcionalidades.
-                    No fim, você recebe uma estimativa em reais — baseada nas horas de desenvolvimento
-                    que o projeto exige e no valor/hora da equipe.
-                </p>
-                <button type="button" class="btn btn-primary btn-lg" id="calc-begin">
-                    Começar estimativa
-                </button>
-                <p class="calc-disclaimer">
-                    Leva menos de um minuto. Nada é enviado para nenhum servidor — o cálculo acontece no seu
-                    navegador.
-                </p>
-            </section>
+                <h1 class="title">Quanto custa criar um <span class="accent">aplicativo</span>?</h1>
+                <p class="lead">Responda a 10 perguntas e receba uma estimativa em reais. É gratuito e leva menos de um
+                    minuto.</p>
+            </div>
+        </header>
 
-            <!-- Quiz -->
-            <!-- O foco é movido para a pergunta a cada passo, então não usamos aria-live aqui
-                 (a região inteira é reconstruída e seria anunciada duas vezes). -->
-            <section class="calc-quiz" id="calc-quiz" hidden>
-                <div class="calc-progress" role="presentation">
-                    <div class="calc-progress-bar" id="calc-progress-bar"></div>
-                </div>
-
-                <div class="calc-quiz-head">
-                    <span class="calc-step" id="calc-step">Pergunta 1 de 10</span>
-                    <span class="calc-running" id="calc-running" hidden>
-                        Estimativa parcial: <strong id="calc-running-value">R$ 0</strong>
-                    </span>
-                </div>
-
-                <h2 class="calc-question" id="calc-question" tabindex="-1">&nbsp;</h2>
-                <p class="calc-hint" id="calc-hint" hidden></p>
-
-                <div class="calc-options" id="calc-options"></div>
-
-                <button type="button" class="calc-back" id="calc-back" hidden>
-                    &larr; Voltar
-                </button>
-            </section>
-
-            <!-- Resultado -->
-            <section class="calc-result" id="calc-result" hidden aria-labelledby="calc-result-title">
-                <div class="calc-price-card">
-                    <p class="calc-price-label" id="calc-result-title">Custo estimado</p>
-                    <p class="calc-price" id="calc-price">R$ 0</p>
-                    <div class="calc-price-meta">
-                        <span><strong id="calc-hours">0 h</strong> de desenvolvimento</span>
-                        <span><strong id="calc-rate">R$ 0/h</strong> de valor/hora</span>
+        <!-- Calculadora: textos e números vêm de calculadora.js -->
+        <section class="section" id="calculadora" aria-label="Calculadora">
+            <div class="shell">
+                <div class="calc-panel" id="calc-quiz">
+                    <div class="calc-main">
+                        <p class="calc-step" id="calc-step">Pergunta 1 de 10</p>
+                        <div class="calc-progress" aria-hidden="true"><div id="calc-progress-bar"></div></div>
+                        <h2 id="calc-question" tabindex="-1">Que nível de qualidade você procura?</h2>
+                        <p class="calc-hint" id="calc-hint">A resposta define o valor/hora da estimativa.</p>
+                        <div class="calc-options" id="calc-options" role="group" aria-labelledby="calc-question">
+                                <button type="button" class="calc-option" data-index="0" aria-pressed="false"><span
+                                        class="calc-option-label">Ótima qualidade</span><span class="calc-option-note">Time sênior, código e design refinados</span></button>
+                                <button type="button" class="calc-option" data-index="1" aria-pressed="false"><span
+                                        class="calc-option-label">Equilíbrio entre qualidade e preço</span><span class="calc-option-note">A escolha mais comum</span></button>
+                                <button type="button" class="calc-option" data-index="2" aria-pressed="false"><span
+                                        class="calc-option-label">O básico para validar a ideia</span><span class="calc-option-note">Versão enxuta (MVP), sem refinamento</span></button>
+                        </div>
+                        <noscript><p class="calc-hint">A calculadora precisa de JavaScript. Sem ele, use a tabela de
+                                exemplos abaixo.</p></noscript>
+                        <div class="calc-foot">
+                            <button type="button" class="calc-back" id="calc-back" hidden>Voltar uma pergunta</button>
+                            <p class="calc-keys">No teclado, responda com as teclas de 1 a 4.</p>
+                        </div>
+                    </div>
+                    <div class="calc-side" role="group" aria-label="Estimativa parcial">
+                        <p class="calc-side-label">Estimativa</p>
+                        <p class="calc-side-price" id="calc-running">R$&nbsp;0</p>
+                        <dl>
+                            <div><dt>Horas</dt><dd id="calc-running-hours">0 h</dd></div>
+                            <div><dt>Valor/hora</dt><dd id="calc-running-rate">a definir</dd></div>
+                        </dl>
+                        <p class="calc-side-note">A conta acontece no seu navegador. Nenhuma resposta sai daqui sem
+                            você pedir.</p>
                     </div>
                 </div>
 
-                <div class="calc-actions">
-                    <a class="btn btn-primary btn-lg" id="calc-whatsapp" href="https://wa.me/5563981329588"
-                        target="_blank" rel="noopener">
-                        Conversar sobre meu projeto
-                    </a>
-                    <a class="btn btn-secondary btn-lg" href="mailto:contato@luizcarvalho.com">
-                        Enviar por e-mail
-                    </a>
+                <div class="calc-panel calc-result" id="calc-result" hidden>
+                    <div class="calc-price-block">
+                        <h2 id="calc-result-title" tabindex="-1">Custo estimado do seu aplicativo</h2>
+                        <p class="calc-price" id="calc-price"></p>
+                        <p class="calc-formula" id="calc-formula"></p>
+
+                        <p class="calc-compare-title" id="calc-compare-title">O mesmo aplicativo em cada nível de
+                            qualidade</p>
+                        <dl class="calc-compare" id="calc-compare" aria-labelledby="calc-compare-title"></dl>
+
+                        <div class="calc-actions">
+                            <a class="btn btn-primary" href="#contato">Pedir um orçamento</a>
+                            <a class="btn btn-secondary" id="calc-whatsapp" href="https://wa.me/5563981329588"
+                                target="_blank" rel="noopener">Conversar no WhatsApp</a>
+                        </div>
+                        <p class="calc-actions-note">O resumo das respostas já fica escrito no formulário. Você revisa
+                            antes de enviar.</p>
+                    </div>
+                    <div class="calc-main calc-answers-block">
+                        <h3>Suas respostas</h3>
+                        <ol id="calc-answers"></ol>
+                        <button type="button" class="calc-back" id="calc-reset">Refazer a estimativa do zero</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exemplos -->
+        <section class="section section-tint" id="exemplos" aria-labelledby="exemplos-title">
+            <div class="shell">
+                <div class="section-head">
+                    <h2 class="title" id="exemplos-title">Quanto custam três <span class="accent">apps comuns</span>?</h2>
+                    <p class="lead">Para comparar, veja três projetos calculados com as mesmas regras desta página.</p>
                 </div>
 
-                <h3 class="calc-subtitle">Suas respostas</h3>
-                <div class="calc-summary" id="calc-summary"></div>
-
-                <button type="button" class="calc-back" id="calc-reset">
-                    &circlearrowleft; Refazer a estimativa
-                </button>
-
-                <div class="calc-method">
-                    <h3 class="calc-subtitle">Como estimamos os custos?</h3>
-                    <p>
-                        O preço que você vê é apenas uma estimativa, baseada no número de horas necessárias para
-                        desenvolver o projeto e na taxa horária correspondente à qualidade desejada. A primeira
-                        pergunta define o valor/hora; as demais somam horas de desenvolvimento.
-                    </p>
-                    <p>
-                        Um orçamento real depende do escopo detalhado, das regras de negócio, das integrações
-                        necessárias e do prazo. Para conversar sobre o seu projeto, escreva para
-                        <a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a>.
-                    </p>
+                <!-- As roles mantêm a leitura de tabela no celular, onde o CSS usa display: grid -->
+                <div class="calc-table-wrap">
+                    <table class="calc-table calc-examples" role="table" aria-labelledby="exemplos-title">
+                        <thead role="rowgroup">
+                            <tr role="row">
+                                <th role="columnheader" scope="col">Projeto</th>
+                                <th role="columnheader" scope="col" class="num">Horas</th>
+                                <th role="columnheader" scope="col" class="num">Básico <small>R$&nbsp;68/h</small></th>
+                                <th role="columnheader" scope="col" class="num">Equilíbrio <small>R$&nbsp;136/h</small></th>
+                                <th role="columnheader" scope="col" class="num">Ótimo <small>R$&nbsp;204/h</small></th>
+                            </tr>
+                        </thead>
+                        <tbody role="rowgroup">
+                            <tr role="row">
+                                <th role="rowheader" scope="row">App simples <small>Android ou iPhone, interface simples, sem login, gratuito com publicidade</small></th>
+                                <td role="cell" class="num">105 h</td>
+                                <td role="cell" class="num">R$ 7.140</td>
+                                <td role="cell" class="num">R$ 14.280</td>
+                                <td role="cell" class="num">R$ 21.420</td>
+                            </tr>
+                            <tr role="row">
+                                <th role="rowheader" scope="row">App intermediário <small>Android e iPhone, interface simples, login, perfis e painel administrativo</small></th>
+                                <td role="cell" class="num">250 h</td>
+                                <td role="cell" class="num">R$ 17.000</td>
+                                <td role="cell" class="num">R$ 34.000</td>
+                                <td role="cell" class="num">R$ 51.000</td>
+                            </tr>
+                            <tr role="row">
+                                <th role="rowheader" scope="row">App completo <small>Android e iPhone, design próprio, compras, login social, site, perfis, painel e três idiomas</small></th>
+                                <td role="cell" class="num">460 h</td>
+                                <td role="cell" class="num">R$ 31.280</td>
+                                <td role="cell" class="num">R$ 62.560</td>
+                                <td role="cell" class="num">R$ 93.840</td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
-            </section>
+                <p class="calc-table-note">Os valores são estimativas. Portanto, servem como ordem de grandeza, e não
+                    como orçamento.</p>
+            </div>
+        </section>
 
-            <!-- Conteúdo estático para crawlers e IA (a calculadora é renderizada via JS) -->
-            <section class="calc-faq" aria-labelledby="calc-faq-title">
-                <h2 class="calc-subtitle" id="calc-faq-title">Perguntas frequentes</h2>
+        <!-- Método -->
+        <section class="section" id="metodo" aria-labelledby="metodo-title">
+            <div class="shell">
+                <div class="section-head">
+                    <h2 class="title" id="metodo-title">Como a conta <span class="accent">é feita</span>?</h2>
+                    <p class="lead">Primeiro, a resposta sobre qualidade define o valor/hora. Depois, cada escolha soma as
+                        horas da tabela.</p>
+                </div>
 
-                <h3>Quanto custa criar um aplicativo?</h3>
-                <p>
-                    O custo de um aplicativo depende de quantas horas de desenvolvimento ele exige e do valor/hora
-                    da equipe. Um app simples, de uma única plataforma e com interface padrão, costuma partir de
-                    cerca de 100 horas. Um aplicativo com design próprio, login, painel administrativo e integração
-                    com site pode passar de 400 horas. Multiplicando as horas pelo valor/hora (de R$ 68 a R$ 204
-                    nesta calculadora), a faixa típica vai de poucos milhares até dezenas de milhares de reais.
-                </p>
+                <div class="calc-table-wrap">
+                    <table class="calc-table" aria-labelledby="metodo-title">
+                        <thead>
+                            <tr>
+                                <th scope="col">Pergunta</th>
+                                <th scope="col">Horas que cada resposta soma</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Plataforma</th>
+                                <td>Android: 60 h; iPhone: 60 h; aplicativo web (PWA): 60 h; Android e iPhone: 100 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Design</th>
+                                <td>Interface simples: 40 h; interface personalizada: 120 h; interface semelhante à web: 80 h; já tenho o layout pronto: 0 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Receita</th>
+                                <td>Gratuito, com publicidade: 5 h; aplicativo pago: 5 h; compras dentro do aplicativo: 40 h; outro modelo ou ainda não sei: 10 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Login</th>
+                                <td>Sim, com redes sociais e e-mail: 40 h; sim, apenas com e-mail: 25 h; não precisa de login: 0 h; ainda não sei: 20 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Integração com site</th>
+                                <td>Sim: 40 h; não: 0 h; ainda não sei: 20 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Perfil de usuário</th>
+                                <td>Sim: 40 h; não: 0 h; ainda não sei: 20 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Painel administrativo</th>
+                                <td>Sim: 40 h; não: 0 h; ainda não sei: 20 h</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Idiomas</th>
+                                <td>Um idioma: 0 h; dois idiomas: 20 h; três ou mais idiomas: 40 h</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
-                <h3>Como esta calculadora estima o preço do aplicativo?</h3>
-                <p>
-                    A primeira pergunta define o valor/hora conforme o nível de qualidade desejado. As demais somam
-                    horas de desenvolvimento de acordo com plataforma, design, monetização, login, integração com
-                    website, perfis de usuário, painel administrativo e número de idiomas. A estimativa final é o
-                    total de horas multiplicado pelo valor/hora.
-                </p>
+                <div class="answer-block">
+                    <h3>O que mais pesa no preço de um aplicativo?</h3>
+                    <p>O que mais pesa no preço de um aplicativo é o valor/hora da equipe. Nesta calculadora, ele vai de R$ 68 a R$ 204. Ou seja, o mesmo projeto pode custar três vezes mais conforme o nível de qualidade. Depois do valor/hora, vem o design. Uma interface simples soma 40 horas, enquanto uma identidade visual própria soma 120. Em seguida aparece a plataforma: são 60 horas para um sistema só e 100 horas para Android e iPhone juntos. Já o login, os perfis, o painel administrativo e a integração com site somam até 40 horas cada. Por outro lado, um segundo idioma pesa pouco: são 20 horas. Por isso, a forma mais direta de reduzir o custo é cortar funções da primeira versão. Primeiro, valide a ideia com o essencial. Depois, acrescente o restante conforme o uso real. Se a sua equipe quer construir sozinha, conheça o <a href="/treinamentos/#curso">curso Da ideia para o produto com IA</a>.</p>
+                </div>
+            </div>
+        </section>
 
-                <h3>O valor calculado é um orçamento oficial?</h3>
-                <p>
-                    Não. O resultado é uma estimativa aproximada, útil para ter uma ordem de grandeza antes de
-                    conversar com um desenvolvedor. Um orçamento real depende do escopo detalhado, das regras de
-                    negócio, das integrações necessárias e do prazo.
-                </p>
+        <!-- FAQ -->
+        <section class="section section-tint faq" id="faq" aria-labelledby="faq-title">
+            <div class="shell">
+                <div class="section-head">
+                    <h2 class="title" id="faq-title">Perguntas sobre <span class="accent">preço de app</span></h2>
+                </div>
 
-                <h3>Fazer um app para Android e iPhone custa o dobro?</h3>
-                <p>
-                    Não. Nesta calculadora, uma única plataforma soma 60 horas e as duas juntas somam 100 horas,
-                    porque boa parte do trabalho (design, regras de negócio e backend) é compartilhada entre elas.
-                </p>
+                <dl class="faq-list">
+                    <div class="faq-item">
+                        <dt>Quanto custa criar um aplicativo?</dt>
+                        <dd>O custo de um aplicativo depende de duas coisas: as horas de desenvolvimento e o valor/hora da equipe. Um app simples, de uma única plataforma e com interface padrão, costuma partir de cerca de 100 horas. Por outro lado, um app com design próprio, login, painel administrativo e integração com site pode passar de 400 horas. Nesta calculadora, o valor/hora vai de R$ 68 a R$ 204. Assim, a faixa típica vai de poucos milhares a dezenas de milhares de reais.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>Como esta calculadora estima o preço do aplicativo?</dt>
+                        <dd>Primeiro, a pergunta sobre qualidade define o valor/hora. Em seguida, as demais respostas somam horas de desenvolvimento. Elas cobrem plataforma, design, receita, login, integração com site, perfis de usuário, painel administrativo e número de idiomas. Por fim, a estimativa é o total de horas multiplicado pelo valor/hora.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>O valor calculado é um orçamento oficial?</dt>
+                        <dd>Não. O resultado é uma estimativa aproximada. Ele serve para ter uma ordem de grandeza antes de conversar com um desenvolvedor. Já um orçamento real depende do escopo detalhado, das regras de negócio, das integrações necessárias e do prazo.</dd>
+                    </div>
+                    <div class="faq-item">
+                        <dt>Fazer um app para Android e iPhone custa o dobro?</dt>
+                        <dd>Não. Nesta calculadora, uma única plataforma soma 60 horas, enquanto as duas juntas somam 100 horas. Isso acontece porque boa parte do trabalho é compartilhada entre elas. Por exemplo, o design, as regras de negócio e a parte do servidor são os mesmos.</dd>
+                    </div>
+                </dl>
 
-                <h3>Quais perguntas a calculadora faz?</h3>
-                <ul class="calc-faq-list">
-                    <li>Que nível de qualidade você está procurando?</li>
-                    <li>Qual tipo de aplicativo você precisa?</li>
-                    <li>Qual design você deseja que o seu aplicativo tenha?</li>
-                    <li>Qual retorno financeiro você deseja ter?</li>
-                    <li>O seu aplicativo precisa de um sistema de login?</li>
-                    <li>Seu aplicativo deve ser integrado a um website?</li>
-                    <li>Os usuários devem ter seu perfil próprio?</li>
-                    <li>Seu aplicativo necessita de um painel administrativo?</li>
-                    <li>Quantas línguas você deseja que seu aplicativo tenha?</li>
-                    <li>Em que estágio se encontra o seu projeto?</li>
-                </ul>
-            </section>
+                <nav class="further-reading" aria-labelledby="further-reading-title">
+                    <h3 id="further-reading-title">Leitura complementar</h3>
+                    <p>Antes de contratar, vale conhecer também estes conteúdos.</p>
+                    <ul>
+                        <li><a href="/desenvolvimento/">Desenvolvimento de software e soluções de IA</a>: frentes de entrega e projetos como o DefGPT.</li>
+                        <li><a href="/treinamentos/">Treinamentos e cursos de IA</a>: para a equipe criar o próprio aplicativo, sem programar.</li>
+                        <li><a href="/blog/prompt-auditoria-seguranca-app-ia/">Prompt de auditoria de segurança para app feito com IA</a>: os 10 furos mais comuns e o conserto de cada um.</li>
+                        <li><a href="/about.html">Sobre Luiz Carvalho</a>: trajetória, formação e prêmios de quem fez esta calculadora.</li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
 
-        </div>
+        <!-- Contato: formulário atendido pelo Worker workers/contato -->
+        <section class="section cta-section" id="contato" aria-labelledby="contato-title">
+            <svg class="symbol contact-symbol" viewBox="40 406 606 352" aria-hidden="true" focusable="false">
+                <mask id="traco-contato" maskUnits="userSpaceOnUse" x="40" y="406" width="606" height="352">
+                    <path class="symbol-loop" pathLength="1" d="M370.7 543.6L365.3 537.7C328.5 496.9 313.6 449.6 228.2 449.6 159 449.6 84.4 514.3 84.4 586.3 84.4 659.6 139 713.9 213.8 713.9 276.9 713.9 333.5 648.8 388 598 437.7 551.6 470.2 511.1 521.6 511.1 575.2 511.1 604.8 550.9 604.8 600.9 604.8 657.1 580.8 694 514.2 694 471.6 694 452.4 680.1 420.3 646L414.8 640.2" />
+                    <path class="symbol-stem" pathLength="1" d="M610.5 585V735" />
+                </mask>
+                <path mask="url(#traco-contato)" d="M185.6 755.2c-34.5-4.8-68.6-21.5-93.2-45.8-11.2-10.9-15.3-16-23.7-28.7-25.8-39.4-33.9-84.5-22.9-128.5c6.8-27.1 17.6-48.6 36.4-72 28.9-36.1 69.9-61.4 114.5-70.7 6.9-1.4 15.2-2.1 30-2.5 17.8-0.5 22.3-0.3 34 1.6 21.9 3.5 44.6 12 64.5 24 26.4 16 50 40.1 67 68.1l4.9 8.3-3.6 3.1c-2 1.7-17 15.5-33.3 30.6-16.3 15.1-29.9 27.6-30.3 27.7-0.4 0.2-2.7-3.5-5-8.2-11.7-23-27.8-42.1-44.9-53.3-27.1-17.7-62.1-20.1-92-6.2-20.6 9.6-37.7 25.9-47.3 45-7.8 15.8-10.5 28-9.7 45.3 1.6 37.5 25.6 65.9 61.9 73.3 12.4 2.5 33.6 1.5 44.3-2 21.4-7.2 37.1-18.1 71-49.5 20.8-19.2 52.8-49.2 67-62.7 53.5-50.7 76.1-67.2 106.3-77.4 18.1-6 44-7.9 63.7-4.4 49.2 8.5 88.8 46 97.6 92.4 0.9 4.7 1.4 27.8 1.6 84.7l0.3 78.3H576.8l-0.5-3.3c-0.3-1.7-0.7-4.6-0.8-6.4l-0.3-3.2-6 4.5c-16.8 12.8-36.4 18.4-63.6 18.4-27.7 0-51.3-7.2-72.4-22.1-9.7-6.8-41.8-38.2-41.3-40.3 0.2-0.7 9.5-9.7 20.8-20.1 11.3-10.4 24.4-22.6 29.1-27.2 4.8-4.6 9.1-8.3 9.6-8.3 0.6 0 3.8 3.4 7.2 7.5 7.5 9.2 18.8 18.3 28.4 22.9 7.6 3.7 20.9 6.6 30.2 6.6 7.4 0 20.1-3.5 26.4-7.3 11-6.6 20.5-21.6 23.6-37.2 4.3-21.4-5.6-43.6-23-51.9-8.3-3.9-14.6-5-26.1-4.3-17.2 1-28.4 6.1-42.9 19.7-4.5 4.1-33.5 31.4-64.6 60.6-84.7 79.7-94.8 88.2-122.9 102.8-25.8 13.4-50.1 19.4-78.6 19.4-7.6 0-18.2-0.6-23.5-1.3z" />
+            </svg>
+            <div class="shell contact-grid">
+                <div class="contact-intro">
+                    <h2 id="contato-title">Quer um orçamento para o seu aplicativo?</h2>
+                    <p>Conte o que o aplicativo precisa fazer e o prazo desejado. Se você usou a calculadora, o resumo já está na mensagem.</p>
+                    <ul class="contact-channels">
+                        <li><a href="https://wa.me/5563981329588?text=Ol%C3%A1%20Luiz%2C%20gostaria%20de%20um%20or%C3%A7amento%20de%20aplicativo." class="btn btn-secondary btn-lg"
+                                target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path
+                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                                </svg>
+                                <span>Falar no WhatsApp</span>
+                            </a></li>
+                        <li>ou escreva para <a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <form class="contact-form" id="contato-form" action="/api/contato" method="post">
+                        <div class="field">
+                            <label for="contato-nome">Nome</label>
+                            <input id="contato-nome" name="nome" type="text" autocomplete="name" required maxlength="100"
+                                aria-describedby="contato-nome-erro">
+                            <span class="field-error" id="contato-nome-erro" hidden></span>
+                        </div>
+
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="contato-email">E-mail</label>
+                                <input id="contato-email" name="email" type="email" autocomplete="email" required
+                                    maxlength="160" aria-describedby="contato-email-erro">
+                                <span class="field-error" id="contato-email-erro" hidden></span>
+                            </div>
+                            <div class="field">
+                                <label for="contato-telefone">WhatsApp <span class="optional">(opcional)</span></label>
+                                <input id="contato-telefone" name="telefone" type="tel" autocomplete="tel" maxlength="30"
+                                    placeholder="(63) 99999-9999" aria-describedby="contato-telefone-erro">
+                                <span class="field-error" id="contato-telefone-erro" hidden></span>
+                            </div>
+                        </div>
+
+                        <fieldset class="field" aria-describedby="contato-assunto-erro">
+                            <legend>O que você procura?</legend>
+                            <div class="choices">
+                                <label class="choice"><input type="radio" name="assunto" value="palestra" required><span>Palestra</span></label>
+                                <label class="choice"><input type="radio" name="assunto" value="treinamento" required><span>Treinamento ou curso</span></label>
+                                <label class="choice"><input type="radio" name="assunto" value="desenvolvimento" required checked><span>Software ou IA sob medida</span></label>
+                                <label class="choice"><input type="radio" name="assunto" value="outro" required><span>Outro assunto</span></label>
+                            </div>
+                            <span class="field-error" id="contato-assunto-erro" hidden></span>
+                        </fieldset>
+
+                        <div class="field">
+                            <label for="contato-mensagem">Mensagem</label>
+                            <span class="field-hint" id="contato-mensagem-dica">Conte o problema, quem vai usar o aplicativo e o prazo desejado.</span>
+                            <textarea id="contato-mensagem" name="mensagem" rows="5" required minlength="10"
+                                maxlength="4000" aria-describedby="contato-mensagem-dica contato-mensagem-erro"></textarea>
+                            <span class="field-error" id="contato-mensagem-erro" hidden></span>
+                        </div>
+
+                        <!-- Isca para robôs: pessoas não veem este campo -->
+                        <div class="field-trap" aria-hidden="true">
+                            <label>Não preencha<input name="empresa_site" type="text" tabindex="-1"
+                                    autocomplete="off"></label>
+                        </div>
+
+                        <div class="form-alert" id="contato-alerta" role="alert" hidden></div>
+
+                        <div class="form-foot">
+                            <button class="btn btn-primary btn-lg" type="submit"><span class="spinner"
+                                    aria-hidden="true"></span><span data-rotulo>Enviar mensagem</span></button>
+                            <p class="contact-note">Seus dados servem só para responder a este contato. Veja a <a
+                                    href="/privacidade.html">política de privacidade</a>.</p>
+                        </div>
+                    </form>
+
+                    <div class="contact-done" id="contato-ok" tabindex="-1" hidden>
+                        <svg class="done-check" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                            <circle cx="24" cy="24" r="22" pathLength="1" />
+                            <path d="M14 24.5 21 31.5 34.5 17.5" pathLength="1" />
+                        </svg>
+                        <h3>Mensagem enviada</h3>
+                        <p>Obrigado, <span data-nome></span>. A resposta vai para <strong data-email></strong>.</p>
+                        <p>Se o assunto for urgente, chame no WhatsApp.</p>
+                        <a class="btn btn-primary" href="https://wa.me/5563981329588" target="_blank"
+                            rel="noopener">Abrir o WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
+    <!-- rodape: igual em todas as páginas; edite na home e rode scripts/sync_layout.py -->
     <footer class="footer">
         <div class="shell">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <img src="/assets/images/logo-footer.png" srcset="/assets/images/logo-footer@2x.png 2x"
-                        width="128" height="50" alt="Luiz Carvalho" class="footer-logo" loading="lazy" decoding="async">
-                    <p>Traduzindo Inteligência Artificial para o mundo real.</p>
+                    <a href="/"><img src="/assets/images/logo-footer.png" srcset="/assets/images/logo-footer@2x.png 2x"
+                            width="128" height="50" alt="Luiz Carvalho, página inicial" class="footer-logo"
+                            loading="lazy" decoding="async"></a>
+                    <p>Traduzindo Inteligência Artificial para o mundo real. De Palmas, no Tocantins, para todo o
+                        Brasil.</p>
+                    <a class="btn btn-secondary" href="#contato">Pedir uma proposta</a>
                 </div>
 
-                <div class="footer-links">
-                    <h4>Navegação</h4>
+                <nav class="footer-links" aria-labelledby="rodape-servicos">
+                    <p class="footer-title" id="rodape-servicos">Serviços</p>
                     <ul>
                         <li><a href="/palestras/">Palestras</a></li>
-                        <li><a href="/treinamentos/">Treinamentos</a></li>
+                        <li><a href="/treinamentos/">Treinamentos e cursos</a></li>
                         <li><a href="/desenvolvimento/">Desenvolvimento</a></li>
-                        <li><a href="/#casos">Artigos</a></li>
-                        <li><a href="/#videos">Vídeos</a></li>
-                        <li><a href="/#faq">Perguntas frequentes</a></li>
-                        <li><a href="/#contato">Contato</a></li>
-                        <li><a href="/privacidade.html">Privacidade</a></li>
-                        <li><a href="/mediakit/">Media Kit</a></li>
+                        <li><a href="https://treinamento.luizcarvalho.com/" target="_blank" rel="noopener">Curso Da ideia
+                                para o produto</a></li>
+                        <li><a href="/calculadora/">Calculadora de preço de app</a></li>
                     </ul>
-                </div>
+                </nav>
 
-                <div class="footer-social">
-                    <h4>Redes sociais</h4>
-                    <div class="social-links">
-                        <a href="https://instagram.com/luizcarvalhocom" target="_blank" rel="noopener"
-                            aria-label="Instagram Profissional">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                            </svg>
-                        </a>
-                        <a href="https://luizcarvalho.medium.com/" target="_blank" rel="noopener" aria-label="Medium">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" />
-                            </svg>
-                        </a>
-                        <a href="https://www.youtube.com/@luizcarvalhobr" target="_blank" rel="noopener"
-                            aria-label="YouTube">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/luizcarvalhodev" target="_blank" rel="noopener"
-                            aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                            </svg>
-                        </a>
-                        <a href="https://github.com/luizcarvalho" target="_blank" rel="noopener" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                            </svg>
-                        </a>
-                    </div>
+                <nav class="footer-links" aria-labelledby="rodape-conteudo">
+                    <p class="footer-title" id="rodape-conteudo">Conteúdo</p>
+                    <ul>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/palestras/#videos">Palestras gravadas</a></li>
+                        <li><a href="/palestras/#agenda">Agenda de palestras</a></li>
+                        <li><a href="/#faq">Perguntas frequentes</a></li>
+                        <li><a href="/about.html">Sobre Luiz Carvalho</a></li>
+                        <li><a href="/mediakit/">Media kit</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-links footer-contact">
+                    <p class="footer-title">Contato</p>
+                    <ul>
+                        <li><a href="https://wa.me/5563981329588" target="_blank" rel="noopener">WhatsApp: <span
+                                    class="nowrap">+55 63 98132-9588</span></a></li>
+                        <li><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+                    </ul>
+                    <p class="footer-title">Redes</p>
+                    <ul class="footer-social">
+                        <li><a href="https://instagram.com/luizcarvalhobr" target="_blank" rel="me noopener">Instagram
+                                pessoal</a></li>
+                        <li><a href="https://instagram.com/luizcarvalhocom" target="_blank" rel="me noopener">Instagram
+                                profissional</a></li>
+                        <li><a href="https://www.youtube.com/@luizcarvalhobr" target="_blank"
+                                rel="me noopener">YouTube</a></li>
+                        <li><a href="https://www.linkedin.com/in/luizcarvalhodev" target="_blank"
+                                rel="me noopener">LinkedIn</a></li>
+                        <li><a href="https://luizcarvalho.medium.com/" target="_blank" rel="me noopener">Medium</a></li>
+                        <li><a href="https://github.com/luizcarvalho" target="_blank" rel="me noopener">GitHub</a></li>
+                    </ul>
                 </div>
             </div>
 
             <div class="footer-bottom">
                 <p>&copy; <span id="footer-year">2026</span> Luiz Carvalho. Todos os direitos reservados.</p>
-                <p class="footer-tagline">Traduzindo Inteligência Artificial para o mundo real.</p>
+                <p class="footer-updated">Conteúdo revisado e atualizado em <time datetime="2026-12-25">25 de dezembro de 2026</time>.</p>
+                <p><a href="/privacidade.html">Política de privacidade</a></p>
             </div>
         </div>
     </footer>
+    <!-- /rodape -->
 
-    <script src="calculadora.js"></script>
+    <script src="/assets/js/pagina.js?v=20261225" defer></script>
+    <script src="/assets/js/contato.js?v=20261225" defer></script>
+    <script src="/calculadora/calculadora.js?v=20261225" defer></script>
 </body>
 
 </html>

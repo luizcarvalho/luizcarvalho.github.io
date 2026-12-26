@@ -3,24 +3,23 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Blog de Luiz Carvalho: conteúdo prático sobre Inteligência Artificial aplicada, prompts prontos para copiar, segurança de apps feitos com IA e casos reais de adoção.">
+    <meta name="description" content="Blog de Luiz Carvalho: Inteligência Artificial na prática, prompts prontos para copiar, segurança de apps feitos com IA e casos reais de adoção.">
     <meta name="keywords"
         content="blog de Inteligência Artificial, IA na prática, prompts prontos, segurança de app feito com IA, IA generativa para empresas, Luiz Carvalho">
     <meta name="author" content="Luiz Arão Araújo Carvalho">
-    <meta name="robots" content="index, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
 
-    <title>Blog | IA na prática, prompts e segurança — Luiz Carvalho</title>
+    <title>Blog de Luiz Carvalho | IA na prática, prompts e segurança</title>
 
     <link rel="canonical" href="https://luizcarvalho.com/blog/">
+    <link rel="alternate" type="application/rss+xml" title="Blog de Luiz Carvalho" href="/blog/feed.xml">
 
     <!-- Freshness signals (GEO) -->
-    <meta name="date" content="2026-12-18">
-    <meta name="last-modified" content="2026-12-18">
+    <meta name="date" content="2026-12-25">
+    <meta name="last-modified" content="2026-12-25">
     <meta property="article:published_time" content="2026-08-07T09:00:00-03:00">
-    <meta property="article:modified_time" content="2026-12-18T14:30:00-03:00">
+    <meta property="article:modified_time" content="2026-12-25T12:00:00-03:00">
     <meta property="article:author" content="Luiz Arão Araújo Carvalho">
 
     <!-- Open Graph / Facebook -->
@@ -31,32 +30,28 @@
         content="Conteúdo prático sobre Inteligência Artificial aplicada: prompts prontos para copiar, segurança de apps feitos com IA e casos reais.">
     <meta property="og:url" content="https://luizcarvalho.com/blog/">
     <meta property="og:site_name" content="Luiz Carvalho">
-    <meta property="og:image"
-        content="https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png">
+    <meta property="og:image" content="https://luizcarvalho.com/assets/images/og/blog.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Luiz Carvalho: Inteligência Artificial na prática">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Blog | IA na prática, prompts e segurança — Luiz Carvalho">
     <meta name="twitter:description"
         content="Conteúdo prático sobre Inteligência Artificial aplicada: prompts prontos para copiar, segurança de apps feitos com IA e casos reais.">
-    <meta name="twitter:image"
-        content="https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png">
+    <meta name="twitter:image" content="https://luizcarvalho.com/assets/images/og/blog.jpg">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="../assets/images/favicon.ico">
-    <link rel="icon" type="image/png" href="../assets/images/favicon.png">
-    <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Hanken+Grotesk:ital,wght@0,400..800;1,400..600&display=swap"
-        rel="stylesheet">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="blog.css">
+    <!-- Fonts + styles -->
+    <link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css?v=20261225">
+    <link rel="stylesheet" href="/blog/blog.css?v=20261225">
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -70,18 +65,27 @@
           "name": "Blog de Luiz Carvalho",
           "description": "Conteúdo prático sobre Inteligência Artificial aplicada: prompts prontos para copiar, segurança de aplicações feitas com IA e casos reais de adoção em empresas e órgãos públicos.",
           "inLanguage": "pt-BR",
-          "isPartOf": { "@id": "https://luizcarvalho.com/#website" },
-          "author": { "@id": "https://luizcarvalho.com/#person" },
-          "publisher": { "@id": "https://luizcarvalho.com/#person" },
-                    "blogPost": [
+          "isPartOf": {
+            "@id": "https://luizcarvalho.com/#website"
+          },
+          "author": {
+            "@id": "https://luizcarvalho.com/#person"
+          },
+          "publisher": {
+            "@id": "https://luizcarvalho.com/#person"
+          },
+          "blogPost": [
             {
               "@type": "BlogPosting",
               "@id": "https://luizcarvalho.com/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/#post",
               "headline": "IA no seu negócio sem cara de IA: o que levei ao Balanço Geral, da TV Record",
               "url": "https://luizcarvalho.com/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/",
               "datePublished": "2026-12-18T14:30:00-03:00",
-              "dateModified": "2026-12-18T14:30:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -89,8 +93,11 @@
               "headline": "Seu próximo cliente pode ser uma IA: o que levei ao SuperAtos 26, em Palmas",
               "url": "https://luizcarvalho.com/blog/palestra-ia-varejo-superatos-2026-palmas/",
               "datePublished": "2026-12-17T19:30:00-03:00",
-              "dateModified": "2026-12-17T19:30:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/palestra-ia-varejo-superatos-2026-palmas/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -98,8 +105,11 @@
               "headline": "Criei um app Windows do zero com IA usando a skill Sabatina",
               "url": "https://luizcarvalho.com/blog/app-windows-com-ia-skill-sabatina/",
               "datePublished": "2026-12-17T18:30:00-03:00",
-              "dateModified": "2026-12-17T18:30:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/app-windows-com-ia-skill-sabatina/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -107,8 +117,11 @@
               "headline": "Terceirizar o pensamento para a IA: o alerta que levei ao JA 1ª Edição da TV Anhanguera",
               "url": "https://luizcarvalho.com/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/",
               "datePublished": "2026-12-15T12:00:00-03:00",
-              "dateModified": "2026-12-15T12:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -116,8 +129,11 @@
               "headline": "IA em todas as profissões: o que levei à roda de conversa na Escola Estadual Vale do Sol",
               "url": "https://luizcarvalho.com/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/",
               "datePublished": "2026-12-10T17:00:00-03:00",
-              "dateModified": "2026-12-10T17:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -125,8 +141,11 @@
               "headline": "Startups no Ensino Médio: o que vi na banca do Start-Up Marista Palmas 2026",
               "url": "https://luizcarvalho.com/blog/startups-ensino-medio-marista-palmas-2026/",
               "datePublished": "2026-12-10T09:00:00-03:00",
-              "dateModified": "2026-12-10T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/startups-ensino-medio-marista-palmas-2026/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -135,7 +154,10 @@
               "url": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/",
               "datePublished": "2026-12-02T09:00:00-03:00",
               "dateModified": "2026-12-02T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/skill-reel-20-efeitos-video-claude-code/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -143,8 +165,11 @@
               "headline": "Prompt de Cartão-Postal Digital: transforme qualquer foto em pôster geométrico com IA",
               "url": "https://luizcarvalho.com/blog/prompt-cartao-postal-digital-ia/",
               "datePublished": "2026-12-01T19:00:00-03:00",
-              "dateModified": "2026-12-01T19:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/prompt-cartao-postal-digital-ia/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -152,8 +177,11 @@
               "headline": "DefGPT no seminário da DPE-TO e PGE-TO: IA real no setor público",
               "url": "https://luizcarvalho.com/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/",
               "datePublished": "2026-11-26T17:00:00-03:00",
-              "dateModified": "2026-12-01T19:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -161,8 +189,11 @@
               "headline": "Eu levava quase uma hora para editar um vídeo. Hoje a IA edita tudo com este prompt",
               "url": "https://luizcarvalho.com/blog/prompt-editar-videos-com-ia/",
               "datePublished": "2026-11-23T09:00:00-03:00",
-              "dateModified": "2026-11-23T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/prompt-editar-videos-com-ia/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -170,8 +201,11 @@
               "headline": "Como usei IA para transformar 87 anúncios da OLX e do Facebook em um painel de oportunidades",
               "url": "https://luizcarvalho.com/blog/prompt-relatorio-oportunidades-compra-carro-ia/",
               "datePublished": "2026-11-18T09:00:00-03:00",
-              "dateModified": "2026-11-18T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/prompt-relatorio-oportunidades-compra-carro-ia/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -179,8 +213,11 @@
               "headline": "A skill que eu mais uso: a Sabatina faz a IA perguntar até não sobrar dúvida",
               "url": "https://luizcarvalho.com/blog/skill-sabatina-ia-pergunta-antes-de-executar/",
               "datePublished": "2026-11-17T09:00:00-03:00",
-              "dateModified": "2026-11-17T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/skill-sabatina-ia-pergunta-antes-de-executar/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -189,7 +226,10 @@
               "url": "https://luizcarvalho.com/blog/avaliador-hackarun-2026-unicatolica-palmas/",
               "datePublished": "2026-11-14T12:00:00-03:00",
               "dateModified": "2026-11-14T12:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/avaliador-hackarun-2026-unicatolica-palmas/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -197,8 +237,11 @@
               "headline": "6 skills de animação para Reels: uma frase vira vídeo pronto",
               "url": "https://luizcarvalho.com/blog/skills-de-animacao-para-reels-com-ia/",
               "datePublished": "2026-11-12T09:00:00-03:00",
-              "dateModified": "2026-11-12T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/skills-de-animacao-para-reels-com-ia/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -206,8 +249,11 @@
               "headline": "Como a IA está reinventando os negócios: o que mostrei no UniSaberes, em Gurupi",
               "url": "https://luizcarvalho.com/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/",
               "datePublished": "2026-10-26T09:00:00-03:00",
-              "dateModified": "2026-10-26T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://res.cloudinary.com/drlko5ghb/image/upload/f_jpg,q_auto,c_fill,g_auto,w_1200,h_630/palestras/2026-10-21-unisaberes-gurupi/01-plateia-quem-ja-usou-ia.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -215,8 +261,11 @@
               "headline": "Turma 1: como foi a noite em que gente que não programa colocou um CRM no ar",
               "url": "https://luizcarvalho.com/blog/turma-1-da-ideia-para-o-produto-com-ia/",
               "datePublished": "2026-10-20T09:00:00-03:00",
-              "dateModified": "2026-10-20T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/turma-1-da-ideia-para-o-produto-com-ia/img/capa.jpg"
             },
             {
               "@type": "BlogPosting",
@@ -224,8 +273,11 @@
               "headline": "Você fez um app com IA? Então ele provavelmente tem furo de segurança, e este prompt encontra",
               "url": "https://luizcarvalho.com/blog/prompt-auditoria-seguranca-app-ia/",
               "datePublished": "2026-08-07T09:00:00-03:00",
-              "dateModified": "2026-08-07T09:00:00-03:00",
-              "author": { "@id": "https://luizcarvalho.com/#person" }
+              "dateModified": "2026-12-25T12:00:00-03:00",
+              "author": {
+                "@id": "https://luizcarvalho.com/#person"
+              },
+              "image": "https://luizcarvalho.com/blog/prompt-auditoria-seguranca-app-ia/img/capa.jpg"
             }
           ]
         },
@@ -233,18 +285,28 @@
           "@type": "CollectionPage",
           "@id": "https://luizcarvalho.com/blog/#webpage",
           "url": "https://luizcarvalho.com/blog/",
-          "name": "Blog | IA na prática, prompts e segurança — Luiz Carvalho",
-          "description": "Índice dos posts do blog de Luiz Carvalho sobre Inteligência Artificial aplicada.",
+          "name": "Blog de Luiz Carvalho | IA na prática, prompts e segurança",
+          "description": "Blog de Luiz Carvalho: Inteligência Artificial na prática, prompts prontos para copiar, segurança de apps feitos com IA e casos reais de adoção.",
           "inLanguage": "pt-BR",
-          "isPartOf": { "@id": "https://luizcarvalho.com/#website" },
-          "about": { "@id": "https://luizcarvalho.com/#person" },
-          "mainEntity": { "@id": "https://luizcarvalho.com/blog/#blog" },
+          "isPartOf": {
+            "@id": "https://luizcarvalho.com/#website"
+          },
+          "about": {
+            "@id": "https://luizcarvalho.com/#person"
+          },
+          "mainEntity": {
+            "@id": "https://luizcarvalho.com/blog/#blog"
+          },
           "datePublished": "2026-08-07T09:00:00-03:00",
-          "dateModified": "2026-12-17T18:30:00-03:00",
-          "breadcrumb": { "@id": "https://luizcarvalho.com/blog/#breadcrumb" },
+          "dateModified": "2026-12-25T12:00:00-03:00",
+          "breadcrumb": {
+            "@id": "https://luizcarvalho.com/blog/#breadcrumb"
+          },
           "speakable": {
             "@type": "SpeakableSpecification",
-            "cssSelector": [".answer-block"]
+            "cssSelector": [
+              ".answer-block"
+            ]
           }
         },
         {
@@ -264,6 +326,33 @@
               "item": "https://luizcarvalho.com/blog/"
             }
           ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://luizcarvalho.com/#person",
+          "name": "Luiz Arão Araújo Carvalho",
+          "alternateName": "Luiz Carvalho",
+          "url": "https://luizcarvalho.com/about.html",
+          "image": "https://res.cloudinary.com/drlko5ghb/image/upload/v1769712600/luizcarvalhocom/fotos/perfil.png",
+          "jobTitle": "Cientista da Computação, palestrante e instrutor em Inteligência Artificial",
+          "sameAs": [
+            "https://www.linkedin.com/in/luizcarvalhodev",
+            "https://www.youtube.com/@luizcarvalhobr",
+            "https://luizcarvalho.medium.com/",
+            "https://instagram.com/luizcarvalhobr",
+            "https://instagram.com/luizcarvalhocom",
+            "https://github.com/luizcarvalho"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://luizcarvalho.com/#website",
+          "url": "https://luizcarvalho.com/",
+          "name": "Luiz Carvalho",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://luizcarvalho.com/#person"
+          }
         }
       ]
     }
@@ -271,27 +360,242 @@
 </head>
 
 <body class="subpage">
-    <header class="subpage-head">
-        <div class="shell">
-            <nav class="breadcrumb" aria-label="Trilha de navegação">
-                <ol>
-                    <li><a href="/">Início</a></li>
-                    <li aria-current="page">Blog</li>
-                </ol>
-            </nav>
-            <h1 class="title">Inteligência Artificial <span class="accent">na prática</span></h1>
-            <p class="lead">Prompts prontos para copiar, guias de segurança e bastidores de projetos de IA. Tudo o que
-                está aqui já foi usado em projeto real, palestra ou treinamento.</p>
+    <!-- topo: igual em todas as páginas; edite na home e rode scripts/sync_layout.py -->
+    <a class="skip-link" href="#principal">Pular para o conteúdo</a>
+    <nav class="navbar" id="navbar" aria-label="Principal">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <img src="/assets/images/logo-navbar.png" srcset="/assets/images/logo-navbar@2x.png 2x" width="103"
+                    height="40" alt="Luiz Carvalho, página inicial" class="nav-logo-img" decoding="async">
+            </a>
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="/palestras/" class="nav-link">Palestras</a></li>
+                <li><a href="/treinamentos/" class="nav-link">Treinamentos</a></li>
+                <li><a href="/desenvolvimento/" class="nav-link">Desenvolvimento</a></li>
+                <li><a href="/blog/" class="nav-link" aria-current="page">Blog</a></li>
+                <li><a href="/palestras/#videos" class="nav-link">Vídeos</a></li>
+                <li><a href="/about.html" class="nav-link">Sobre mim</a></li>
+                <li><a href="/#contato" class="nav-link cta-btn">Contratar</a></li>
+            </ul>
         </div>
-    </header>
+    </nav>
+    <!-- /topo -->
 
-    <main>
-        <section class="section" aria-labelledby="sobre-blog-title">
+    <main id="principal" tabindex="-1">
+        <header class="subpage-head">
             <div class="shell">
-                <h2 class="visually-hidden" id="sobre-blog-title">Sobre este blog</h2>
+                <nav class="breadcrumb" aria-label="Trilha de navegação">
+                    <ol>
+                        <li><a href="/">Início</a></li>
+                        <li aria-current="page">Blog</li>
+                    </ol>
+                </nav>
+                <h1 class="title">Inteligência Artificial <span class="accent">na prática</span></h1>
+                <p class="lead">Prompts prontos para copiar, guias de segurança e bastidores de projetos de IA. Tudo o que
+                    está aqui já foi usado em projeto real, palestra ou treinamento.</p>
+            </div>
+        </header>
 
+        <!-- Posts, do mais recente para o mais antigo. Esta ordem é a fonte da home e dos links
+             "anterior/próximo" dos posts: depois de incluir um cartão, rode scripts/sync_layout.py.
+             O cartão mais novo leva a classe post-card-lead. -->
+        <section class="section" aria-label="Posts">
+            <div class="shell">
+                <div class="post-filter" role="group" aria-label="Filtrar posts por tema" hidden>
+                    <button type="button" data-grupo="todos" aria-pressed="true">Todos</button>
+                    <button type="button" data-grupo="palestras" aria-pressed="false">Palestras e eventos</button>
+                    <button type="button" data-grupo="prompts" aria-pressed="false">Prompts e ferramentas</button>
+                    <button type="button" data-grupo="midia" aria-pressed="false">Na mídia</button>
+                    <span role="status"></span>
+                </div>
+
+                <div class="post-cards">
+                    <article class="post-card post-card-lead" data-grupo="midia">
+                        <img class="post-card-img" src="/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/img/capa-900.webp"
+                            srcset="/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/img/mini.webp 640w, /blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/img/capa-900.webp 900w"
+                            sizes="(max-width: 860px) 92vw, 620px" alt="" width="640" height="360" fetchpriority="high"
+                            decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Na mídia</span><time
+                                    datetime="2026-12-18">18 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/">IA no seu negócio sem cara de IA: o que levei ao Balanço Geral, da TV Record</a></h2>
+                            <p class="post-card-desc">Imagem de referência, foto real do produto, prompt com contexto e quatro palavras que melhoram imagens: o que ensinei no Fica a Dica.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/palestra-ia-varejo-superatos-2026-palmas/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Palestras</span><time
+                                    datetime="2026-12-17">17 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/palestra-ia-varejo-superatos-2026-palmas/">Seu próximo cliente pode ser uma IA: o que levei ao SuperAtos 26</a></h2>
+                            <p class="post-card-desc">Cinco oportunidades práticas de IA no varejo supermercadista, a disputa pela recomendação dos agentes e como criar soluções próprias sem código.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/app-windows-com-ia-skill-sabatina/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">IA na Prática</span><time
+                                    datetime="2026-12-17">17 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/app-windows-com-ia-skill-sabatina/">Criei um app Windows do zero com IA usando a skill Sabatina</a></h2>
+                            <p class="post-card-desc">De um prompt simples a um executável de 50 KB para enquadrar tela dividida no OBS. Veja também as 18 perguntas da Sabatina e o prompt usado.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="midia">
+                        <img class="post-card-img" src="/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Na mídia</span><time
+                                    datetime="2026-12-15">15 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/terceirizar-pensamento-ia-alunos-tv-anhanguera/">Terceirizar o pensamento para a IA: o alerta que levei ao JA 1ª Edição da TV Anhanguera</a></h2>
+                            <p class="post-card-desc">Pedir o básico e aceitar qualquer resposta deixa o aluno dependente da IA. O que eu disse na reportagem sobre novas tecnologias na sala de aula.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Eventos</span><time
+                                    datetime="2026-12-10">10 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/roda-conversa-ifa-escola-vale-do-sol-palmas/">IA em todas as profissões: o que levei à roda de conversa na Escola Estadual Vale do Sol</a></h2>
+                            <p class="post-card-desc">Sete áreas na mesma mesa do IFA, em Palmas, e por que a IA já atravessa todas elas.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/startups-ensino-medio-marista-palmas-2026/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Eventos</span><time
+                                    datetime="2026-12-10">10 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/startups-ensino-medio-marista-palmas-2026/">Startups no Ensino Médio: o que vi na banca do Start-Up Marista Palmas 2026</a></h2>
+                            <p class="post-card-desc">Alunos de 15 anos criaram startups na disciplina de Educação Financeira. Quatro projetos disputam agora uma vaga na incubadora da UFT.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/skill-reel-20-efeitos-video-claude-code/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Ferramentas de IA</span><time
+                                    datetime="2026-12-02">2 de dezembro de 2026</time></p>
+                            <h2><a href="/blog/skill-reel-20-efeitos-video-claude-code/">20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro</a></h2>
+                            <p class="post-card-desc">Grave 20 nomes de efeitos olhando para a câmera. Em seguida, o Claude Code escolhe as tomadas, recorta você e dispara um efeito em cada nome falado.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/prompt-cartao-postal-digital-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Prompts e IA</span><time
+                                    datetime="2026-12-01">1º de dezembro de 2026</time></p>
+                            <h2><a href="/blog/prompt-cartao-postal-digital-ia/">Prompt de Cartão-Postal Digital: transforme qualquer foto em pôster geométrico com IA</a></h2>
+                            <p class="post-card-desc">Anexe uma foto no Gemini ou no ChatGPT e cole o prompt pronto. Em segundos, ela vira uma ilustração geométrica no estilo suíço modernista.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Eventos</span><time
+                                    datetime="2026-11-26">26 de novembro de 2026</time></p>
+                            <h2><a href="/blog/defgpt-seminario-ia-dpe-to-pge-to-2026/">DefGPT no seminário da DPE-TO e PGE-TO: IA real no setor público</a></h2>
+                            <p class="post-card-desc">Do primeiro chatbot em 2017 à troca do padrão de inferência que reduziu uma análise de 76 para 22 segundos. Bastidores da apresentação do DefGPT e do Solar em Palmas.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/prompt-editar-videos-com-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">IA na Prática</span><time
+                                    datetime="2026-11-23">23 de novembro de 2026</time></p>
+                            <h2><a href="/blog/prompt-editar-videos-com-ia/">Eu levava quase uma hora para editar um vídeo. Hoje a IA edita tudo com este prompt</a></h2>
+                            <p class="post-card-desc">Uma pasta, o vídeo bruto e um pedido. A IA corta silêncios, erros e regravações e coloca legendas animadas na cor da sua marca.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/prompt-relatorio-oportunidades-compra-carro-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">IA na Prática</span><time
+                                    datetime="2026-11-18">18 de novembro de 2026</time></p>
+                            <h2><a href="/blog/prompt-relatorio-oportunidades-compra-carro-ia/">Como usei IA para transformar anúncios da OLX e do Facebook em um painel de oportunidades</a></h2>
+                            <p class="post-card-desc">Primeiro, copie o HTML das buscas e cole um único prompt. Em seguida, você recebe um painel que compara preços, quilometragem, duplicidades e Tabela FIPE.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/skill-sabatina-ia-pergunta-antes-de-executar/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Ferramentas de IA</span><time
+                                    datetime="2026-11-17">17 de novembro de 2026</time></p>
+                            <h2><a href="/blog/skill-sabatina-ia-pergunta-antes-de-executar/">A skill que eu mais uso: a Sabatina faz a IA perguntar até não sobrar dúvida</a></h2>
+                            <p class="post-card-desc">Você descreve o que quer fazer, e a IA pergunta em rodadas até nenhum dos dois ter dúvida. Veja como instalar a partir do GitHub.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/avaliador-hackarun-2026-unicatolica-palmas/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Eventos</span><time
+                                    datetime="2026-11-14">14 de novembro de 2026</time></p>
+                            <h2><a href="/blog/avaliador-hackarun-2026-unicatolica-palmas/">HackaRun 2026: o que eu avalio em um projeto de hackathon</a></h2>
+                            <p class="post-card-desc">São três missões, cinco critérios e uma final aberta ao público. Veja os pesos da nota e a regra para o uso de IA.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/skills-de-animacao-para-reels-com-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Ferramentas de IA</span><time
+                                    datetime="2026-11-12">12 de novembro de 2026</time></p>
+                            <h2><a href="/blog/skills-de-animacao-para-reels-com-ia/">6 skills de animação para Reels: uma frase vira vídeo pronto</a></h2>
+                            <p class="post-card-desc">São seis comandos para Claude Code, Codex e outras IAs. Cada um transforma um pedido em português num vídeo vertical pronto para Reels.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Palestras</span><time
+                                    datetime="2026-10-26">26 de outubro de 2026</time></p>
+                            <h2><a href="/blog/palestra-ia-reinventando-negocios-unisaberes-gurupi/">Como a IA está reinventando os negócios: o que mostrei no UniSaberes, em Gurupi</a></h2>
+                            <p class="post-card-desc">Foram cinco formas de uso, o caso DefGPT e uma pergunta incômoda. Por que quase todas as empresas usam IA e tão poucas colhem resultado?</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="palestras">
+                        <img class="post-card-img" src="/blog/turma-1-da-ideia-para-o-produto-com-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Treinamentos</span><time
+                                    datetime="2026-10-20">20 de outubro de 2026</time></p>
+                            <h2><a href="/blog/turma-1-da-ideia-para-o-produto-com-ia/">Turma 1: como foi a noite em que gente que não programa colocou um CRM no ar</a></h2>
+                            <p class="post-card-desc">Foram quatro horas e sete módulos. Ao final, havia um sistema publicado em endereço público. Veja o cronograma, o projeto construído e os resultados da turma.</p>
+                        </div>
+                    </article>
+                    <article class="post-card" data-grupo="prompts">
+                        <img class="post-card-img" src="/blog/prompt-auditoria-seguranca-app-ia/img/mini.webp" alt="" width="640" height="360"
+                            loading="lazy" decoding="async">
+                        <div>
+                            <p class="post-card-meta"><span class="tag">Segurança e IA</span><time
+                                    datetime="2026-08-07">7 de agosto de 2026</time></p>
+                            <h2><a href="/blog/prompt-auditoria-seguranca-app-ia/">Você fez um app com IA? Então ele provavelmente tem furo de segurança, e este prompt encontra</a></h2>
+                            <p class="post-card-desc">Os furos são quase sempre os mesmos dez. O prompt transforma sua IA em auditor de segurança e entrega o conserto exato de cada falha.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-tint" aria-label="Sobre este blog">
+            <div class="shell">
                 <div class="answer-block">
-                    <h3>O que é o blog de Luiz Carvalho?</h3>
+                    <h2>O que é o blog de Luiz Carvalho?</h2>
                     <p>O blog de Luiz Carvalho reúne conteúdo prático sobre Inteligência Artificial aplicada ao trabalho
                         real. Aqui entram prompts prontos para copiar, guias de segurança e bastidores de projetos de IA
                         no setor público e privado. Cada post nasce de algo que ele já usou em projeto, palestra ou
@@ -304,7 +608,7 @@
                 </div>
 
                 <div class="answer-block">
-                    <h3>Para quem são os posts deste blog?</h3>
+                    <h2>Para quem são os posts deste blog?</h2>
                     <p>Os posts deste blog são para quem usa Inteligência Artificial no trabalho, não para quem pesquisa
                         IA. O primeiro público são fundadores e profissionais que criaram um produto com ferramentas de
                         IA. Eles precisam de checagens práticas antes de colocar algo no ar. O segundo público são
@@ -317,315 +621,116 @@
                             href="/treinamentos/#formatos">formatos de treinamento</a> e as <a
                             href="/palestras/">palestras sobre IA</a>.</p>
                 </div>
-            </div>
-        </section>
-
-        <section class="section" aria-labelledby="posts-title">
-            <div class="shell">
-                <div class="section-head">
-                    <h2 class="title" id="posts-title">Todos os <span class="accent">posts</span></h2>
-                    <p class="lead">Do mais recente para o mais antigo.</p>
-                </div>
-
-                <div class="post-list">
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Na mídia</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-18">18 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 5 minutos</span>
-                        </p>
-                        <h2><a href="ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/">IA no seu negócio sem cara de IA: o que levei ao Balanço Geral, da TV Record</a></h2>
-                        <p>Imagem de referência, foto real do produto, prompt com contexto e quatro palavras que melhoram imagens: o que ensinei no Fica a Dica.</p>
-                        <a class="post-row-link" href="ia-no-negocio-sem-cara-de-ia-balanco-geral-tv-record/">Ler o relato da entrevista</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Palestras</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-17">17 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 6 minutos</span>
-                        </p>
-                        <h2><a href="palestra-ia-varejo-superatos-2026-palmas/">Seu próximo cliente pode ser uma IA: o que levei ao SuperAtos 26</a></h2>
-                        <p>Cinco oportunidades práticas de IA no varejo supermercadista, a disputa pela recomendação dos agentes e como criar soluções próprias sem código.</p>
-                        <a class="post-row-link" href="palestra-ia-varejo-superatos-2026-palmas/">Ler o relato da palestra</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">IA na Prática</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-17">17 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 6 minutos</span>
-                        </p>
-                        <h2><a href="app-windows-com-ia-skill-sabatina/">Criei um app Windows do zero com IA usando a skill Sabatina</a></h2>
-                        <p>De um prompt simples a um executável portátil de 50 KB para enquadrar tela dividida no OBS. Veja as 18 perguntas da Sabatina, o prompt usado e como instalar a skill grátis.</p>
-                        <a class="post-row-link" href="app-windows-com-ia-skill-sabatina/">Copiar o prompt e instalar a skill</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Na mídia</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-15">15 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="terceirizar-pensamento-ia-alunos-tv-anhanguera/">Terceirizar o pensamento para a IA: o alerta que levei ao JA 1ª Edição da TV Anhanguera</a></h2>
-                        <p>Pedir o básico e aceitar qualquer resposta deixa o aluno dependente da IA. O que eu disse na reportagem sobre novas tecnologias na sala de aula.</p>
-                        <a class="post-row-link" href="terceirizar-pensamento-ia-alunos-tv-anhanguera/">Ler o relato da entrevista</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Eventos</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-10">10 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="roda-conversa-ifa-escola-vale-do-sol-palmas/">IA em todas as profissões: o que levei à roda de conversa na Escola Estadual Vale do Sol</a></h2>
-                        <p>Sete áreas na mesma mesa do IFA — Do Ensino Médio ao Mercado de Trabalho, em Palmas, e por que a IA já atravessa todas elas.</p>
-                        <a class="post-row-link" href="roda-conversa-ifa-escola-vale-do-sol-palmas/">Ler o relato do encontro</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Eventos</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-10">10 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="startups-ensino-medio-marista-palmas-2026/">Startups no Ensino Médio: o que vi na banca do Start-Up Marista Palmas 2026</a></h2>
-                        <p>Alunos de 15 anos criaram startups na disciplina de Educação Financeira. Quatro projetos disputam agora uma vaga na incubadora da UFT.</p>
-                        <a class="post-row-link" href="startups-ensino-medio-marista-palmas-2026/">Ler o relato da banca</a>
-                    </article>
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Ferramentas de IA</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-02">2 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 6 minutos</span>
-                        </p>
-                        <h2><a href="skill-reel-20-efeitos-video-claude-code/">20 efeitos de vídeo em 20 segundos: a skill do Claude Code que edita o Reel inteiro</a></h2>
-                        <p>Grave 20 nomes de efeitos olhando para a câmera. Em seguida, o Claude Code escolhe as tomadas, recorta você e dispara um efeito em cada nome falado.</p>
-                        <a class="post-row-link" href="skill-reel-20-efeitos-video-claude-code/">Instalar a skill grátis</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Prompts e IA</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-12-01">1 de dezembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="prompt-cartao-postal-digital-ia/">Prompt de Cartão-Postal Digital: transforme qualquer foto em pôster geométrico com IA</a></h2>
-                        <p>Anexe uma foto do seu celular no Gemini ou no ChatGPT, cole o prompt pronto em português e gere uma ilustração geométrica no estilo suíço modernista em segundos.</p>
-                        <a class="post-row-link" href="prompt-cartao-postal-digital-ia/">Copiar o prompt completo</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Eventos</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-26">26 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="defgpt-seminario-ia-dpe-to-pge-to-2026/">DefGPT no seminário da DPE-TO e PGE-TO: IA real no setor público</a></h2>
-                        <p>Do primeiro chatbot em 2017 à troca do padrão de inferência que reduziu uma análise de 76
-                            para 22 segundos. Bastidores da apresentação do DefGPT e do Solar em Palmas.</p>
-                        <a class="post-row-link" href="defgpt-seminario-ia-dpe-to-pge-to-2026/">Ler o relato completo</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">IA na Prática</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-23">23 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 8 minutos</span>
-                        </p>
-                        <h2><a href="prompt-editar-videos-com-ia/">Eu levava quase uma hora para editar um vídeo. Hoje a IA edita tudo com este prompt</a></h2>
-                        <p>Uma pasta, o vídeo bruto e um pedido: edite esse vídeo. Copie o arquivo de instruções que
-                            faz a IA cortar silêncios, erros e regravações e colocar legendas animadas na cor da sua
-                            marca.</p>
-                        <a class="post-row-link" href="prompt-editar-videos-com-ia/">Ler o passo a passo e copiar o prompt</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">IA na Prática</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-18">18 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 7 minutos</span>
-                        </p>
-                        <h2><a href="prompt-relatorio-oportunidades-compra-carro-ia/">Como usei IA para transformar anúncios da OLX e do Facebook em um painel de oportunidades</a></h2>
-                        <p>Copie o HTML das buscas no navegador, cole um único prompt e receba um painel interativo em
-                            HTML comparando preços, quilometragem, duplicidades e Tabela FIPE.</p>
-                        <a class="post-row-link" href="prompt-relatorio-oportunidades-compra-carro-ia/">Ler o passo a passo e copiar o prompt</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Ferramentas de IA</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-17">17 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 5 minutos</span>
-                        </p>
-                        <h2><a href="skill-sabatina-ia-pergunta-antes-de-executar/">A skill que eu mais uso: a Sabatina faz a IA perguntar até não sobrar dúvida</a></h2>
-                        <p>Você descreve o que quer fazer, e a IA pergunta em rodadas, sempre com uma recomendação
-                            pronta, até nenhum dos dois ter dúvida. O post mostra como a skill funciona e como instalar
-                            a partir do GitHub.</p>
-                        <a class="post-row-link" href="skill-sabatina-ia-pergunta-antes-de-executar/">Ler o post e instalar a skill</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Eventos</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-14">14 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 4 minutos</span>
-                        </p>
-                        <h2><a href="avaliador-hackarun-2026-unicatolica-palmas/">HackaRun 2026: o que eu avalio em um projeto de hackathon</a></h2>
-                        <p>São três missões, cinco critérios e uma final aberta ao público. Este é o relato de quem está
-                            na banca do primeiro hackathon da UniCatólica, em Palmas: formato, pesos da nota e a regra
-                            para o uso de IA.</p>
-                        <a class="post-row-link" href="avaliador-hackarun-2026-unicatolica-palmas/">Ler o relato do HackaRun</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Ferramentas de IA</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-12">12 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 7 minutos</span>
-                        </p>
-                        <h2><a href="skills-de-animacao-para-reels-com-ia/">6 skills de animação para Reels: uma frase
-                                vira vídeo pronto</a></h2>
-                        <p>São seis comandos para Claude Code, Codex e outras IAs. Cada um transforma um pedido em
-                            português num vídeo vertical pronto para Reels, renderizado no seu computador. O post mostra
-                            como instalar, um prompt de exemplo para cada skill e como criar a sua.</p>
-                        <a class="post-row-link" href="skills-de-animacao-para-reels-com-ia/">Ler o post e instalar as
-                            skills</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Palestras</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-11-04">4 de novembro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 7 minutos</span>
-                        </p>
-                        <h2><a href="palestra-ia-reinventando-negocios-unisaberes-gurupi/">Como a IA está reinventando os negócios: o que mostrei no UniSaberes, em
-                                Gurupi</a></h2>
-                        <p>Foram cinco formas de uso, o caso DefGPT e uma pergunta incômoda. Este é o relato da palestra
-                            na Universidade de Gurupi: por que quase todas as empresas usam IA e tão poucas colhem
-                            resultado, e por onde começar.</p>
-                        <a class="post-row-link" href="palestra-ia-reinventando-negocios-unisaberes-gurupi/">Ler o relato da palestra</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Treinamentos</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-10-20">20 de outubro de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 5 minutos</span>
-                        </p>
-                        <h2><a href="turma-1-da-ideia-para-o-produto-com-ia/">Turma 1: como foi a noite em que gente que
-                                não programa colocou um CRM no ar</a></h2>
-                        <p>Foram quatro horas, sete módulos e um sistema publicado em endereço público. Este é o relato
-                            da primeira turma do curso Da ideia para o produto com IA, em Palmas: cronograma, projeto
-                            construído e resultados contados pelos participantes.</p>
-                        <a class="post-row-link" href="turma-1-da-ideia-para-o-produto-com-ia/">Ler o relato da turma</a>
-                    </article>
-
-                    <article class="post-row">
-                        <p class="post-row-meta">
-                            <span class="tag">Segurança e IA</span>
-                            <span class="sep">·</span>
-                            <time datetime="2026-08-07">7 de agosto de 2026</time>
-                            <span class="sep">·</span>
-                            <span>Leitura de 9 minutos</span>
-                        </p>
-                        <h2><a href="prompt-auditoria-seguranca-app-ia/">Você fez um app com IA? Então ele provavelmente
-                                tem furo de segurança, e este prompt encontra</a></h2>
-                        <p>App feito com IA quase sempre funciona, mas quase nunca está seguro. Os furos, porém, são
-                            quase sempre os mesmos dez. Este post traz um prompt pronto para colar. Ele transforma sua
-                            IA em auditor de segurança, varre o código do projeto e entrega o conserto exato de cada
-                            falha, sem alterar nada sozinho.</p>
-                        <a class="post-row-link" href="prompt-auditoria-seguranca-app-ia/">Ler o post e copiar o
-                            prompt</a>
-                    </article>
-                </div>
 
                 <nav class="further-reading" aria-labelledby="further-reading-title">
-                    <h3 id="further-reading-title">Leitura complementar</h3>
+                    <h2 id="further-reading-title">Leitura complementar</h2>
                     <p>Além dos posts, estes conteúdos aprofundam os mesmos temas.</p>
                     <ul>
-                        <li><a href="/treinamentos/">Treinamentos e cursos de IA</a> — formatos, os oito módulos do
+                        <li><a href="/treinamentos/">Treinamentos e cursos de IA</a>: formatos, os oito módulos do
                             conteúdo programático e o público ideal.</li>
-                        <li><a href="/palestras/">Palestras sobre Inteligência Artificial</a> — temas, palcos e todas as
+                        <li><a href="/palestras/">Palestras sobre Inteligência Artificial</a>: temas, palcos e todas as
                             palestras gravadas.</li>
-                        <li><a href="/desenvolvimento/">Desenvolvimento de software e soluções de IA</a> — o DefGPT e
+                        <li><a href="/desenvolvimento/">Desenvolvimento de software e soluções de IA</a>: o DefGPT e
                             outros projetos entregues.</li>
-                        <li><a href="/#faq">Perguntas frequentes sobre palestras e treinamentos de IA</a> — custo,
+                        <li><a href="/#faq">Perguntas frequentes sobre palestras e treinamentos de IA</a>: custo,
                             cidades atendidas, temas e como contratar.</li>
-                        <li><a href="/about.html">Sobre Luiz Carvalho: trajetória, formação e prêmios</a> — a biografia
+                        <li><a href="/about.html">Sobre Luiz Carvalho: trajetória, formação e prêmios</a>: a biografia
                             completa do autor deste conteúdo.</li>
-                        <li><a href="/calculadora/">Calculadora: quanto custa criar um aplicativo</a> — ferramenta
+                        <li><a href="/calculadora/">Calculadora: quanto custa criar um aplicativo</a>: ferramenta
                             gratuita que estima o custo de desenvolvimento em reais.</li>
                         <li><a href="https://medium.com/luizcarvalho-com/tagged/palestra" target="_blank"
-                                rel="noopener">Artigos sobre IA e palestras no Medium</a> — publicações completas sobre
+                                rel="noopener">Artigos sobre IA e palestras no Medium</a>: publicações completas sobre
                             os temas acima.</li>
                     </ul>
                 </nav>
             </div>
         </section>
 
-        <section class="section cta-section" id="contato">
+        <section class="section cta-section" id="contato" aria-labelledby="cta-title">
             <div class="shell">
                 <div class="cta-inner">
-                    <h2>Quer levar uma palestra ou treinamento de IA para sua equipe?</h2>
+                    <h2 id="cta-title">Quer levar uma palestra ou treinamento de IA para sua equipe?</h2>
                     <p>Envie a data, a cidade, o formato desejado e o perfil do público. Em seguida, você recebe uma
                         proposta adaptada ao seu setor.</p>
                     <div class="cta-buttons">
-                        <a href="https://wa.me/5563981329588?text=Ol%C3%A1%20Luiz%2C%20gostaria%20de%20saber%20mais%20sobre%20suas%20palestras%20e%20treinamentos%20em%20IA."
-                            class="btn btn-primary btn-lg" target="_blank" rel="noopener">
-                            <span>Falar no WhatsApp</span>
-                        </a>
-                        <a href="mailto:contato@luizcarvalho.com" class="btn btn-secondary btn-lg">
-                            <span>Enviar e-mail</span>
-                        </a>
+                        <a href="/#contato" class="btn btn-primary btn-lg">Pedir uma proposta</a>
+                        <a href="https://wa.me/5563981329588?text=Ol%C3%A1%20Luiz%2C%20gostaria%20de%20saber%20mais%20sobre%20suas%20palestras%20e%20treinamentos%20em%20IA." class="btn btn-secondary btn-lg" target="_blank" rel="noopener">Falar no WhatsApp</a>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
+    <!-- rodape: igual em todas as páginas; edite na home e rode scripts/sync_layout.py -->
     <footer class="footer">
         <div class="shell">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="/"><img src="/assets/images/logo-footer.png" srcset="/assets/images/logo-footer@2x.png 2x"
+                            width="128" height="50" alt="Luiz Carvalho, página inicial" class="footer-logo"
+                            loading="lazy" decoding="async"></a>
+                    <p>Traduzindo Inteligência Artificial para o mundo real. De Palmas, no Tocantins, para todo o
+                        Brasil.</p>
+                    <a class="btn btn-secondary" href="/#contato">Pedir uma proposta</a>
+                </div>
+
+                <nav class="footer-links" aria-labelledby="rodape-servicos">
+                    <p class="footer-title" id="rodape-servicos">Serviços</p>
+                    <ul>
+                        <li><a href="/palestras/">Palestras</a></li>
+                        <li><a href="/treinamentos/">Treinamentos e cursos</a></li>
+                        <li><a href="/desenvolvimento/">Desenvolvimento</a></li>
+                        <li><a href="https://treinamento.luizcarvalho.com/" target="_blank" rel="noopener">Curso Da ideia
+                                para o produto</a></li>
+                        <li><a href="/calculadora/">Calculadora de preço de app</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-links" aria-labelledby="rodape-conteudo">
+                    <p class="footer-title" id="rodape-conteudo">Conteúdo</p>
+                    <ul>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/palestras/#videos">Palestras gravadas</a></li>
+                        <li><a href="/palestras/#agenda">Agenda de palestras</a></li>
+                        <li><a href="/#faq">Perguntas frequentes</a></li>
+                        <li><a href="/about.html">Sobre Luiz Carvalho</a></li>
+                        <li><a href="/mediakit/">Media kit</a></li>
+                    </ul>
+                </nav>
+
+                <div class="footer-links footer-contact">
+                    <p class="footer-title">Contato</p>
+                    <ul>
+                        <li><a href="https://wa.me/5563981329588" target="_blank" rel="noopener">WhatsApp: <span
+                                    class="nowrap">+55 63 98132-9588</span></a></li>
+                        <li><a href="mailto:contato@luizcarvalho.com">contato@luizcarvalho.com</a></li>
+                    </ul>
+                    <p class="footer-title">Redes</p>
+                    <ul class="footer-social">
+                        <li><a href="https://instagram.com/luizcarvalhobr" target="_blank" rel="me noopener">Instagram
+                                pessoal</a></li>
+                        <li><a href="https://instagram.com/luizcarvalhocom" target="_blank" rel="me noopener">Instagram
+                                profissional</a></li>
+                        <li><a href="https://www.youtube.com/@luizcarvalhobr" target="_blank"
+                                rel="me noopener">YouTube</a></li>
+                        <li><a href="https://www.linkedin.com/in/luizcarvalhodev" target="_blank"
+                                rel="me noopener">LinkedIn</a></li>
+                        <li><a href="https://luizcarvalho.medium.com/" target="_blank" rel="me noopener">Medium</a></li>
+                        <li><a href="https://github.com/luizcarvalho" target="_blank" rel="me noopener">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+
             <div class="footer-bottom">
                 <p>&copy; <span id="footer-year">2026</span> Luiz Carvalho. Todos os direitos reservados.</p>
-                <p class="footer-updated">Conteúdo revisado e atualizado em <time datetime="2026-12-18">18 de dezembro de
-                        2026</time>.</p>
-                <p class="footer-tagline"><a href="/">Voltar à página inicial</a> · <a href="/about.html">Sobre o
-                        autor</a> · <a href="/mediakit/">Media Kit</a> · <a href="/privacidade.html">Política de privacidade</a></p>
+                <p class="footer-updated">Conteúdo revisado e atualizado em <time datetime="2026-12-25">25 de dezembro de 2026</time>.</p>
+                <p><a href="/privacidade.html">Política de privacidade</a></p>
             </div>
         </div>
     </footer>
+    <!-- /rodape -->
 
-    <script>
-        document.getElementById('footer-year').textContent = new Date().getFullYear();
-    </script>
+    <script src="/assets/js/pagina.js?v=20261225" defer></script>
 </body>
 
 </html>
